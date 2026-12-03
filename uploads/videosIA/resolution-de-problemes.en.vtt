@@ -1,0 +1,735 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.119
+Problem solving: how does a machine
+look for a solution, and how do
+
+2
+00:00:07.199 --> 00:00:10.273
+heuristics help it search less?
+
+3
+00:00:10.433 --> 00:00:16.865
+The journey: from the way we read a
+problem statement, to search algorithms and
+
+4
+00:00:16.945 --> 00:00:18.940
+constraint problems.
+
+5
+00:00:19.100 --> 00:00:25.014
+The human approach has eight steps:
+grasp the statement, infer, check, let it
+
+6
+00:00:25.094 --> 00:00:27.440
+mature, choose a representation…
+
+7
+00:00:27.600 --> 00:00:33.318
+… solve, check and generalise. The
+decisive step is often the choice of
+
+8
+00:00:33.398 --> 00:00:34.405
+representation.
+
+9
+00:00:35.232 --> 00:00:41.185
+First trap: the statement itself. Answer
+these questions quickly… before seeing the
+
+10
+00:00:41.265 --> 00:00:41.839
+answers.
+
+11
+00:00:41.999 --> 00:00:48.374
+The answers: every month has a 28th day;
+there are 20 nines; dividing by a half
+
+12
+00:00:48.454 --> 00:00:50.239
+means multiplying by two.
+
+13
+00:00:50.399 --> 00:00:57.141
+We do not read what is written, but what
+we think we read: the brain fills in
+
+14
+00:00:57.221 --> 00:00:57.839
+the statement.
+
+15
+00:00:57.999 --> 00:01:03.987
+Typoglycaemia: scramble the inside of
+words, keeping the first and last
+
+16
+00:01:04.067 --> 00:01:06.272
+letters… the sentence stays readable.
+
+17
+00:01:06.432 --> 00:01:12.285
+Another test: how many letters s are in this
+sentence? Count without rushing.
+
+18
+00:01:12.365 --> 00:01:18.550
+There are 17. It is easy to miss some: our
+perception is fast, but not very reliable.
+
+19
+00:01:19.297 --> 00:01:25.143
+Our visual perception is constantly
+interpreting: this Necker cube keeps flipping
+
+20
+00:01:25.223 --> 00:01:27.570
+from one orientation to the other.
+
+21
+00:01:27.730 --> 00:01:33.383
+Inference: connect these nine points with four
+segments, without lifting the pencil.
+
+22
+00:01:33.463 --> 00:01:40.050
+The trick: step out of the imaginary square.
+Nobody said you could not go beyond the points.
+
+23
+00:01:40.130 --> 00:01:46.084
+A chessboard with two opposite corners
+removed: can it be fully covered with
+
+24
+00:01:46.164 --> 00:01:47.737
+two-square dominoes?
+
+25
+00:01:47.897 --> 00:01:53.733
+Trying every combination would be
+endless. Let us colour instead: 32
+
+26
+00:01:53.813 --> 00:01:56.370
+squares of one colour and 30 of the other remain.
+
+27
+00:01:56.530 --> 00:02:02.858
+But a domino always covers one square of
+each colour: it is impossible. The right
+
+28
+00:02:02.938 --> 00:02:05.070
+representation solved everything.
+
+29
+00:02:05.230 --> 00:02:10.667
+Last example: four equilateral
+triangles with six matches. In the
+
+30
+00:02:10.747 --> 00:02:12.337
+plane, it is impossible…
+
+31
+00:02:12.497 --> 00:02:18.341
+… unless you leave the plane: in three
+dimensions, the tetrahedron has exactly six
+
+32
+00:02:18.421 --> 00:02:20.002
+edges and four faces.
+
+33
+00:02:20.829 --> 00:02:27.103
+For the machine, a problem is described by
+states, an initial state, operators that
+
+34
+00:02:27.183 --> 00:02:29.102
+go from one state to another…
+
+35
+00:02:29.262 --> 00:02:35.825
+… and a state space. A solution is a
+path of operators leading from the initial state to
+
+36
+00:02:35.905 --> 00:02:36.835
+a final state.
+
+37
+00:02:36.995 --> 00:02:43.605
+Formally: a triple I, O, B. The
+search can start from the facts, by forward
+
+38
+00:02:43.685 --> 00:02:46.869
+chaining, or from the goals, by backward chaining.
+
+39
+00:02:47.029 --> 00:02:53.489
+These spaces are huge: 181,440 positions
+for the sliding puzzle, more than 281 trillion for
+
+40
+00:02:53.569 --> 00:02:55.835
+eight queens placed anywhere.
+
+41
+00:02:55.995 --> 00:03:02.187
+By requiring one queen per column, we drop to
+16.8 million: formulating well already
+
+42
+00:03:02.267 --> 00:03:03.701
+reduces the search.
+
+43
+00:03:04.527 --> 00:03:10.916
+A heuristic, from the Greek heuriskein, to find,
+is a rule of thumb: it quickly gives a
+
+44
+00:03:10.996 --> 00:03:13.901
+good solution, not always the best one.
+
+45
+00:03:14.061 --> 00:03:19.881
+The greedy algorithm takes the best local
+choice at each step, without going
+
+46
+00:03:19.961 --> 00:03:21.967
+back: simple, but short-sighted.
+
+47
+00:03:22.127 --> 00:03:27.964
+A metaheuristic is a generic
+method: simulated annealing, tabu search,
+
+48
+00:03:28.044 --> 00:03:31.634
+evolutionary algorithms, ant
+colonies…
+
+49
+00:03:31.794 --> 00:03:38.200
+The gradient, or hill-climbing, method: we
+move one step Δx as long as f increases, and
+
+50
+00:03:38.280 --> 00:03:40.267
+stop as soon as it decreases.
+
+51
+00:03:40.427 --> 00:03:46.544
+Starting from x = 0.6, the climber stops at
+x = 2.2: a local maximum. The real summit,
+
+52
+00:03:46.624 --> 00:03:48.201
+further on, escapes it.
+
+53
+00:03:48.361 --> 00:03:54.936
+On the sliding puzzle, the same trap: the distance goes
+from 18 to 14 in 4 moves, then no move
+
+54
+00:03:55.016 --> 00:03:55.732
+improves it any more.
+
+55
+00:03:56.558 --> 00:04:02.724
+A classic: the farmer must take across
+a wolf, a goat and a cabbage, with a
+
+56
+00:04:02.804 --> 00:04:04.232
+two-seat boat.
+
+57
+00:04:04.392 --> 00:04:10.755
+We choose a formalism: each one's bank.
+Out of 16 combinations, 10 are valid. Four
+
+58
+00:04:10.835 --> 00:04:12.832
+operators connect the states.
+
+59
+00:04:12.992 --> 00:04:19.301
+Here is the whole state space: each node
+shows who is on the left bank and who is
+
+60
+00:04:19.381 --> 00:04:20.665
+on the right bank.
+
+61
+00:04:20.825 --> 00:04:27.546
+A breadth-first search finds the shortest
+solution: 7 crossings. The key: bring
+
+62
+00:04:27.626 --> 00:04:28.998
+the goat back once.
+
+63
+00:04:29.158 --> 00:04:35.399
+The same approach for the course exercises: 11
+crossings for the missionaries and
+
+64
+00:04:35.479 --> 00:04:36.198
+cannibals.
+
+65
+00:04:36.358 --> 00:04:42.826
+The bridge is crossed in exactly 17 minutes:
+first the two fastest, then the two
+
+66
+00:04:42.906 --> 00:04:44.265
+slowest together.
+
+67
+00:04:44.425 --> 00:04:50.600
+The Towers of Hanoi take 2 to the power n,
+minus one moves; the monkey has to build a
+
+68
+00:04:50.680 --> 00:04:53.728
+plan: move the box, climb, grab.
+
+69
+00:04:54.554 --> 00:05:00.874
+A state graph can be explicit, with all
+nodes stored, or implicit: a function
+
+70
+00:05:00.954 --> 00:05:03.861
+computes the successors, as with Peano.
+
+71
+00:05:04.021 --> 00:05:10.313
+All the algorithms follow the same pattern:
+an OPEN list of nodes to expand, a
+
+72
+00:05:10.393 --> 00:05:12.461
+CLOSED list of nodes already seen.
+
+73
+00:05:12.621 --> 00:05:18.895
+Only the order of OPEN changes from one method to
+another. They are compared on completeness,
+
+74
+00:05:18.975 --> 00:05:22.425
+optimality, and cost in time and
+memory.
+
+75
+00:05:23.252 --> 00:05:30.895
+The example graph from the course: we look for a
+path from S to G. The numbers are the costs
+
+76
+00:05:30.975 --> 00:05:31.658
+of the edges.
+
+77
+00:05:31.818 --> 00:05:39.167
+In breadth-first search, OPEN is a queue: we
+expand the shallowest nodes
+
+78
+00:05:39.247 --> 00:05:39.858
+first.
+
+79
+00:05:40.018 --> 00:05:47.268
+In depth-first search, OPEN is a stack:
+we dive down one branch before
+
+80
+00:05:47.348 --> 00:05:47.958
+coming back.
+
+81
+00:05:48.118 --> 00:05:54.706
+In uniform-cost search, OPEN is sorted by cumulative
+cost: we always expand the
+
+82
+00:05:54.786 --> 00:05:55.558
+cheapest path.
+
+83
+00:05:55.718 --> 00:06:02.195
+Summary: breadth-first minimises the number of edges,
+depth-first takes the first path that comes, and
+
+84
+00:06:02.275 --> 00:06:04.690
+uniform cost finds the cheapest.
+
+85
+00:06:05.516 --> 00:06:11.301
+Iterative deepening repeats a
+depth-first search limited to 0, 1, 2…
+
+86
+00:06:11.381 --> 00:06:13.590
+levels, until it finds the goal.
+
+87
+00:06:13.750 --> 00:06:20.160
+It is complete and optimal like breadth-first,
+but uses little memory: it is the
+
+88
+00:06:20.240 --> 00:06:23.890
+default choice when the depth is
+unknown.
+
+89
+00:06:24.050 --> 00:06:30.313
+The summary of uninformed search: breadth-first
+and iterative deepening are complete; depth-first
+
+90
+00:06:30.393 --> 00:06:32.523
+is frugal but can go astray.
+
+91
+00:06:32.683 --> 00:06:38.514
+But they all remain exponential: without
+information about where the goal is, we
+
+92
+00:06:38.594 --> 00:06:39.955
+explore blindly.
+
+93
+00:06:40.782 --> 00:06:47.112
+A heuristic function h estimates the remaining
+cost from a state to the goal. It is zero
+
+94
+00:06:47.192 --> 00:06:47.622
+at the goal.
+
+95
+00:06:47.782 --> 00:06:54.186
+Greedy search follows only h: it rushes to C
+then G, and pays 13. Fast, but it ignores the
+
+96
+00:06:54.266 --> 00:06:55.555
+cost already travelled.
+
+97
+00:06:55.715 --> 00:07:01.966
+A* adds the cost already travelled, g. With an
+admissible heuristic, one that never
+
+98
+00:07:02.046 --> 00:07:04.755
+overestimates, it finds the optimum: cost 7.
+
+99
+00:07:04.915 --> 00:07:10.583
+To judge a heuristic: the effective branching
+factor b*. With 52 nodes
+
+100
+00:07:10.663 --> 00:07:13.988
+generated for a 5-move solution,
+b* ≈ 1.91.
+
+101
+00:07:14.148 --> 00:07:20.468
+And if one heuristic is always above
+another, while remaining admissible, it
+
+102
+00:07:20.548 --> 00:07:23.455
+dominates it: it expands fewer nodes.
+
+103
+00:07:23.615 --> 00:07:29.333
+A* keeps all the nodes in memory; IDA* and
+SMA* are its memory-saving variants.
+
+104
+00:07:30.079 --> 00:07:35.871
+The sliding puzzle: slide the eight tiles
+to the goal configuration. The green
+
+105
+00:07:35.951 --> 00:07:38.019
+tiles are already in place.
+
+106
+00:07:38.179 --> 00:07:44.453
+Two heuristics: the number of misplaced
+tiles, here 8, and the sum of the Manhattan
+
+107
+00:07:44.533 --> 00:07:45.753
+distances, here 18.
+
+108
+00:07:45.913 --> 00:07:51.804
+Both are admissible: they never
+overestimate the number of moves. And the
+
+109
+00:07:51.884 --> 00:07:54.719
+Manhattan distance dominates the first.
+
+110
+00:07:54.879 --> 00:08:01.218
+For the same optimal 20-move solution:
+45,768 nodes in breadth-first, 3,646 with h₁,
+
+111
+00:08:01.298 --> 00:08:02.919
+only 228 with h₂.
+
+112
+00:08:03.079 --> 00:08:09.648
+Here is the solution found by A* with the
+Manhattan distance: 20 moves, the minimum
+
+113
+00:08:09.728 --> 00:08:10.353
+possible.
+
+114
+00:08:10.513 --> 00:08:16.936
+A* generated only 365 nodes: an effective
+branching factor of 1.24, very close to
+
+115
+00:08:17.016 --> 00:08:17.083
+1.
+
+116
+00:08:17.909 --> 00:08:24.371
+CSPs change perspective: instead of
+programming how to search, we declare what
+
+117
+00:08:24.451 --> 00:08:25.449
+must be true.
+
+118
+00:08:25.609 --> 00:08:32.206
+Formally, a triple: variables,
+their domains of values, and constraints,
+
+119
+00:08:32.286 --> 00:08:34.483
+unary, binary or global.
+
+120
+00:08:34.643 --> 00:08:41.003
+A classic example: colour the seven regions
+of Australia with three colours, so that two neighbours
+
+121
+00:08:41.083 --> 00:08:42.649
+never have the same one.
+
+122
+00:08:42.809 --> 00:08:49.025
+The constraint graph links related
+variables. Backtracking assigns the variables
+
+123
+00:08:49.105 --> 00:08:52.349
+one by one and goes back in case of
+failure.
+
+124
+00:08:52.509 --> 00:08:59.310
+With the MRV heuristic, most constrained
+variable first, and forward checking: 7
+
+125
+00:08:59.390 --> 00:09:00.916
+attempts instead of 11.
+
+126
+00:09:01.076 --> 00:09:07.308
+Arc consistency goes further: for each
+constraint, we remove the values that have
+
+127
+00:09:07.388 --> 00:09:09.316
+no compatible partner.
+
+128
+00:09:09.476 --> 00:09:15.520
+Without trying anything, AC-3 halves
+each domain: 6 impossible values are
+
+129
+00:09:15.600 --> 00:09:16.249
+eliminated.
+
+130
+00:09:16.409 --> 00:09:22.720
+More generally, k-consistency: with full
+consistency, the solution is built without
+
+131
+00:09:22.800 --> 00:09:24.443
+any backtracking.
+
+132
+00:09:25.270 --> 00:09:31.262
+For very large problems, such as a
+million queens, we give up systematic search
+
+133
+00:09:31.342 --> 00:09:33.977
+for local search.
+
+134
+00:09:34.137 --> 00:09:40.290
+Min-conflicts starts from an invalid placement,
+here 11 conflicts, and at each step moves a
+
+135
+00:09:40.370 --> 00:09:43.690
+queen in conflict to the least attacked
+square.
+
+136
+00:09:43.850 --> 00:09:48.570
+After 27 moves, no queen is
+attacked any more.
+
+137
+00:09:48.650 --> 00:09:54.863
+To escape local optima: simulated
+annealing sometimes accepts a worse move;
+
+138
+00:09:54.943 --> 00:09:58.257
+tabu search forbids retracing its
+steps.
+
+139
+00:09:58.417 --> 00:10:03.663
+And when the constraint graph has a
+tree structure, tree
+
+140
+00:10:03.743 --> 00:10:07.923
+decomposition solves the problem by
+dynamic programming.
+
+141
+00:10:08.083 --> 00:10:13.834
+In short: completeness versus
+scalability. The right algorithm depends on the
+
+142
+00:10:13.914 --> 00:10:16.569
+size and structure of the problem.
+
+143
+00:10:17.396 --> 00:10:23.631
+A cryptarithm: each letter is a different
+digit, and the sum must be correct.
+
+144
+00:10:23.711 --> 00:10:25.569
+Let us model it as a CSP.
+
+145
+00:10:25.729 --> 00:10:31.833
+The constraints: all different, and one
+equation per column, with carries, from
+
+146
+00:10:31.913 --> 00:10:33.703
+the units to the thousands.
+
+147
+00:10:33.863 --> 00:10:40.660
+Before searching, let us reason: the last
+carry M can only be 1; so S is 8
+
+148
+00:10:40.740 --> 00:10:42.036
+or 9, and O is 0.
+
+149
+00:10:42.196 --> 00:10:47.914
+Trying every assignment of eight
+letters: 1,814,400 possibilities. Checking
+
+150
+00:10:47.994 --> 00:10:51.803
+each column as soon as it is complete:
+5,741 attempts.
+
+151
+00:10:51.963 --> 00:10:58.193
+And after inference on M, O and S, only
+1,036 attempts remain: inference before
+
+152
+00:10:58.273 --> 00:10:59.136
+backtracking.
+
+153
+00:10:59.296 --> 00:11:03.783
+The solution, unique: 9,567 plus 1,085 equals
+10,652.
+
+154
+00:11:03.863 --> 00:11:10.044
+In practice, we declare the problem to a
+library, such as python-constraint, which
+
+155
+00:11:10.124 --> 00:11:11.699
+handles the search.
+
+156
+00:11:12.526 --> 00:11:18.485
+Solving a problem, for a machine:
+representing it, exploring the state space,
+
+157
+00:11:18.565 --> 00:11:21.966
+guiding the search, inferring, scaling
+up.
+
+158
+00:11:22.126 --> 00:11:28.184
+Key points: represent well, choose an
+admissible and informed heuristic, and
+
+159
+00:11:28.264 --> 00:11:30.333
+reason before searching.
+
+160
+00:11:30.493 --> 00:11:36.178
+A good heuristic is
+knowledge that saves searching everywhere.

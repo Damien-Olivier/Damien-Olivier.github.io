@@ -1,0 +1,1345 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.3.0 for Hugo" />
+  
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Damien Olivier" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="This course introduces Artificial Intelligence (AI) in 7 modules: history, problem solving, games (minimax, alpha-beta), knowledge-based systems, machine learning, neural networks and Transformers. Each module comes with a subtitled animated film." />
+
+  
+    <link rel="alternate" hreflang="fr" href="https://Damien-Olivier.github.io/courses/ia/" />
+  
+  <link rel="alternate" hreflang="en-us" href="https://Damien-Olivier.github.io/en/courses/ia/" />
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    <meta name="theme-color" content="#3f51b5" />
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.70abd22c60a509b7c1a289a3b75ce838.css" />
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+  
+  
+  
+
+  
+    <link rel="alternate" href="/en/courses/ia/index.xml" type="application/rss+xml" title="Damien Olivier" />
+  
+
+  
+    <link rel="manifest" href="/en/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://Damien-Olivier.github.io/en/courses/ia/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  <meta property="twitter:card" content="summary_large_image" />
+  
+    <meta property="twitter:site" content="@https://twitter.com/EleveurDeK" />
+    <meta property="twitter:creator" content="@https://twitter.com/EleveurDeK" />
+  
+  <meta property="og:site_name" content="Damien Olivier" />
+  <meta property="og:url" content="https://Damien-Olivier.github.io/en/courses/ia/" />
+  <meta property="og:title" content="Artificial Intelligence | Damien Olivier" />
+  <meta property="og:description" content="This course introduces Artificial Intelligence (AI) in 7 modules: history, problem solving, games (minimax, alpha-beta), knowledge-based systems, machine learning, neural networks and Transformers. Each module comes with a subtitled animated film." /><meta property="og:image" content="https://Damien-Olivier.github.io/en/courses/ia/featured.jpg" />
+    <meta property="twitter:image" content="https://Damien-Olivier.github.io/en/courses/ia/featured.jpg" /><meta property="og:locale" content="en-us" />
+  
+    
+      <meta property="og:updated_time" content="2021-12-02T00:00:00&#43;00:00" />
+    
+  
+
+  
+
+
+
+  
+
+  
+
+
+
+
+
+  <title>Artificial Intelligence | Damien Olivier</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="f65eb86dbcd1baa98b7a961588e4a93f" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.1d309c6b3f55725f8869af2651084961.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#about"><span>About</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/en/courses/"><span>Teaching</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#talks"><span>Talks</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#projects"><span>Research</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#featured"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+      
+      
+        
+          
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://twitter.com/EleveurDeK" data-toggle="tooltip" data-placement="bottom" title="Follow me on Twitter" target="_blank" rel="noopener" aria-label="Follow me on Twitter">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+        
+      
+
+      
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown theme-dropdown">
+        <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item js-set-theme-light">
+            <span>Light</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-dark">
+            <span>Dark</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-auto">
+            <span>Automatic</span>
+          </a>
+        </div>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown i18n-dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+           aria-haspopup="true" aria-label="Languages">
+          <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">English</span></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-item dropdown-item-active">
+            <span>English</span>
+          </div>
+          
+          <a class="dropdown-item" href="https://Damien-Olivier.github.io/courses/ia/">
+            <span>Français</span>
+          </a>
+          
+        </div>
+      </li>
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+
+
+
+<div class="container-fluid docs">
+  <div class="row flex-xl-nowrap">
+    <div class="col-12 col-md-3 col-xl-2 docs-sidebar">
+      <form class="docs-search d-flex align-items-center">
+  <button class="btn docs-toggle d-md-none p-0 mr-md-3 w-100" type="button" data-toggle="collapse" data-target="#docs-nav" aria-controls="docs-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    <div class="d-flex">
+      <span class="d-md-none pl-1 flex-grow-1 text-left overflow-hidden">
+        
+          Teaching
+        
+      </span>
+      <span><i class="fas fa-chevron-down"></i></span>
+    </div>
+  </button>
+
+  
+  <button class="form-control sidebar-search js-search d-none d-md-flex">
+    <i class="fas fa-search pr-2"></i>
+    <span class="sidebar-search-text">Search...</span>
+    <span class="sidebar-search-shortcut">/</span>
+  </button>
+  
+</form>
+
+<nav class="collapse docs-links" id="docs-nav">
+  
+  
+  
+  
+  
+  
+
+  
+  
+    
+
+    
+      
+
+      <ul class="nav docs-sidenav">
+        <li><a href="/en/courses/"><i class="fas fa-arrow-left pr-1"></i>Teaching</a></li>
+      </ul>
+
+      
+      
+
+
+  
+    
+    
+    
+    
+      
+    
+    
+
+    
+      <div class="docs-toc-item">
+        <a class="docs-toc-link  active" href="/en/courses/ia/">AI</a>
+    
+      
+        <ul class="nav docs-sidenav">
+      
+
+
+  <li class=""><a href="/en/courses/ia/syllabus/">Syllabus</a></li>
+
+
+
+  <li class=""><a href="/en/courses/ia/videos/">Films</a></li>
+
+
+
+  <li class=""><a href="/en/courses/ia/coursia/">Course material</a></li>
+
+      
+        </ul>
+      
+    
+
+    
+      </div>
+    
+
+    
+  
+</nav>
+
+    </div>
+
+    
+    
+    <div class="d-none d-xl-block col-xl-2 docs-toc">
+      
+
+      <ul class="nav toc-top">
+        <li><a href="#" id="back_to_top" class="docs-toc-title">Contents</a></li>
+      </ul>
+
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#objectives">Objectives</a></li>
+    <li><a href="#programme">Programme</a></li>
+    <li><a href="#course-material">Course material</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#lecturers">Lecturers</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+
+      
+    </div>
+    
+
+    <main class="col-12 col-md-9 col-xl-8 py-md-3 pl-md-5 docs-content" role="main">
+
+      <article class="article">
+
+        <div class="docs-article-container">
+          
+            
+  <nav class="d-none d-md-flex" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      
+  
+  
+
+  <li class="breadcrumb-item">
+    <a href="/en/">
+      
+        Home
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/">
+      
+        Teaching
+      
+    </a>
+  </li>
+
+
+      <li class="breadcrumb-item active" aria-current="page">
+        AI
+      </li>
+    </ol>
+  </nav>
+
+
+          
+
+          <h1>Artificial Intelligence</h1>
+
+          <div class="article-style">
+            <div class="alert alert-warning">
+  <div>
+    The course is taught in French. More information is available on <a href="https://eureka.univ-lehavre.fr/course/view.php?id=2674" target="_blank" rel="noopener">eureka</a>.
+  </div>
+</div>
+<div class="alert alert-note">
+  <div>
+    <strong>New</strong>: the <a href="syllabus/">syllabus and learning objectives</a> (<a href="/uploads/Syllabus-IA-M1.pdf" target="_blank">PDF, in French</a>) and the <a href="videos/">eight subtitled course films</a>.
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/courses/ia/feature_hua0ff5404227a27adc6da5418fedf94f1_128035_df2d176fbabf030d74cdb8f975d53d77.png 400w,
+               /en/courses/ia/feature_hua0ff5404227a27adc6da5418fedf94f1_128035_da8623629377bad3754357370be2e05e.png 760w,
+               /en/courses/ia/feature_hua0ff5404227a27adc6da5418fedf94f1_128035_1200x1200_fit_lanczos_3.png 1200w"
+               src="/en/courses/ia/feature_hua0ff5404227a27adc6da5418fedf94f1_128035_df2d176fbabf030d74cdb8f975d53d77.png"
+               width="60%"
+               height="505"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<details class="toc-inpage d-print-none d-xl-none " open>
+  <summary class="font-weight-bold">Table of Contents</summary>
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#objectives">Objectives</a></li>
+    <li><a href="#programme">Programme</a></li>
+    <li><a href="#course-material">Course material</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#lecturers">Lecturers</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+</details>
+
+<h2 id="objectives">Objectives</h2>
+<p>By the end of the course, students are able to:</p>
+<ul>
+<li>place an AI technique in the history of the field and distinguish symbolic from connectionist AI;</li>
+<li>formalise a real problem: state space, two-player game, constraint satisfaction problem, rule base or learning task;</li>
+<li>implement search, game, inference and learning algorithms in Python, and check them with tests;</li>
+<li>trace an algorithm by hand on a small example (A*, alpha-beta, forward chaining, backpropagation, self-attention);</li>
+<li>compare methods by their complexity, measured cost and guarantees, then choose and justify the most suitable one;</li>
+<li>explain how an LLM works, from tokenisation to agents, and take a critical view of the uses of AI.</li>
+</ul>
+<p>The objectives of each module are detailed in the <a href="syllabus/">syllabus</a>.</p>
+<h2 id="programme">Programme</h2>
+<ol>
+<li><strong>History of AI</strong>
+<ul>
+<li>From 1948 to LLMs: pioneers, symbolic AI, AI winters, games, robots, deep learning and the generative era, then today&rsquo;s AI &ldquo;success story&rdquo;.</li>
+</ul>
+</li>
+<li><strong>Problem solving</strong>
+<ul>
+<li>Representing a problem as a state space; uninformed and heuristic search (A*); constraint satisfaction problems and local search.</li>
+</ul>
+</li>
+<li><strong>AI and games</strong>
+<ul>
+<li>Minimax, alpha-beta pruning and move ordering, engine improvements (transposition table, quiescence), Deep Blue, Monte Carlo and AlphaZero.</li>
+</ul>
+</li>
+<li><strong>Knowledge-based systems</strong>
+<ul>
+<li>Logic and resolution, rules and production systems, AND/OR graphs and AO*, forward and backward chaining, semantic networks and frames.</li>
+</ul>
+</li>
+<li><strong>Machine learning</strong>
+<ul>
+<li>The model → cost → optimiser recipe: linear and logistic regression, gradient descent, K-Means and PCA.</li>
+</ul>
+</li>
+<li><strong>Neural networks and backpropagation</strong>
+<ul>
+<li>Neuron, forward pass, chain rule, backpropagation and training a small network.</li>
+</ul>
+</li>
+<li><strong>NLP, Transformers and LLMs</strong>
+<ul>
+<li>Tokenisation and embeddings, attention and the Transformer, pre-training, RAG, tools and agents.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="course-material">Course material</h2>
+
+
+  <ul class="list-unstyled">
+    
+      <li>
+        <h5><a href="/en/courses/ia/syllabus/">Syllabus</a></h5>
+        <p> PDF version (in French): download the syllabus · Course films: watch the videos. </p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/ia/videos/">Films</a></h5>
+        <p>Each part of the course comes with an 8 to 15 minute animated film made with Manim. The films have no voice-over: subtitles explain each step. English subtitles are shown by default; French subtitles can be selected with the CC button of the player. The on-screen text is in French.
+</p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/ia/coursia/">Course material</a></h5>
+        <p>Here you will find the links to the slides presented in class during the semester (in French).
+</p>
+      </li>
+    
+  </ul>
+
+
+<hr>
+<h2 id="references">References</h2>
+<ul>
+<li>S. Russell, P. Norvig (2020). <em>Artificial Intelligence: A Modern Approach</em>, 4th edition, Pearson.</li>
+<li>I. Goodfellow, Y. Bengio, A. Courville (2016). <em>Deep Learning</em>, MIT Press.</li>
+<li>D. Knuth, R. Moore (1975). &ldquo;An Analysis of Alpha-Beta Pruning&rdquo;, <em>Artificial Intelligence</em> 6.</li>
+<li>M. Campbell, A. J. Hoane, F.-h. Hsu (2002). &ldquo;Deep Blue&rdquo;, <em>Artificial Intelligence</em> 134.</li>
+<li>D. Rumelhart, G. Hinton, R. Williams (1986). &ldquo;Learning representations by back-propagating errors&rdquo;, <em>Nature</em> 323.</li>
+<li>A. Vaswani et al. (2017). &ldquo;Attention Is All You Need&rdquo;, NeurIPS.</li>
+<li>D. Silver et al. (2018). &ldquo;A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play&rdquo;, <em>Science</em> 362.</li>
+</ul>
+<hr>
+<h2 id="lecturers">Lecturers</h2>
+<p><a href="/en/#contact">Damien Olivier</a></p>
+<p><a href="mailto:Antoine.Dutot@univ-lehavre.fr">Antoine Dutot</a></p>
+<hr>
+<h2 id="faq">FAQ</h2>
+<details class="spoiler "  id="spoiler-5">
+  <summary>Prerequisites</summary>
+  <p><ul>
+<li>Python programming: functions, classes, NumPy, Jupyter notebooks;</li>
+<li>Graph algorithms;</li>
+<li>Basic logic;</li>
+<li>Linear algebra: vectors, matrices, dot product;</li>
+<li>Elementary probability and derivatives.</li>
+</ul>
+</p>
+</details>
+<details class="spoiler "  id="spoiler-6">
+  <summary>Assessed skills</summary>
+  <p><p>The learning objectives of the course (LO1 to LO8) and of each module are detailed in the <a href="syllabus/">syllabus</a>.</p>
+<div class="responsive-wrap">
+  <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRWqQd3mPuVU8jjWAnVVJGpfCCrfw-h8lkC3sNAVIpjNWW9_U_jUgCvLPXNTLMtFXRzez8kG0YjW0mp/pubhtml?gid=0&amp;single=true" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</div>
+</p>
+</details>
+<details class="spoiler "  id="spoiler-7">
+  <summary>Assessment</summary>
+  <p><table>
+<thead>
+<tr>
+<th>Assessment</th>
+<th>Format</th>
+<th>Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>End-of-module quiz</td>
+<td>15 min, in class, on the films and slides</td>
+<td>15 %</td>
+</tr>
+<tr>
+<td>Pair project</td>
+<td>A variant specific to each pair, Git repository, reproducible measurements, 5-page report, statement of AI use</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Individual oral defence</td>
+<td>15 min: explaining the code, live modification, interpreting the measurements</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>Written exam</td>
+<td>2 h without a computer: tracing algorithms, formalising a problem, discussing a use case</td>
+<td>40 %</td>
+</tr>
+</tbody>
+</table>
+<p>The project mark is multiplied by a mastery coefficient (0.5 to 1) set by the oral defence. AI tools may be used if their use is declared. Detailed marking grid in the <a href="syllabus/#assessment">syllabus</a>.</p>
+</details>
+
+          </div>
+
+          
+
+
+
+          
+          
+          <div class="article-widget">
+            
+<div class="post-nav">
+  
+  
+</div>
+
+          </div>
+          
+        </div>
+
+        <div class="body-footer">
+          <p>Last updated on Thursday, 02 Dec 2021</p>
+
+          
+
+
+
+
+
+          
+
+
+
+
+          
+
+
+  
+  
+
+
+
+        </div>
+
+      </article>
+
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+  <p class="powered-by">
+    © Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.
+  </p>
+  
+
+  
+  
+
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+  </p>
+</footer>
+
+
+    </main>
+  </div>
+</div>
+
+  </div>
+
+  <div class="page-footer">
+    
+    
+  </div>
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.39c2c2890f0b42f46fe5d6e8216f4117.js"></script>
+
+    
+    
+    
+      
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      
+
+      
+      
+
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.8.4/mermaid.min.js" integrity="sha512-as1BF4+iHZ3BVO6LLDQ7zrbvTXM+c/1iZ1qII/c3c4L8Rn5tHLpFUtpaEtBNS92f+xGsCzsD7b62XP3XYap6oA==" crossorigin="anonymous" title="mermaid"></script>
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/highlight.min.js" integrity="sha512-TDKKr+IvoqZnPzc3l35hdjpHD0m+b2EC2SrLEgKDRWpxf2rFCxemkgvJ5kfU48ip+Y+m2XVKyOCD85ybtlZDmw==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/r.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/python.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/latex.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/java.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/en/js/wowchemy.min.044b7b922f06bf768cc5ef9d92a3dd10.js"></script>
+
+    
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+
+
+</body>
+</html>

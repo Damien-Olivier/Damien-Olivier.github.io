@@ -17,7 +17,7 @@
       <link>https://Damien-Olivier.github.io/courses/ia/videos/</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://Damien-Olivier.github.io/courses/ia/videos/</guid>
-      <description>&lt;p&gt;Chaque partie du cours est accompagnée d’un film d’animation de 8 à 15 minutes, réalisé avec &lt;a href=&#34;https://www.manim.community/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Manim&lt;/a&gt;. Les films n’ont pas de voix off : des sous-titres en français expliquent chaque étape. Ils sont activés par défaut et se coupent avec le bouton &lt;strong&gt;CC&lt;/strong&gt; du lecteur.&lt;/p&gt;
+      <description>&lt;p&gt;Chaque partie du cours est accompagnée d’un film d’animation de 8 à 15 minutes, réalisé avec &lt;a href=&#34;https://www.manim.community/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Manim&lt;/a&gt;. Les films n’ont pas de voix off : des sous-titres en français expliquent chaque étape. Ils sont activés par défaut et se coupent avec le bouton &lt;strong&gt;CC&lt;/strong&gt; du lecteur, qui propose aussi des sous-titres en anglais.&lt;/p&gt;
 &lt;p&gt;Le mieux est de regarder le film avant la séance, puis de reprendre le diaporama et les exercices en cours. Les codes sources des films, des algorithmes et des notebooks sont sur le &lt;a href=&#34;https://git.litislab.fr/dolivier&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitLab du LITIS&lt;/a&gt;.&lt;/p&gt;
 &lt;details class=&#34;toc-inpage d-print-none d-xl-none &#34; open&gt;
   &lt;summary class=&#34;font-weight-bold&#34;&gt;Table des matières&lt;/summary&gt;
@@ -38,6 +38,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/histoire-ia.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;À quoi rêvent les programmes ?&lt;/strong&gt; De 1948 aux LLM : précurseurs, IA symbolique, hivers, jeux, robots, apprentissage profond et ère générative — 14 min 26.&lt;/figcaption&gt;
@@ -46,6 +47,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ia-success-story.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;IA : une success story.&lt;/strong&gt; Les trois apprentissages, ImageNet, ChatGPT, intelligence collective, vie artificielle et les avancées 2024–2026 — 8 min 16.&lt;/figcaption&gt;
@@ -55,6 +57,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/resolution-de-problemes.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;Représenter un problème, espaces d’états, recherches aveugles, A* et le taquin, problèmes de satisfaction de contraintes — 11 min 36.&lt;/figcaption&gt;
@@ -64,6 +67,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ia-jeux-minimax-alphabeta.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;Minimax, coupure alpha-bêta, ordre des coups, effet d’horizon, Deep Blue, Monte-Carlo et AlphaZero — 11 min 28.&lt;/figcaption&gt;
@@ -73,6 +77,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/systemes-a-base-de-connaissances.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;Logique et résolution, règles et systèmes de production, graphes ET/OU et AO*, chaînages, réseaux sémantiques et frames — 14 min 28.&lt;/figcaption&gt;
@@ -82,6 +87,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ml-idees-simples.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;Machine Learning, des idées simples&lt;/strong&gt; : modèle, coût, optimiseur ; régressions, K-Means et ACP sur les ruches de Maya — 10 min 04.&lt;/figcaption&gt;
@@ -91,6 +97,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/retropropagation.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;Un réseau 2 → 2 → 2 → 1 apprend à multiplier : propagation avant, règle de la chaîne, rétropropagation, entraînement — 11 min 14.&lt;/figcaption&gt;
@@ -100,6 +107,7 @@
 &lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
   &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/llm-du-token-a-l-agent.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
     &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34;&gt;
     &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34; default&gt;
     Votre navigateur ne lit pas la vidéo : &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.mp4&#34;&gt;télécharger le film&lt;/a&gt;.
   &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;Du token à l’agent&lt;/strong&gt; : tokenisation, embeddings, attention, Transformer, pré-entraînement, RAG, outils et agents — 12 min 07.&lt;/figcaption&gt;

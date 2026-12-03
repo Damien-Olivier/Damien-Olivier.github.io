@@ -1,0 +1,634 @@
+WEBVTT
+
+1
+00:00:00.667 --> 00:00:06.453
+Textbooks sum up backpropagation in
+four equations full of indices.
+
+2
+00:00:06.533 --> 00:00:12.853
+Here, we start from a tiny network: a
+single rewriting is enough to understand everything.
+
+3
+00:00:12.933 --> 00:00:19.420
+The slope of the loss with respect to w₁ goes
+through that of h₁: this is the chain rule.
+
+4
+00:00:19.500 --> 00:00:24.853
+Our network must learn to multiply: 2
+and 3 as input, 6 as output.
+
+5
+00:00:24.933 --> 00:00:30.487
+Learning means repeating three steps:
+predict, measure the error, correct.
+
+6
+00:00:30.567 --> 00:00:35.251
+What the network adjusts: 15 numbers, 10 weights
+and 5 biases.
+
+7
+00:00:35.997 --> 00:00:40.084
+A neuron receives two numbers: here x₁ = 2 and
+x₂ = 3.
+
+8
+00:00:40.164 --> 00:00:44.217
+Step 1: each input is multiplied by its
+weight.
+
+9
+00:00:44.297 --> 00:00:47.284
+Step 2: the products are added up.
+
+10
+00:00:47.364 --> 00:00:52.517
+Step 3: the bias is added. The neuron
+gets its sum, z = 1.7.
+
+11
+00:00:52.597 --> 00:00:57.551
+After the sum, each hidden neuron goes through
+a gate: the ReLU.
+
+12
+00:00:57.631 --> 00:01:02.584
+If the sum is negative, the gate closes:
+the neuron returns 0.
+
+13
+00:01:02.664 --> 00:01:07.817
+If it is positive, the gate opens: the
+value passes through unchanged.
+
+14
+00:01:07.897 --> 00:01:13.015
+Only the output has no gate: it
+returns its sum directly.
+
+15
+00:01:13.761 --> 00:01:19.181
+Our data: the nine products from 1 × 1 to
+3 × 3. We follow the example 2 × 3.
+
+16
+00:01:19.261 --> 00:01:25.715
+The right answer, 6, is not used to compute the
+prediction: only to measure the error.
+
+17
+00:01:25.795 --> 00:01:31.906
+The network: 2 inputs, two layers of 2
+hidden neurons, 1 output. Random starting
+
+18
+00:01:31.986 --> 00:01:33.201
+weights, biases at 0.
+
+19
+00:01:33.361 --> 00:01:41.361
+The forward pass computes the neurons from
+left to right, one layer at a time.
+
+20
+00:02:09.928 --> 00:02:14.781
+The output combines h₃ and h₄: the network predicts
+1.547 instead of 6.
+
+21
+00:02:14.861 --> 00:02:19.048
+The gap is −4.453: the network aims far
+too low.
+
+22
+00:02:19.128 --> 00:02:24.015
+We square the gap: the loss is
+19.829.
+
+23
+00:02:24.095 --> 00:02:29.739
+We keep all the intermediate values:
+the backward pass will need them.
+
+24
+00:02:30.486 --> 00:02:36.306
+To measure the error, let us place the prediction
+and the right answer on a number line.
+
+25
+00:02:36.386 --> 00:02:39.239
+The gap between the two is −4.453.
+
+26
+00:02:39.319 --> 00:02:45.239
+We square it: large errors
+weigh much more than small ones.
+
+27
+00:02:45.319 --> 00:02:49.539
+This square, 19.829, is the loss: the squared
+error.
+
+28
+00:02:49.619 --> 00:02:54.639
+Each example has its own square. It is 3 × 3
+that is the furthest off.
+
+29
+00:02:54.719 --> 00:02:59.739
+The average of the nine squares gives the mean
+squared error (MSE).
+
+30
+00:02:59.819 --> 00:03:05.927
+To reduce the loss, we need to know which
+number to change, and by how much. Three tools
+
+31
+00:03:06.007 --> 00:03:07.222
+will tell us.
+
+32
+00:03:08.049 --> 00:03:14.188
+Tool 1, gradient descent: to
+find the bottom of a curve, we follow the slope
+
+33
+00:03:14.268 --> 00:03:15.056
+downwards.
+
+34
+00:03:15.216 --> 00:03:19.669
+We start from x = 3. The slope there is 8: we
+step back by 0.1 × 8.
+
+35
+00:03:19.749 --> 00:03:23.669
+At each step the slope shrinks, and so does the
+step.
+
+36
+00:03:23.749 --> 00:03:28.302
+After 30 steps, x ≈ −0.995: we are almost at the
+bottom, at x = −1.
+
+37
+00:03:28.382 --> 00:03:34.754
+Tool 2, partial derivatives: when a
+function has two inputs, each has its own
+
+38
+00:03:34.834 --> 00:03:35.189
+slope.
+
+39
+00:03:35.349 --> 00:03:43.527
+We vary x alone, the other variable stays
+fixed: its slope can be read on an ordinary
+
+40
+00:03:43.607 --> 00:03:44.522
+curve.
+
+41
+00:03:44.682 --> 00:03:52.861
+We vary y alone, the other variable stays
+fixed: its slope can be read on an ordinary
+
+42
+00:03:52.941 --> 00:03:53.856
+curve.
+
+43
+00:03:54.016 --> 00:03:59.736
+Gradient descent works the same way: each
+input goes down its own slope.
+
+44
+00:03:59.816 --> 00:04:03.736
+After 30 steps, we reach (−1, 2), at the bottom of the
+bowl.
+
+45
+00:04:03.816 --> 00:04:10.336
+Remember: a partial derivative measures the
+slope when only one variable moves.
+
+46
+00:04:10.416 --> 00:04:16.802
+In the network, the loss has 15 inputs. Let us
+vary a single weight, w₁₀, from 0.6 to 0.61.
+
+47
+00:04:16.882 --> 00:04:20.869
+The loss drops from 19.829 to 19.648.
+
+48
+00:04:20.949 --> 00:04:26.336
+Slope ≈ −0.181
+0.01 ≈ −18: increasing w₁₀
+lowers the loss.
+
+49
+00:04:26.416 --> 00:04:32.369
+We need a slope like this one for each
+of the 15 numbers: that is the gradient.
+
+50
+00:04:32.449 --> 00:04:37.302
+Each number is then moved in the direction
+opposite to its slope.
+
+51
+00:04:37.382 --> 00:04:43.164
+Moving the numbers one by one would be slow. The
+chain rule will do better.
+
+52
+00:04:43.911 --> 00:04:49.664
+Tool 3, the chain rule: the slope
+of a function placed inside another.
+
+53
+00:04:49.744 --> 00:04:54.664
+We split y = (3x + 1)² into two steps:
+u = 3x + 1, then y = u².
+
+54
+00:04:54.744 --> 00:05:00.331
+Each step has its local slope: 3 for the
+first, 2u = 8 for the second.
+
+55
+00:05:00.411 --> 00:05:04.897
+Let us nudge x by 0.01: u moves by 0.03, then y
+by about 0.24.
+
+56
+00:05:04.977 --> 00:05:09.464
+Along a path, the slopes
+multiply: 8 × 3 = 24.
+
+57
+00:05:09.544 --> 00:05:15.564
+With this slope, we can run gradient
+descent on the nested function.
+
+58
+00:05:15.644 --> 00:05:19.631
+In 26 steps, x gets close to −1/3, where
+3x + 1 = 0.
+
+59
+00:05:19.711 --> 00:05:23.831
+And what if x reaches y by two paths? Here,
+y = 3x + x².
+
+60
+00:05:23.911 --> 00:05:28.431
+The nudge is shared: +0.03 along the top,
++0.02 along the bottom.
+
+61
+00:05:28.511 --> 00:05:33.764
+Where the paths meet, the effects
+add up: 3 + 2 = 5.
+
+62
+00:05:33.844 --> 00:05:38.962
+Along a path, we multiply; across several
+paths, we add.
+
+63
+00:05:39.709 --> 00:05:44.362
+Each value in the network is computed from
+the previous ones.
+
+64
+00:05:44.442 --> 00:05:50.829
+By replacing each value with its formula,
+the whole network becomes a single expression.
+
+65
+00:05:50.909 --> 00:05:57.068
+The example is fixed; only the 15 numbers
+vary. The loss is a function of these 15
+
+66
+00:05:57.148 --> 00:05:57.649
+numbers.
+
+67
+00:05:57.809 --> 00:06:03.470
+A neural network is just a large
+nested function: the three tools
+
+68
+00:06:03.550 --> 00:06:04.415
+apply.
+
+69
+00:06:04.575 --> 00:06:10.595
+The chain multiplies local slopes, and there
+are only four kinds of pieces.
+
+70
+00:06:10.675 --> 00:06:26.056
+For a weight, the slope is its input. The
+ReLU gate lets through (× 1) or blocks (×
+
+71
+00:06:26.136 --> 00:06:26.595
+0).
+
+72
+00:06:31.473 --> 00:06:36.026
+Let us compute three gradients by hand,
+starting from the output.
+
+73
+00:06:36.106 --> 00:06:42.293
+w₁₀ is the simplest: slope of the loss
+(−8.906) × its input h₄ (2.04) = −18.168.
+
+74
+00:06:42.373 --> 00:06:48.490
+Check: nudging w₁₀ by 0.01 changes the
+loss by about −0.181. Slope ≈ −18: it
+
+75
+00:06:48.570 --> 00:06:49.146
+matches.
+
+76
+00:06:49.306 --> 00:06:55.059
+w₅ is one layer further: one more link
+in the chain. −8.906 × 1.9 × 1.7 ≈ −28.766.
+
+77
+00:06:55.139 --> 00:07:01.159
+w₁ is the hardest: h₁ reaches the
+output by two paths, via h₃ and via h₄.
+
+78
+00:07:01.239 --> 00:07:04.259
+We multiply along each path…
+
+79
+00:07:04.339 --> 00:07:10.123
+… we add where they meet, then
+multiply by the input x₁ = 2.
+
+80
+00:07:10.870 --> 00:07:15.023
+Let us write the full chain for each of the 15
+numbers.
+
+81
+00:07:15.103 --> 00:07:19.823
+The slope of the loss at the output appears in
+every line.
+
+82
+00:07:19.903 --> 00:07:23.090
+The path to h₃ keeps coming back…
+
+83
+00:07:23.170 --> 00:07:26.190
+… and so does the one to h₄.
+
+84
+00:07:26.270 --> 00:07:31.090
+Computing each line separately always redoes
+the same work.
+
+85
+00:07:31.170 --> 00:07:36.923
+The idea of backpropagation: compute
+each shared piece only once.
+
+86
+00:07:37.003 --> 00:07:41.957
+We give the shared piece a name: the
+gradient of the neuron, ∂L/∂h.
+
+87
+00:07:42.037 --> 00:07:48.223
+Each formula becomes short: gradient of the
+neuron × a local slope.
+
+88
+00:07:48.303 --> 00:07:52.090
+Let us look at a single edge, between h₃ and the
+output.
+
+89
+00:07:52.170 --> 00:07:58.023
+Going forward, the value crosses the edge
+multiplied by w₉: 0.17 × 1.9 = 0.323.
+
+90
+00:07:58.103 --> 00:08:04.159
+Going backward, the gradient of the output
+comes back along the same edge, multiplied by the
+
+91
+00:08:04.239 --> 00:08:04.743
+same w₉.
+
+92
+00:08:04.903 --> 00:08:07.823
+The gradient of h₃ is therefore −16.921.
+
+93
+00:08:07.903 --> 00:08:13.221
+In other words: if h₃ increases by 0.01, the
+loss drops by about 0.169.
+
+94
+00:08:14.734 --> 00:08:20.121
+The backward pass: we start from the output and
+go back up, layer by layer.
+
+95
+00:08:20.201 --> 00:08:24.187
+The gradient of the output:
+2 × (1.547 − 6) = −8.906.
+
+96
+00:08:24.267 --> 00:08:30.421
+Each neuron receives the gradients of the
+next layer, weighted by the weights, then
+
+97
+00:08:30.501 --> 00:08:32.141
+goes through its ReLU gate.
+
+98
+00:08:32.301 --> 00:08:37.054
+For h₁, the contributions from h₃ and from
+h₄ add up.
+
+99
+00:08:37.134 --> 00:08:42.048
+Gradient of a weight = gradient of the
+neuron × its input. Gradient of a
+
+100
+00:08:42.128 --> 00:08:44.074
+bias = gradient of the neuron.
+
+101
+00:08:44.234 --> 00:08:51.421
+The 15 gradients, obtained in a single backward
+pass. Five are zero, because h₂ is switched off.
+
+102
+00:08:51.501 --> 00:08:57.654
+This method was popularised in 1986 by
+Rumelhart, Hinton and Williams.
+
+103
+00:08:57.734 --> 00:09:03.318
+In short: each neuron gradient is
+computed once, then reused.
+
+104
+00:09:04.064 --> 00:09:09.951
+With the 15 gradients, we take a step: each
+number moves back by 0.005 × its slope.
+
+105
+00:09:10.031 --> 00:09:14.551
+The slope of w₁₀ is negative: w₁₀ increases,
+from 0.6 to 0.691.
+
+106
+00:09:14.631 --> 00:09:20.751
+The 15 numbers move at the same time. Those
+whose gradient is zero do not change.
+
+107
+00:09:20.831 --> 00:09:27.118
+A new forward pass: the prediction goes from
+1.547 to 3.23, the loss from 19.829 to 7.674.
+
+108
+00:09:27.198 --> 00:09:32.684
+After 10 steps on the single example 2 × 3, the
+network does answer 6 for 2 × 3…
+
+109
+00:09:32.764 --> 00:09:38.446
+… but it is wrong elsewhere: 7.368 for
+3 × 3. It must learn on all the
+
+110
+00:09:38.526 --> 00:09:39.102
+examples.
+
+111
+00:09:39.929 --> 00:09:46.216
+How many examples should we use at each step?
+Let us compare the gradient of w₁₀ for each choice.
+
+112
+00:09:46.296 --> 00:09:51.880
+One example at a time: fast, but the
+gradient varies a lot from one example to
+
+113
+00:09:51.960 --> 00:09:52.469
+another.
+
+114
+00:09:52.629 --> 00:09:58.709
+All the examples at once: the average,
+−10.307. Steady, but costly on large
+
+115
+00:09:58.789 --> 00:09:59.869
+datasets.
+
+116
+00:10:00.029 --> 00:10:05.716
+A few examples at a time, mini-batches:
+the compromise used in practice.
+
+117
+00:10:05.796 --> 00:10:11.749
+With only 9 examples, we can
+afford to use them all at each step.
+
+118
+00:10:11.829 --> 00:10:18.153
+Training: forward pass, backward pass,
+one step. At the start, all the answers are
+
+119
+00:10:18.233 --> 00:10:18.736
+wrong.
+
+120
+00:10:18.896 --> 00:10:22.816
+A single step: the mean error drops from 10.3 to
+6.5.
+
+121
+00:10:22.896 --> 00:10:26.682
+After 10 steps: 2.17. The answers are
+getting closer.
+
+122
+00:10:26.762 --> 00:10:31.549
+After 100 steps: 0.84. The large products
+are still approximate.
+
+123
+00:10:31.629 --> 00:10:36.282
+After 1,000 steps: 0.015. Almost all the
+cells are right.
+
+124
+00:10:36.362 --> 00:10:39.249
+After 2,000 steps: 0.0011.
+
+125
+00:10:39.329 --> 00:10:43.649
+All the answers are within 0.07 of the
+true product.
+
+126
+00:10:43.729 --> 00:10:48.969
+Careful: these are the training
+examples, not unseen
+
+127
+00:10:49.049 --> 00:10:49.634
+multiplications.
+
+128
+00:10:50.460 --> 00:10:56.047
+Let us recap. The network computes forward,
+and the loss measures its error.
+
+129
+00:10:56.127 --> 00:11:01.780
+Three tools: gradient descent, partial
+derivatives, the chain rule.
+
+130
+00:11:01.860 --> 00:11:07.971
+The network is a large nested function;
+the backward pass shares the work; we
+
+131
+00:11:08.051 --> 00:11:09.267
+repeat it 2,000 times.
+
+132
+00:11:09.427 --> 00:11:14.113
+And now, backpropagation clicks.

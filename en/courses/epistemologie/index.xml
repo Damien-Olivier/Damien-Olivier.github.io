@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Epistemology | Damien Olivier</title>
+    <link>https://Damien-Olivier.github.io/en/courses/epistemologie/</link>
+      <atom:link href="https://Damien-Olivier.github.io/en/courses/epistemologie/index.xml" rel="self" type="application/rss+xml" />
+    <description>Epistemology</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.</copyright><lastBuildDate>Thu, 20 Jan 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://Damien-Olivier.github.io/en/courses/epistemologie/featured.jpg</url>
+      <title>Epistemology</title>
+      <link>https://Damien-Olivier.github.io/en/courses/epistemologie/</link>
+    </image>
+    
+    <item>
+      <title>Course material</title>
+      <link>https://Damien-Olivier.github.io/en/courses/epistemologie/supportepistemo/</link>
+      <pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/epistemologie/supportepistemo/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;An &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursEpistemo/EpistemoIntro.html&#34; target=&#34;_blank&#34;&gt;introduction&lt;/a&gt; in which we ask what it means to know and what the nature of knowledge is.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursEpistemo/EspritCritique.html&#34; target=&#34;_blank&#34;&gt;Critical thinking&lt;/a&gt;, or &amp;ldquo;the art of telling what belongs to science from what belongs to belief&amp;rdquo; (Richard Monvoisin).&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

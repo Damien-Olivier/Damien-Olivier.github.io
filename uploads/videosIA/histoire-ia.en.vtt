@@ -1,0 +1,905 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.187
+Artificial intelligence: history and
+stakes. What do AI programs dream of?
+
+2
+00:00:06.267 --> 00:00:12.903
+Perhaps, like Philip K. Dick's androids,
+of electric sheep…
+
+3
+00:00:12.983 --> 00:00:19.824
+Intelligence is hard to define. Four
+points of view, depending on whether you are a mathematician,
+
+4
+00:00:19.904 --> 00:00:22.457
+a biologist, an inventor or an ethologist.
+
+5
+00:00:22.617 --> 00:00:28.185
+There is no single scale of
+intelligence: it is a web, with one axis
+
+6
+00:00:28.265 --> 00:00:29.923
+per field of expertise.
+
+7
+00:00:30.083 --> 00:00:35.967
+Being intelligent means solving
+problems, being an expert… and above all knowing how
+
+8
+00:00:36.047 --> 00:00:38.490
+to acquire new expertise.
+
+9
+00:00:38.650 --> 00:00:44.837
+Four ways to conceive AI: thinking or
+acting, humanly or rationally.
+
+10
+00:00:44.917 --> 00:00:51.550
+Weak AI imitates a behaviour. Strong AI
+would have cognitive states: it remains a
+
+11
+00:00:51.630 --> 00:00:53.457
+horizon, not a reality.
+
+12
+00:00:53.617 --> 00:00:59.297
+Here, doing AI means writing
+programs that compute what, for us,
+
+13
+00:00:59.377 --> 00:01:01.457
+would require intelligence.
+
+14
+00:01:01.617 --> 00:01:07.493
+Often with no exact solution in reasonable
+time: we look for a not-too-bad
+
+15
+00:01:07.573 --> 00:01:09.790
+answer, with heuristics.
+
+16
+00:01:09.950 --> 00:01:16.451
+And let us keep this in mind throughout the journey:
+these programs are just a sequence of
+
+17
+00:01:16.531 --> 00:01:17.035
+calculations.
+
+18
+00:01:17.845 --> 00:01:23.432
+Let us fly over the history of AI, from 1948 to the
+present day, in seven major periods.
+
+19
+00:01:23.512 --> 00:01:28.853
+1948-1960: the pioneers ask the
+questions… and coin the name "artificial
+
+20
+00:01:28.933 --> 00:01:29.952
+intelligence".
+
+21
+00:01:30.112 --> 00:01:34.599
+1961-1970: first applications and a lot
+of promises.
+
+22
+00:01:34.679 --> 00:01:40.899
+1971-1990: the money dries up, it is winter;
+expert systems, then neural
+
+23
+00:01:40.979 --> 00:01:43.119
+networks, restart the engine.
+
+24
+00:01:43.279 --> 00:01:49.732
+1991-2000: machines beat the champions
+of games, and autonomous robotics emerges.
+
+25
+00:01:49.812 --> 00:01:55.733
+2001-2010: autonomous robots and vehicles,
+in increasingly
+
+26
+00:01:55.813 --> 00:01:56.319
+open environments.
+
+27
+00:01:56.479 --> 00:02:01.732
+2011-2016: deep learning brings
+AI into everyday life.
+
+28
+00:02:01.812 --> 00:02:07.665
+2017 and beyond: generative AI produces
+text, images, sound and code.
+
+29
+00:02:07.745 --> 00:02:13.089
+The history of AI alternates between spectacular
+promises and "winters", when
+
+30
+00:02:13.169 --> 00:02:16.585
+results disappoint and funding
+disappears.
+
+31
+00:02:16.745 --> 00:02:22.540
+Many announcements were made; few
+came true on schedule.
+
+32
+00:02:22.620 --> 00:02:23.901
+Let us go back in time.
+
+33
+00:02:24.711 --> 00:02:31.728
+1948: to those who claim a machine will
+never think, John von Neumann replies with a
+
+34
+00:02:31.808 --> 00:02:32.118
+challenge.
+
+35
+00:02:32.278 --> 00:02:37.966
+1949: Claude Shannon describes how a
+computer could play chess, by
+
+36
+00:02:38.046 --> 00:02:39.985
+exploring a tree of moves.
+
+37
+00:02:40.145 --> 00:02:46.865
+Minimax: the opponent chooses the worst move
+for me, I choose the best of these worst ones.
+
+38
+00:02:46.945 --> 00:02:51.598
+Here, the best move guarantees 3, whatever
+the opponent does.
+
+39
+00:02:51.678 --> 00:02:58.383
+But with about 35 possible moves per
+position, the tree explodes: impossible to explore
+
+40
+00:02:58.463 --> 00:02:59.085
+everything.
+
+41
+00:02:59.245 --> 00:03:05.505
+1950: Alan Turing replaces "can a machine
+think?" with a game: the judge must
+
+42
+00:03:05.585 --> 00:03:07.018
+unmask the machine.
+
+43
+00:03:07.178 --> 00:03:13.903
+Descartes had already proposed two criteria to
+tell an automaton from a man: speech
+
+44
+00:03:13.983 --> 00:03:15.585
+and reasoned action.
+
+45
+00:03:15.745 --> 00:03:21.773
+1951: TuroChamp, Turing's chess
+program, run by hand for lack of a
+
+46
+00:03:21.853 --> 00:03:23.785
+powerful enough machine… it lost.
+
+47
+00:03:23.945 --> 00:03:30.710
+1954: the Georgetown–IBM experiment translates 60
+sentences from Russian into English. Machine translation is
+
+48
+00:03:30.790 --> 00:03:33.418
+promised for very soon.
+
+49
+00:03:33.578 --> 00:03:39.959
+Summer 1956: at the Dartmouth conference, McCarthy
+proposes the name "artificial intelligence".
+
+50
+00:03:40.039 --> 00:03:41.898
+The programme is ambitious.
+
+51
+00:03:42.708 --> 00:03:48.817
+1956: Arthur Samuel writes a
+checkers program that improves on its own, game after
+
+52
+00:03:48.897 --> 00:03:51.948
+game: machine learning is born.
+
+53
+00:03:52.108 --> 00:03:58.423
+The same year, Logic Theorist proves
+theorems of logic from the Principia Mathematica
+
+54
+00:03:58.503 --> 00:04:00.148
+of Russell and Whitehead.
+
+55
+00:04:00.308 --> 00:04:06.753
+1957: the General Problem Solver introduces
+heuristics: rules for exploring
+
+56
+00:04:06.833 --> 00:04:09.181
+the promising leads first.
+
+57
+00:04:09.341 --> 00:04:15.861
+1958: John McCarthy creates LISP, the language of
+symbolic AI, based on the lambda calculus.
+
+58
+00:04:15.941 --> 00:04:22.676
+A LISP program is a parenthesised list;
+recursion comes naturally: factorial
+
+59
+00:04:22.756 --> 00:04:24.948
+of 4 calls factorial of 3…
+
+60
+00:04:25.108 --> 00:04:30.876
+1958: Frank Rosenblatt builds the
+perceptron, an artificial neuron inspired by
+
+61
+00:04:30.956 --> 00:04:32.681
+McCulloch, Pitts and Hebb.
+
+62
+00:04:32.841 --> 00:04:38.665
+It learns by correcting its mistakes: for
+each misclassified example, it moves its
+
+63
+00:04:38.745 --> 00:04:40.681
+weights towards the right answer.
+
+64
+00:04:40.841 --> 00:04:46.775
+After 8 corrections, the line separates
+the two classes perfectly. But only a
+
+65
+00:04:46.855 --> 00:04:48.181
+straight line…
+
+66
+00:04:48.341 --> 00:04:54.599
+Game programs improve thanks to
+alpha-beta pruning: we stop exploring a
+
+67
+00:04:54.679 --> 00:04:57.448
+branch as soon as it is lost in advance.
+
+68
+00:04:57.608 --> 00:05:03.162
+Here, from leaf 2 onwards, the second branch
+is worth at most 2, less than the 3 already
+
+69
+00:05:03.242 --> 00:05:06.514
+guaranteed: its other 2 leaves are
+ignored.
+
+70
+00:05:06.674 --> 00:05:12.630
+1959: Gelernter's machine proves
+geometry theorems by reasoning
+
+71
+00:05:12.710 --> 00:05:14.323
+backwards, from the goal.
+
+72
+00:05:15.133 --> 00:05:21.093
+The 1960s: symbolic computation,
+Robinson's unification… the foundations of logical
+
+73
+00:05:21.173 --> 00:05:23.106
+AI are laid.
+
+74
+00:05:23.266 --> 00:05:29.093
+1965: ELIZA, by Joseph Weizenbaum, rephrases
+your sentences as questions. No
+
+75
+00:05:29.173 --> 00:05:32.273
+understanding at all, but the illusion works.
+
+76
+00:05:32.433 --> 00:05:38.350
+1965: Dendral, the first expert system,
+identifies molecules. 1967: Mac Hack beats
+
+77
+00:05:38.430 --> 00:05:41.206
+rated tournament chess players.
+
+78
+00:05:41.366 --> 00:05:47.934
+And Go? About 10 to the power of 170 positions,
+against 10 to the power of 44 for chess: the search
+
+79
+00:05:48.014 --> 00:05:50.006
+tree is out of reach.
+
+80
+00:05:50.166 --> 00:05:56.669
+As early as 1968, Albert Zobrist imagines another
+way: recognising patterns on the board,
+
+81
+00:05:56.749 --> 00:05:58.506
+as a player does.
+
+82
+00:05:58.666 --> 00:06:05.053
+1966 to 1972: Shakey, at SRI, is the first
+robot able to reason about its actions.
+
+83
+00:06:05.133 --> 00:06:11.388
+To move around, it uses A*: we first explore
+the cells whose cost so far plus
+
+84
+00:06:11.468 --> 00:06:14.306
+the remaining estimate is the lowest.
+
+85
+00:06:14.466 --> 00:06:21.176
+The shortest path is found after 41 cells
+explored, against 67 without a heuristic: we
+
+86
+00:06:21.256 --> 00:06:23.006
+avoid going through everything.
+
+87
+00:06:23.166 --> 00:06:29.402
+1969: in "Perceptrons", Minsky and Papert
+show that a perceptron only separates what
+
+88
+00:06:29.482 --> 00:06:31.340
+a straight line can separate.
+
+89
+00:06:31.500 --> 00:06:37.999
+Exclusive OR is the counter-example: no
+line puts the two orange points on one side
+
+90
+00:06:38.079 --> 00:06:40.073
+and the two blue ones on the other.
+
+91
+00:06:40.233 --> 00:06:46.441
+Neural networks are abandoned for
+more than ten years: this is the start of the first
+
+92
+00:06:46.521 --> 00:06:47.453
+AI winter.
+
+93
+00:06:48.263 --> 00:06:54.591
+1970: SHRDLU, by Terry Winograd, converses in
+English about a micro-world of blocks,
+
+94
+00:06:54.671 --> 00:06:56.103
+which it can manipulate.
+
+95
+00:06:56.263 --> 00:07:02.597
+It understands references, asks for
+clarification… but only in its small
+
+96
+00:07:02.677 --> 00:07:03.536
+closed world.
+
+97
+00:07:03.696 --> 00:07:09.685
+1972: in Marseille, Alain Colmerauer and
+Philippe Roussel create Prolog: you write
+
+98
+00:07:09.765 --> 00:07:12.469
+facts and rules, the machine deduces.
+
+99
+00:07:12.629 --> 00:07:18.302
+Andrés has no known grandchild:
+closed-world assumption, what is not
+
+100
+00:07:18.382 --> 00:07:20.603
+proved is considered false.
+
+101
+00:07:20.763 --> 00:07:27.040
+1974: MYCIN combines uncertain rules.
+Two clues at 0.6 and 0.4 give a
+
+102
+00:07:27.120 --> 00:07:28.436
+certainty of 0.76.
+
+103
+00:07:28.596 --> 00:07:34.945
+1975: Minsky proposes frames, templates
+with default values: a chair has four
+
+104
+00:07:35.025 --> 00:07:37.303
+legs, unless stated otherwise.
+
+105
+00:07:37.463 --> 00:07:43.662
+1978: Herbert Simon receives the Nobel
+Prize in Economics for bounded rationality: aiming
+
+106
+00:07:43.742 --> 00:07:46.303
+for the satisfactory rather than the optimal.
+
+107
+00:07:46.463 --> 00:07:52.313
+1979: non-monotonic logic makes it possible to
+revise a conclusion when new
+
+108
+00:07:52.393 --> 00:07:54.469
+information arrives.
+
+109
+00:07:54.629 --> 00:08:00.725
+1983: James Allen defines the possible
+relations between two time intervals, and
+
+110
+00:08:00.805 --> 00:08:02.736
+a table to compose them.
+
+111
+00:08:02.896 --> 00:08:08.945
+Before, meets, overlaps, starts,
+during, finishes, equals: with their inverses,
+
+112
+00:08:09.025 --> 00:08:10.748
+thirteen relations in all.
+
+113
+00:08:11.558 --> 00:08:17.593
+The 1980s: AI becomes an industry.
+LISP machines, expert systems, and Japan
+
+114
+00:08:17.673 --> 00:08:20.865
+launches its fifth-generation computers.
+
+115
+00:08:21.025 --> 00:08:27.928
+1987: the second winter. Dedicated machines are
+outdated, expert systems too costly to
+
+116
+00:08:28.008 --> 00:08:30.631
+maintain, the promises unkept.
+
+117
+00:08:30.791 --> 00:08:36.501
+1982: John Hopfield revives neural
+networks with a recurrent network that
+
+118
+00:08:36.581 --> 00:08:39.431
+works like an associative memory.
+
+119
+00:08:39.591 --> 00:08:44.978
+We store three letters, then present a
+T with 7 wrong pixels.
+
+120
+00:08:45.058 --> 00:08:50.966
+Neuron after neuron, the network descends towards
+the closest memory: the T is
+
+121
+00:08:51.046 --> 00:08:52.698
+recovered, with 0 errors.
+
+122
+00:08:52.858 --> 00:08:59.704
+In the mid-1980s: Kohonen maps,
+backpropagation of the gradient; people already talk
+
+123
+00:08:59.784 --> 00:09:01.531
+about deep learning.
+
+124
+00:09:01.691 --> 00:09:07.745
+1986: Rodney Brooks builds robots
+from simple behaviours stacked in
+
+125
+00:09:07.825 --> 00:09:10.598
+layers: the subsumption architecture.
+
+126
+00:09:10.758 --> 00:09:16.938
+The same year, Minsky describes the mind as
+a society of simple agents that, together,
+
+127
+00:09:17.018 --> 00:09:18.665
+become intelligent.
+
+128
+00:09:18.825 --> 00:09:24.495
+Around 1990, the notion of agent takes hold:
+perceiving through sensors, acting through
+
+129
+00:09:24.575 --> 00:09:27.011
+actuators, to reach a goal.
+
+130
+00:09:27.821 --> 00:09:33.547
+1979: BKG beats the world backgammon
+champion. Then two paths open up: the
+
+131
+00:09:33.627 --> 00:09:36.127
+power of computation, and learning.
+
+132
+00:09:36.287 --> 00:09:42.335
+1992: TD-Gammon learns backgammon by
+playing against itself, and discovers
+
+133
+00:09:42.415 --> 00:09:45.361
+strategies that champions will adopt.
+
+134
+00:09:45.521 --> 00:09:51.451
+1994: Chinook becomes world checkers
+champion. In 2007, the game is solved: played
+
+135
+00:09:51.531 --> 00:09:54.027
+well, the game is always a draw.
+
+136
+00:09:54.187 --> 00:10:00.274
+1997: Logistello crushes the world Othello
+champion, six games to nil.
+
+137
+00:10:00.354 --> 00:10:06.595
+1996: Garry Kasparov beats Deep Blue, four to
+two. A year later, the rematch changes
+
+138
+00:10:06.675 --> 00:10:07.394
+history.
+
+139
+00:10:07.554 --> 00:10:13.503
+1997: Deep Blue beats the world chess
+champion, three and a half to two and a half. Its
+
+140
+00:10:13.583 --> 00:10:15.727
+strength: computing power.
+
+141
+00:10:15.887 --> 00:10:21.707
+Deep Blue evaluated 200 million positions
+per second. In 2006, an ordinary PC at 8
+
+142
+00:10:21.787 --> 00:10:25.474
+million per second still beats the world
+champion.
+
+143
+00:10:26.284 --> 00:10:32.569
+1979: the Stanford Cart crosses a room
+avoiding obstacles. 1986: Dickmanns' car
+
+144
+00:10:32.649 --> 00:10:34.857
+drives on its own at 88 km/h.
+
+145
+00:10:35.017 --> 00:10:41.604
+1999: Sony markets AIBO, a robot dog
+that learns from its environment.
+
+146
+00:10:41.684 --> 00:10:47.622
+Around 2000, HAL is not here, but AI has
+spread everywhere: we no longer talk
+
+147
+00:10:47.702 --> 00:10:51.157
+about artificial intelligence, but about "smart"
+devices.
+
+148
+00:10:51.317 --> 00:10:57.722
+2004: the Roomba enters homes, and
+two NASA robots, Spirit and Opportunity,
+
+149
+00:10:57.802 --> 00:10:59.091
+land on Mars.
+
+150
+00:10:59.251 --> 00:11:05.839
+Planned for a few months, Opportunity drove
+until 2018: more than 45 km, longer than a
+
+151
+00:11:05.919 --> 00:11:06.491
+marathon.
+
+152
+00:11:06.651 --> 00:11:12.938
+2021: Perseverance. At 205 million
+kilometres, radio signals take more than 11 minutes:
+
+153
+00:11:13.018 --> 00:11:15.591
+impossible to drive it live.
+
+154
+00:11:15.751 --> 00:11:22.160
+2004: DARPA launches a race of autonomous
+vehicles in the desert. None reaches the
+
+155
+00:11:22.240 --> 00:11:22.524
+finish.
+
+156
+00:11:22.684 --> 00:11:28.869
+2005: Stanley, from Sebastian
+Thrun's team, wins. 2007: Boss wins the race
+
+157
+00:11:28.949 --> 00:11:29.524
+in town.
+
+158
+00:11:29.684 --> 00:11:35.958
+2005: Honda's humanoid ASIMO. 2009:
+Google hires the DARPA winners for
+
+159
+00:11:36.038 --> 00:11:37.402
+its self-driving car.
+
+160
+00:11:38.212 --> 00:11:44.360
+2011: IBM's Watson beats two
+Jeopardy! champions, an open-question game in
+
+161
+00:11:44.440 --> 00:11:45.519
+natural language.
+
+162
+00:11:45.679 --> 00:11:51.340
+The same year, Siri arrives on
+phones: recognising the voice, understanding,
+
+163
+00:11:51.420 --> 00:11:53.852
+answering. AI fits in your pocket.
+
+164
+00:11:54.012 --> 00:12:00.039
+2012: AlexNet, a deep neural network,
+smashes the image recognition records.
+
+165
+00:12:00.119 --> 00:12:03.519
+2014: generative adversarial
+networks.
+
+166
+00:12:03.679 --> 00:12:10.219
+2015: thousands of researchers sign an
+open letter against autonomous weapons.
+
+167
+00:12:10.299 --> 00:12:13.152
+AI also raises ethical questions.
+
+168
+00:12:13.312 --> 00:12:20.106
+2015: DeepMind combines deep learning
+and reinforcement. A single program learns
+
+169
+00:12:20.186 --> 00:12:23.319
+dozens of Atari games from the pixels.
+
+170
+00:12:23.479 --> 00:12:29.811
+AlphaGo explores the Go tree with Monte Carlo
+simulations, but guided ones: one network says
+
+171
+00:12:29.891 --> 00:12:32.519
+where to search, another evaluates the board.
+
+172
+00:12:32.679 --> 00:12:38.971
+2015: AlphaGo beats the European champion. March
+2016: it beats Lee Sedol, one of the best
+
+173
+00:12:39.051 --> 00:12:41.119
+players in the world, four to one.
+
+174
+00:12:41.279 --> 00:12:47.058
+Go, with its 10 to the power of 170 positions,
+seemed out of reach. A triumph for
+
+175
+00:12:47.138 --> 00:12:48.866
+deep learning?
+
+176
+00:12:49.676 --> 00:12:56.022
+2017: AlphaGo Zero starts from the rules of the
+game alone. It has never seen a human game: it
+
+177
+00:12:56.102 --> 00:12:58.450
+learns by playing against itself.
+
+178
+00:12:58.610 --> 00:13:04.898
+The result: 100 wins to 0 against the version
+that beat Lee Sedol, 89 to 11 against
+
+179
+00:13:04.978 --> 00:13:05.983
+AlphaGo Master.
+
+180
+00:13:06.143 --> 00:13:12.596
+AlphaZero also learns chess and beats
+Stockfish, the best engine: 28 wins,
+
+181
+00:13:12.676 --> 00:13:15.750
+72 draws, no losses in 100 games.
+
+182
+00:13:15.910 --> 00:13:22.193
+2017: the Transformer architecture. It opens
+the era of large language models, and of
+
+183
+00:13:22.273 --> 00:13:23.350
+generative AI.
+
+184
+00:13:23.510 --> 00:13:29.720
+A language model only computes the
+probability of the next word, picks one…
+
+185
+00:13:29.800 --> 00:13:30.950
+then starts again.
+
+186
+00:13:31.110 --> 00:13:37.500
+That is the subject of the module on Transformers
+and LLMs. Here, let us remember that these are, once again
+
+187
+00:13:37.580 --> 00:13:39.298
+and as always, calculations.
+
+188
+00:13:40.108 --> 00:13:46.682
+Games served as a laboratory: it took
+decades between the first program and the
+
+189
+00:13:46.762 --> 00:13:48.614
+victory over the champions.
+
+190
+00:13:48.774 --> 00:13:54.651
+Promises often came decades before
+the results: machine
+
+191
+00:13:54.731 --> 00:13:56.948
+translation, thinking machines…
+
+192
+00:13:57.108 --> 00:14:03.491
+AI has swung between two schools: rules
+and logic, then neural networks,
+
+193
+00:14:03.571 --> 00:14:05.214
+which are back in force.
+
+194
+00:14:05.374 --> 00:14:11.670
+And the great successes owe as much to
+computing power and data as to
+
+195
+00:14:11.750 --> 00:14:12.914
+new ideas.
+
+196
+00:14:13.074 --> 00:14:18.728
+So, what do AI programs dream of? They
+do not dream: they compute.
+
+197
+00:14:18.808 --> 00:14:24.989
+It is up to us to understand these calculations, to judge
+their results, and to weigh the promises
+
+198
+00:14:25.069 --> 00:14:26.227
+made on their behalf.

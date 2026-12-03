@@ -1,0 +1,1286 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.3.0 for Hugo" />
+  
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Damien Olivier" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Files and collections This lab is inspired by the book Introduction to Programming in Java by Robert Sedgewick and Kevin Wayne.
+Introduction The goal is to build a spell checker that detects spelling mistakes and corrects them when possible." />
+
+  
+    <link rel="alternate" hreflang="fr" href="https://Damien-Olivier.github.io/courses/java/exos/correcteur/" />
+  
+  <link rel="alternate" hreflang="en-us" href="https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/" />
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    <meta name="theme-color" content="#3f51b5" />
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.70abd22c60a509b7c1a289a3b75ce838.css" />
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+  
+  
+  
+
+  
+
+  
+    <link rel="manifest" href="/en/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary" />
+  
+    <meta property="twitter:site" content="@https://twitter.com/EleveurDeK" />
+    <meta property="twitter:creator" content="@https://twitter.com/EleveurDeK" />
+  
+  <meta property="og:site_name" content="Damien Olivier" />
+  <meta property="og:url" content="https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/" />
+  <meta property="og:title" content="Spell checker | Damien Olivier" />
+  <meta property="og:description" content="Files and collections This lab is inspired by the book Introduction to Programming in Java by Robert Sedgewick and Kevin Wayne.
+Introduction The goal is to build a spell checker that detects spelling mistakes and corrects them when possible." /><meta property="og:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" />
+    <meta property="twitter:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
+  
+    
+      <meta
+        property="article:published_time"
+        content="2022-02-02T00:00:00&#43;00:00"
+      />
+    
+    <meta property="article:modified_time" content="2022-02-02T00:00:00&#43;00:00">
+  
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+
+  <title>Spell checker | Damien Olivier</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="1b3c10e9614154a970ca760826c1ac5d" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.1d309c6b3f55725f8869af2651084961.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#about"><span>About</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/en/courses/"><span>Teaching</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#talks"><span>Talks</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#projects"><span>Research</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#featured"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+      
+      
+        
+          
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://twitter.com/EleveurDeK" data-toggle="tooltip" data-placement="bottom" title="Follow me on Twitter" target="_blank" rel="noopener" aria-label="Follow me on Twitter">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+        
+      
+
+      
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown theme-dropdown">
+        <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item js-set-theme-light">
+            <span>Light</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-dark">
+            <span>Dark</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-auto">
+            <span>Automatic</span>
+          </a>
+        </div>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown i18n-dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+           aria-haspopup="true" aria-label="Languages">
+          <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">English</span></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-item dropdown-item-active">
+            <span>English</span>
+          </div>
+          
+          <a class="dropdown-item" href="https://Damien-Olivier.github.io/courses/java/exos/correcteur/">
+            <span>Français</span>
+          </a>
+          
+        </div>
+      </li>
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+
+
+
+<div class="container-fluid docs">
+  <div class="row flex-xl-nowrap">
+    <div class="col-12 col-md-3 col-xl-2 docs-sidebar">
+      <form class="docs-search d-flex align-items-center">
+  <button class="btn docs-toggle d-md-none p-0 mr-md-3 w-100" type="button" data-toggle="collapse" data-target="#docs-nav" aria-controls="docs-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    <div class="d-flex">
+      <span class="d-md-none pl-1 flex-grow-1 text-left overflow-hidden">
+        
+          Advanced Java
+        
+      </span>
+      <span><i class="fas fa-chevron-down"></i></span>
+    </div>
+  </button>
+
+  
+  <button class="form-control sidebar-search js-search d-none d-md-flex">
+    <i class="fas fa-search pr-2"></i>
+    <span class="sidebar-search-text">Search...</span>
+    <span class="sidebar-search-shortcut">/</span>
+  </button>
+  
+</form>
+
+<nav class="collapse docs-links" id="docs-nav">
+  
+  
+  
+  
+  
+  
+
+  
+  
+    
+
+    
+      
+
+      <ul class="nav docs-sidenav">
+        <li><a href="/en/courses/"><i class="fas fa-arrow-left pr-1"></i>Teaching</a></li>
+      </ul>
+
+      
+      
+        
+          
+        
+      
+
+
+  
+    
+    
+    
+    
+      
+    
+    
+
+    
+      <div class="docs-toc-item">
+        <a class="docs-toc-link " href="/en/courses/java/">Advanced Java</a>
+    
+      
+        <ul class="nav docs-sidenav">
+      
+
+
+  <li class=""><a href="/en/courses/java/coursjava/">Course material</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/tdjava/">Exercises</a></li>
+
+
+
+  <li class="active"><a href="/en/courses/java/exos/correcteur/">Spell checker</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/exos/fichiersmesures/">Measurement files</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/exos/threads/">Threads</a></li>
+
+      
+        </ul>
+      
+    
+
+    
+      </div>
+    
+
+    
+  
+</nav>
+
+    </div>
+
+    
+    
+    <div class="d-none d-xl-block col-xl-2 docs-toc">
+      
+
+      <ul class="nav toc-top">
+        <li><a href="#" id="back_to_top" class="docs-toc-title">Contents</a></li>
+      </ul>
+
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#introduction">Introduction</a></li>
+    <li><a href="#principle">Principle</a></li>
+    <li><a href="#implementation">Implementation</a>
+      <ul>
+        <li><a href="#checking-a-text">Checking a text</a></li>
+        <li><a href="#correcting-the-text">Correcting the text</a></li>
+      </ul>
+    </li>
+    <li><a href="#resources">Resources</a></li>
+  </ul>
+</nav>
+
+      
+    </div>
+    
+
+    <main class="col-12 col-md-9 col-xl-8 py-md-3 pl-md-5 docs-content" role="main">
+
+      <article class="article">
+
+        <div class="docs-article-container">
+          
+            
+  <nav class="d-none d-md-flex" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      
+  
+  
+  
+
+  <li class="breadcrumb-item">
+    <a href="/en/">
+      
+        Home
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/">
+      
+        Teaching
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/java/">
+      
+        Advanced Java
+      
+    </a>
+  </li>
+
+
+      <li class="breadcrumb-item active" aria-current="page">
+        Spell checker
+      </li>
+    </ol>
+  </nav>
+
+
+          
+
+          <h1>Spell checker</h1>
+
+          <div class="article-style">
+            <h1 id="files-and-collections">Files and collections</h1>
+<p>This lab is inspired by the book <strong>Introduction to Programming in Java</strong> by Robert Sedgewick and Kevin Wayne.</p>
+<h2 id="introduction">Introduction</h2>
+<p>The goal is to build a spell checker that detects spelling mistakes and corrects them when possible. The program is only a sketch, but it shows an approach commonly used in computer science, based on a corpus. The corpus and the texts to check are in French.</p>
+<h2 id="principle">Principle</h2>
+<p>The method is simple: build a &ldquo;dictionary&rdquo;, and when a word is not in it, consider it misspelled.</p>
+<p>Building such a dictionary from scratch is hard and tedious. You would have to list every known word of a language&hellip; and add verb conjugations, feminine and plural forms of nouns, proper nouns, acronyms&hellip; A dictionary usually lists the lemma (e.g. the infinitive of a verb) and its inflections (e.g. its conjugation).</p>
+<p>Another way is to use a corpus of texts assumed to be correctly spelled and to collect the words automatically to generate the dictionary. If the corpus is large and diverse enough, we can hope to obtain a usable system. The limits of this idea will not escape you!</p>
+<h2 id="implementation">Implementation</h2>
+<p>We proceed in two steps: finding the incorrect (or presumed incorrect) words, then correcting them.</p>
+<h3 id="checking-a-text">Checking a text</h3>
+<p>You must be able to build the dictionary from a corpus of text files, then use it to detect spelling mistakes. The implementation choices imposed below are not necessarily the best ones. Their main purpose is to make you use collections and files.</p>
+<p>The dictionary is stored in a map <code>HashMap&lt;K, V&gt;</code>. The word is the key and the value is the number of occurrences of the word in the corpus.</p>
+<p>First, write a class <code>UtilitaireFichier</code> that includes in particular the following methods:</p>
+<ul>
+<li><code>public static ArrayList&lt;File&gt; listeRepertoire(String nomDuRepertoire)</code>. This method returns all the files with the <code>.txt</code> extension in a given directory. If the directory is empty, your method must throw an exception of type <code>RepertoireVideException</code>, which you will have defined beforehand.</li>
+<li><code>public static String LireFichier(File f)</code>. This method returns the content of a text file. Empty lines are removed and the newline character (&quot;\n&quot;) is replaced by a space.
+This class must belong to a package <code>utilfic</code>.</li>
+</ul>
+<p>If you have trouble writing these methods, you can use this [[Attach:UtilitaireFichier.java|solution]].</p>
+<p>Now create a class <code>Dictionnaire</code> that builds the dictionary from a set of documents. You are given the name of the directory containing the documents with the <code>.txt</code> extension. The dictionary is a map <code>HashMap&lt;String, Integer&gt;</code>: the key is the word and the value is the number of times the word appears in the documents.</p>
+<p>Now on to correction. Assume the text has no punctuation and that all words are in lower case. Define a class <code>Correction</code> holding the dictionary and the text to correct. Its method <code>corrige</code> must return an <code>ArrayList</code> of booleans with the same number of elements as the list describing the text. The n^th^ element of the list corresponds to the n^th^ word of the text. It is true if the word appears in the dictionary, false otherwise. For example, if the input text is <code>ceci estt un exemple</code>, the function returns <code>true, false, true, true</code>. Complete your class with a method <code>afficheTexteAnnote()</code> that displays the annotated text. Incorrect words could be printed in red, for example, or surrounded by two asterisks.</p>
+<p>You still need to write a class <code>MainCorrection</code> to test it all. The user must first be able to type the text on the keyboard and give the directory containing the corpus used to build the dictionary. Also test the error cases.</p>
+<h3 id="correcting-the-text">Correcting the text</h3>
+<p>We can now detect misspelled words, or more precisely words that are not in our dictionary. We now want to correct them automatically, in two steps:</p>
+<ul>
+<li>for each word presumed wrong, generate the set of possible words;</li>
+<li>give each correction a score: the higher it is, the more likely the suggested word is correct.
+Correcting therefore means replacing the wrong word with the one that has the best score.</li>
+</ul>
+<h4 id="the-set-of-possible-corrections">The set of possible corrections</h4>
+<p>First, let us introduce the edit distance (or Levenshtein distance), which is widely used. For two strings, this distance is the number of characters to delete, insert or replace to go from one string to the other. It measures how similar two strings are.
+One application of this distance is spell checking. For a misspelled word, we look in the dictionary for the words whose <em>Levenshtein</em> distance to the typed word is below a given limit. You can try it, but you will find that it is rather slow. Instead we use a heuristic based on the observation that the distance between a wrong word and its correction is usually 1. It is therefore enough to generate all the following words:</p>
+<ul>
+<li>those with one more character than the word;</li>
+<li>those with one character fewer than the word;</li>
+<li>those with one character different from the word;</li>
+<li>those with two consecutive characters swapped (&ldquo;abc&rdquo; gives &ldquo;bac&rdquo; and &ldquo;acb&rdquo;).</li>
+</ul>
+<p>To keep things simple, words are written in lower case and the alphabet has [[https://fr.wikipedia.org/wiki/Alphabet_fran%C3%A7ais|42 letters]] (the 26 basic letters a..z, 13 accented vowels, ç, œ and æ).</p>
+<blockquote>
+<p>How many words generated with the rules above does the set of candidate corrections contain if the word to correct has n letters?\
+How many words are at Levenshtein distance 2 from a word of n letters?</p>
+</blockquote>
+<p>To generate the candidate corrections, define four methods (<code>ArrayList&lt;String&gt; candidatsInsertion(String)</code>, <code>ArrayList&lt;String&gt; candidatsDeletion(String)</code>, <code>ArrayList&lt;String&gt; candidatsSubstitution(String)</code>, <code>ArrayList&lt;String&gt; candidatsInversion(String)</code>) matching the transformation rules above.</p>
+<h4 id="correction">Correction</h4>
+<p>The most likely correction is chosen by giving each candidate a score. The higher it is, the more likely it is the correct spelling of the word. This score is the number of occurrences of the word in the reference corpus.</p>
+<p>To sum up, given a word to correct, you must:</p>
+<ol>
+<li>Generate all possible corrections using the methods <code>ArrayList&lt;String&gt; candidatsInsertion(String)</code>, <code>ArrayList&lt;String&gt; candidatsDeletion(String)</code>, <code>ArrayList&lt;String&gt; candidatsSubstitution(String)</code>, <code>ArrayList&lt;String&gt; candidatsInversion(String)</code>;</li>
+<li>Compute the score of each possible correction; you need to write a new method for this;</li>
+<li>Find the correction with the best score. If several corrections have the same score, pick one at random.</li>
+</ol>
+<p>Finish by writing a method <code>correction</code> that takes a misspelled word and returns its correction, if there is one.</p>
+<p>You should now be able to take a text as input and return it corrected. The text can be given either as a file or typed in the console.</p>
+<h2 id="resources">Resources</h2>
+<p>The first corpus is made of 6 French books from <a href="http://www.gutenberg.org/" target="_blank" rel="noopener">Project Gutenberg</a></p>
+<ul>
+<li><a href="/uploads/CorrectionTPJava/DicoJava/data.tar.bz2" target="_blank">The archive</a>: extract it into a directory and give that directory to your program.</li>
+<li>Histoires extraordinaires, by Edgar Allan Poe;</li>
+<li>Nouvelles histoires extraordinaires, by Edgar Allan Poe;</li>
+<li>Le barbier de Séville ou la précaution inutile, by Pierre Augustin Caron de Beaumarchais;</li>
+<li>Les épaves, by Charles Baudelaire;</li>
+<li>Correspondance inédite, by Hector Berlioz;</li>
+<li>Les Fleurs du Mal, by Charles Baudelaire.</li>
+</ul>
+<p>The texts are pre-processed (chapter headings, special characters and punctuation removed&hellip;) and segmented so that each word is preceded and followed by a single space. In the end, this corpus has 388,476 words (which is very, very small by today&rsquo;s standards).</p>
+<p>The <a href="/uploads/CorrectionTPJava/DicoJava/wikipedia.txt.bz2" target="_blank">second corpus</a> is larger; it comes from the French Wikipedia and has been pre-processed. It contains 4,162,309 words.</p>
+
+          </div>
+
+          
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/en/tag/tutorial/">Tutorial</a>
+  
+  <a class="badge badge-light" href="/en/tag/java/">Java</a>
+  
+</div>
+
+
+
+          
+          
+          <div class="article-widget">
+            
+<div class="post-nav">
+  
+  
+  
+  <div class="post-nav-item">
+    <div class="meta-nav">Previous</div>
+    <a href="/en/courses/java/tdjava/" rel="next">Exercises</a>
+  </div>
+  
+  
+  
+  <div class="post-nav-item">
+    <div class="meta-nav">Next</div>
+    <a href="/en/courses/java/exos/fichiersmesures/" rel="prev">Measurement files</a>
+  </div>
+  
+</div>
+
+          </div>
+          
+        </div>
+
+        <div class="body-footer">
+          <p>Last updated on Wednesday, 02 Feb 2022</p>
+
+          
+
+
+
+
+
+          
+
+
+
+
+          
+
+
+  
+  
+  <div class="article-widget content-widget-hr">
+    <h3>Related</h3>
+    <ul>
+      
+      <li><a href="/en/courses/java/exos/fichiersmesures/">Measurement files</a></li>
+      
+      <li><a href="/en/courses/java/exos/threads/">Using threads</a></li>
+      
+      <li><a href="/en/courses/java/tdjava/">Exercises</a></li>
+      
+      <li><a href="/en/courses/java/coursjava/">Course material</a></li>
+      
+    </ul>
+  </div>
+  
+
+
+
+        </div>
+
+      </article>
+
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+  <p class="powered-by">
+    © Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.
+  </p>
+  
+
+  
+  
+
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+  </p>
+</footer>
+
+
+    </main>
+  </div>
+</div>
+
+  </div>
+
+  <div class="page-footer">
+    
+    
+  </div>
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.39c2c2890f0b42f46fe5d6e8216f4117.js"></script>
+
+    
+    
+    
+      
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      
+
+      
+      
+
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.8.4/mermaid.min.js" integrity="sha512-as1BF4+iHZ3BVO6LLDQ7zrbvTXM+c/1iZ1qII/c3c4L8Rn5tHLpFUtpaEtBNS92f+xGsCzsD7b62XP3XYap6oA==" crossorigin="anonymous" title="mermaid"></script>
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/highlight.min.js" integrity="sha512-TDKKr+IvoqZnPzc3l35hdjpHD0m+b2EC2SrLEgKDRWpxf2rFCxemkgvJ5kfU48ip+Y+m2XVKyOCD85ybtlZDmw==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/r.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/python.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/latex.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/java.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/en/js/wowchemy.min.044b7b922f06bf768cc5ef9d92a3dd10.js"></script>
+
+    
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+
+
+</body>
+</html>

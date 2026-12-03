@@ -1,0 +1,1351 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.3.0 for Hugo" />
+  
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Damien Olivier" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="This course follows the first-semester course that introduced the basics of Java." />
+
+  
+    <link rel="alternate" hreflang="fr" href="https://Damien-Olivier.github.io/courses/java/" />
+  
+  <link rel="alternate" hreflang="en-us" href="https://Damien-Olivier.github.io/en/courses/java/" />
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    <meta name="theme-color" content="#3f51b5" />
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.70abd22c60a509b7c1a289a3b75ce838.css" />
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+  
+  
+  
+
+  
+    <link rel="alternate" href="/en/courses/java/index.xml" type="application/rss+xml" title="Damien Olivier" />
+  
+
+  
+    <link rel="manifest" href="/en/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://Damien-Olivier.github.io/en/courses/java/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  <meta property="twitter:card" content="summary_large_image" />
+  
+    <meta property="twitter:site" content="@https://twitter.com/EleveurDeK" />
+    <meta property="twitter:creator" content="@https://twitter.com/EleveurDeK" />
+  
+  <meta property="og:site_name" content="Damien Olivier" />
+  <meta property="og:url" content="https://Damien-Olivier.github.io/en/courses/java/" />
+  <meta property="og:title" content="Advanced Java | Damien Olivier" />
+  <meta property="og:description" content="This course follows the first-semester course that introduced the basics of Java." /><meta property="og:image" content="https://Damien-Olivier.github.io/en/courses/java/featured.jpg" />
+    <meta property="twitter:image" content="https://Damien-Olivier.github.io/en/courses/java/featured.jpg" /><meta property="og:locale" content="en-us" />
+  
+    
+      <meta property="og:updated_time" content="2023-01-05T00:00:00&#43;00:00" />
+    
+  
+
+  
+
+
+
+  
+
+  
+
+
+
+
+
+  <title>Advanced Java | Damien Olivier</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="415f6a623c2e5c9813f5d0fe75831b4b" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.1d309c6b3f55725f8869af2651084961.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#about"><span>About</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/en/courses/"><span>Teaching</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#talks"><span>Talks</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#projects"><span>Research</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#featured"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+      
+      
+        
+          
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://twitter.com/EleveurDeK" data-toggle="tooltip" data-placement="bottom" title="Follow me on Twitter" target="_blank" rel="noopener" aria-label="Follow me on Twitter">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+        
+      
+
+      
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown theme-dropdown">
+        <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item js-set-theme-light">
+            <span>Light</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-dark">
+            <span>Dark</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-auto">
+            <span>Automatic</span>
+          </a>
+        </div>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown i18n-dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+           aria-haspopup="true" aria-label="Languages">
+          <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">English</span></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-item dropdown-item-active">
+            <span>English</span>
+          </div>
+          
+          <a class="dropdown-item" href="https://Damien-Olivier.github.io/courses/java/">
+            <span>Français</span>
+          </a>
+          
+        </div>
+      </li>
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+
+
+
+<div class="container-fluid docs">
+  <div class="row flex-xl-nowrap">
+    <div class="col-12 col-md-3 col-xl-2 docs-sidebar">
+      <form class="docs-search d-flex align-items-center">
+  <button class="btn docs-toggle d-md-none p-0 mr-md-3 w-100" type="button" data-toggle="collapse" data-target="#docs-nav" aria-controls="docs-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    <div class="d-flex">
+      <span class="d-md-none pl-1 flex-grow-1 text-left overflow-hidden">
+        
+          Teaching
+        
+      </span>
+      <span><i class="fas fa-chevron-down"></i></span>
+    </div>
+  </button>
+
+  
+  <button class="form-control sidebar-search js-search d-none d-md-flex">
+    <i class="fas fa-search pr-2"></i>
+    <span class="sidebar-search-text">Search...</span>
+    <span class="sidebar-search-shortcut">/</span>
+  </button>
+  
+</form>
+
+<nav class="collapse docs-links" id="docs-nav">
+  
+  
+  
+  
+  
+  
+
+  
+  
+    
+
+    
+      
+
+      <ul class="nav docs-sidenav">
+        <li><a href="/en/courses/"><i class="fas fa-arrow-left pr-1"></i>Teaching</a></li>
+      </ul>
+
+      
+      
+
+
+  
+    
+    
+    
+    
+      
+    
+    
+
+    
+      <div class="docs-toc-item">
+        <a class="docs-toc-link  active" href="/en/courses/java/">Advanced Java</a>
+    
+      
+        <ul class="nav docs-sidenav">
+      
+
+
+  <li class=""><a href="/en/courses/java/coursjava/">Course material</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/tdjava/">Exercises</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/exos/correcteur/">Spell checker</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/exos/fichiersmesures/">Measurement files</a></li>
+
+
+
+  <li class=""><a href="/en/courses/java/exos/threads/">Threads</a></li>
+
+      
+        </ul>
+      
+    
+
+    
+      </div>
+    
+
+    
+  
+</nav>
+
+    </div>
+
+    
+    
+    <div class="d-none d-xl-block col-xl-2 docs-toc">
+      
+
+      <ul class="nav toc-top">
+        <li><a href="#" id="back_to_top" class="docs-toc-title">Contents</a></li>
+      </ul>
+
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#a-bit-of-history">A bit of history</a>
+      <ul>
+        <li><a href="#basic-concepts">Basic concepts</a></li>
+      </ul>
+    </li>
+    <li><a href="#programme">Programme</a></li>
+    <li><a href="#course-material">Course material</a></li>
+    <li><a href="#sample-mid-term-and-final-exams">Sample mid-term and final exams</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#lecturers">Lecturers</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+
+      
+    </div>
+    
+
+    <main class="col-12 col-md-9 col-xl-8 py-md-3 pl-md-5 docs-content" role="main">
+
+      <article class="article">
+
+        <div class="docs-article-container">
+          
+            
+  <nav class="d-none d-md-flex" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      
+  
+  
+
+  <li class="breadcrumb-item">
+    <a href="/en/">
+      
+        Home
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/">
+      
+        Teaching
+      
+    </a>
+  </li>
+
+
+      <li class="breadcrumb-item active" aria-current="page">
+        Advanced Java
+      </li>
+    </ol>
+  </nav>
+
+
+          
+
+          <h1>Advanced Java</h1>
+
+          <div class="article-style">
+            <div class="alert alert-warning">
+  <div>
+    Classes are held by videoconference. The course is taught in French.
+  </div>
+</div>
+<div class="alert alert-note">
+  <div>
+    <p>More information is available on <a href="https://eureka.univ-lehavre.fr/course/view.php?id=4420" target="_blank" rel="noopener">eureka</a>:</p>
+<ul>
+<li>setting up a Java environment;</li>
+<li>additional exercises;</li>
+<li>&hellip;</li>
+</ul>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/courses/java/featured_hu65e0384245af973c85d4f2bc05760704_77151_48139222576ce3703744e9618beeca97.png 400w,
+               /en/courses/java/featured_hu65e0384245af973c85d4f2bc05760704_77151_33e90e14d4b4b9838f85163209b550f5.png 760w,
+               /en/courses/java/featured_hu65e0384245af973c85d4f2bc05760704_77151_1200x1200_fit_lanczos_3.png 1200w"
+               src="/en/courses/java/featured_hu65e0384245af973c85d4f2bc05760704_77151_48139222576ce3703744e9618beeca97.png"
+               width="15%"
+               height="760"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<details class="toc-inpage d-print-none d-xl-none " open>
+  <summary class="font-weight-bold">Table of Contents</summary>
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#a-bit-of-history">A bit of history</a>
+      <ul>
+        <li><a href="#basic-concepts">Basic concepts</a></li>
+      </ul>
+    </li>
+    <li><a href="#programme">Programme</a></li>
+    <li><a href="#course-material">Course material</a></li>
+    <li><a href="#sample-mid-term-and-final-exams">Sample mid-term and final exams</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#lecturers">Lecturers</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+</details>
+
+<h2 id="a-bit-of-history">A bit of history</h2>
+<p>Java is a technology made up of an object-oriented programming language and a runtime environment. Originally named Oak, it was created by James Gosling and Patrick Naughton at Sun Microsystems with the support of Bill Joy.</p>
+<div class="alert alert-note">
+  <div>
+    Oak was the first name given to Java. As that name was already taken, it was renamed Java after the (North American) slang word for the drink programmers consume the most, coffee, part of which is grown on the island of Java.
+  </div>
+</div>
+<p>The Java language was officially presented on 23 May 1995 at SunWorld.</p>
+<p>The Java concept is based on the Java language, the Java virtual machine and the Java API (the last two form the runtime environment, or JRE, for Java Runtime Environment).</p>
+<h3 id="basic-concepts">Basic concepts</h3>
+<p>The first feature of Java is that it is object-oriented. Everything, or almost everything, is an object&hellip; At the root of the object lies the class. The class supports encapsulation: it is a set of data and functions grouped in a single entity. A class is an abstract description of an object. The functions that operate on the data are called methods. Instantiating a class means creating an object based on it. To access a class, you declare an instance of it, an object. A class contains its declaration, variables and the definition of its methods. A class has two parts: a header and a body. The body can be split into 2 sections: the declaration of data and constants, often called attributes, and the definition of methods. Methods and data carry visibility modifiers that control their accessibility from components outside the class.</p>
+<p>The second feature of the language is portability: programs written in Java should run on several kinds of hardware. A programmer should be able to write a program once and run it on any computer. This is achieved by compiling the source code of a Java program into an intermediate pseudo-code called Java bytecode. The code is then run by a virtual machine, the JVM, a program written in native code for the target hardware that interprets the Java pseudo-code into code usable by that hardware. In addition, libraries give unified access to features specific to the target machine, such as graphics or networking. The Java language also supports parallelism and distribution.</p>
+<h2 id="programme">Programme</h2>
+<ol>
+<li>Quick review of the concepts seen in previous semesters
+<ul>
+<li>Introduction to Java;</li>
+<li>Types and control structures;</li>
+<li>Classes and objects in Java;</li>
+</ul>
+</li>
+<li>Exceptions;</li>
+<li>Inheritance;
+<ul>
+<li>Abstract classes;</li>
+<li>Polymorphism;</li>
+</ul>
+</li>
+<li>Generics
+<ul>
+<li>The Object class;</li>
+<li>Generic types</li>
+</ul>
+</li>
+<li>Collections;</li>
+<li>Input/output (files);</li>
+<li>Threads;</li>
+<li>Graphics and windowing (this part may not be covered);
+<ul>
+<li><code>JavaFX</code>.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="course-material">Course material</h2>
+
+
+  <ul class="list-unstyled">
+    
+      <li>
+        <h5><a href="/en/courses/java/coursjava/">Course material</a></h5>
+        <p>Here you will find the links to the slides presented in class during the semester (in French).
+</p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/java/tdjava/">Exercises</a></h5>
+        <p>Here you will find the tutorial and lab exercises (in French).
+</p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/java/exos/correcteur/">Spell checker</a></h5>
+        <p>Files and collections This lab is inspired by the book Introduction to Programming in Java by Robert Sedgewick and Kevin Wayne.
+Introduction The goal is to build a spell checker that detects spelling mistakes and corrects them when possible.</p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/java/exos/fichiersmesures/">Measurement files</a></h5>
+        <p>Putting the lecture on files into practice.
+Connected buoy Measurement files The Seine estuary is heavily industrialised, and water quality can be monitored with connected buoys that send measurements collected centrally.</p>
+      </li>
+    
+      <li>
+        <h5><a href="/en/courses/java/exos/threads/">Threads</a></h5>
+        <p>A heating story Consider a building heated by a single boiler, with 10 flats, each fitted with a control that raises or lowers the temperature of the boiler water. I know it is probably a bad idea, but it gives a simple problem that highlights the issues that can arise with threads.</p>
+      </li>
+    
+  </ul>
+
+
+<hr>
+<h2 id="sample-mid-term-and-final-exams">Sample mid-term and final exams</h2>
+<ul>
+<li><a href="/uploads/ExamJava/2018_2019Partiel.pdf" target="_blank">2019 mid-term exam</a> (in French).</li>
+<li><a href="/uploads/ExamJava/2020_2021Examen.pdf" target="_blank">2021 final exam</a> (in French).</li>
+</ul>
+<hr>
+<h2 id="references">References</h2>
+<p>This list is not exhaustive. I particularly recommend the online Java documentation and tutorials.</p>
+<ul>
+<li>Horstmann, C. S. (2019). <em>Core Java: volume I</em> (Eleventh edition). Boston: Pearson.</li>
+<li>Horstmann, C. S. (2016). <em>Core Java: volume II&ndash;advanced features</em> (10th edition). Boston, MA: Prentice Hall.</li>
+<li>Schildt, H. (2018). <em>Java. A beginner’s guide</em> (Eighth edition). New York: McGraw-Hill Education.</li>
+<li>Doudoux, J.M. (2019). <em>Développons en Java</em> (in French). <a href="http://www.jmdoudoux.fr/accueil_java.htm#dej" target="_blank" rel="noopener">http://www.jmdoudoux.fr/accueil_java.htm#dej</a></li>
+<li>Oracle (2021). <em>The Java Tutorials</em>. <a href="https://docs.oracle.com/javase/tutorial/" target="_blank" rel="noopener">https://docs.oracle.com/javase/tutorial/</a></li>
+<li>Oracle (2021). <em>Java® Platform, Standard Edition &amp; Java Development Kit Version 15 API Specification</em>. <a href="https://docs.oracle.com/en/java/javase/15/docs/api/index.html" target="_blank" rel="noopener">https://docs.oracle.com/en/java/javase/15/docs/api/index.html</a></li>
+</ul>
+<hr>
+<h2 id="lecturers">Lecturers</h2>
+<p><a href="/en/#contact">Damien Olivier</a></br>
+<a href="mailto:paulin.heleine@univ-lehavre.fr">Paulin Heleine</a></p>
+<hr>
+<h2 id="faq">FAQ</h2>
+<p><details class="spoiler "  id="spoiler-8">
+  <summary>Prerequisites</summary>
+  <p><ul>
+<li>The first-semester Java course of the second year.</li>
+<li>A good understanding of classes and objects.</li>
+<li>A good command of references.</li>
+</ul>
+</p>
+</details>
+<details class="spoiler "  id="spoiler-9">
+  <summary>Skills</summary>
+  <p><ul>
+<li>Master Java programming</li>
+<li>Know how to use the Java documentation</li>
+<li>Know and use the data structures provided by the core APIs</li>
+<li>Know how to store and use information in files</li>
+<li>Have basic notions of distributed programming</li>
+</ul>
+</p>
+</details></p>
+<details class="spoiler "  id="spoiler-10">
+  <summary>Assessment</summary>
+  <p>A mid-term exam in the middle of the semester and a final exam at the end. The mid-term may take the form of a project to hand in.
+Final mark: 1/3 mid-term + 2/3 final</p>
+</details>
+
+          </div>
+
+          
+
+
+
+          
+          
+          <div class="article-widget">
+            
+<div class="post-nav">
+  
+  
+</div>
+
+          </div>
+          
+        </div>
+
+        <div class="body-footer">
+          <p>Last updated on Thursday, 05 Jan 2023</p>
+
+          
+
+
+
+
+
+          
+
+
+
+
+          
+
+
+  
+  
+
+
+
+        </div>
+
+      </article>
+
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+  <p class="powered-by">
+    © Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.
+  </p>
+  
+
+  
+  
+
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+  </p>
+</footer>
+
+
+    </main>
+  </div>
+</div>
+
+  </div>
+
+  <div class="page-footer">
+    
+    
+  </div>
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.39c2c2890f0b42f46fe5d6e8216f4117.js"></script>
+
+    
+    
+    
+      
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      
+
+      
+      
+
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.8.4/mermaid.min.js" integrity="sha512-as1BF4+iHZ3BVO6LLDQ7zrbvTXM+c/1iZ1qII/c3c4L8Rn5tHLpFUtpaEtBNS92f+xGsCzsD7b62XP3XYap6oA==" crossorigin="anonymous" title="mermaid"></script>
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/highlight.min.js" integrity="sha512-TDKKr+IvoqZnPzc3l35hdjpHD0m+b2EC2SrLEgKDRWpxf2rFCxemkgvJ5kfU48ip+Y+m2XVKyOCD85ybtlZDmw==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/r.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/python.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/latex.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/java.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/en/js/wowchemy.min.044b7b922f06bf768cc5ef9d92a3dd10.js"></script>
+
+    
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+
+
+</body>
+</html>

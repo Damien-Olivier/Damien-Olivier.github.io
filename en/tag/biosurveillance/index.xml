@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Biosurveillance | Damien Olivier</title>
+    <link>https://Damien-Olivier.github.io/en/tag/biosurveillance/</link>
+      <atom:link href="https://Damien-Olivier.github.io/en/tag/biosurveillance/index.xml" rel="self" type="application/rss+xml" />
+    <description>Biosurveillance</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.</copyright><lastBuildDate>Mon, 27 Apr 2020 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png</url>
+      <title>Biosurveillance</title>
+      <link>https://Damien-Olivier.github.io/en/tag/biosurveillance/</link>
+    </image>
+    
+    <item>
+      <title>I-caging</title>
+      <link>https://Damien-Olivier.github.io/en/project/internal-project/</link>
+      <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/project/internal-project/</guid>
+      <description>&lt;p&gt;I-Caging® is part of the TIGA Smart Port City (SPC) programme run by the Le Havre Seine Métropole urban community. It brings together 83 public and private partners for 10 years in an investment plan of 222 million euros, to which the State contributes a 5.5 million euro grant and equity stakes. Université Le Havre Normandie, through the UMR-I 02 SEBIO and the EA LITIS, was a driving force in this project, which aims to define new development models for heavily anthropised territories, such as the industrial and port complex of the Seine axis, by becoming a national and international reference for environmental transition. SEBIO and the Laboratoire d&amp;rsquo;Informatique, du Traitement de l&amp;rsquo;Information et des Systèmes (LITIS, EA4108) develop and deploy instrumented cages for the active biomonitoring of aquatic environments. These are bio-based systems for autonomous and continuous monitoring: energy self-sufficient, communicating (4G, 5G, LoRa) and secure, they transmit the physico-chemical parameters and the toxicity level of the water using sensors and algorithms that analyse the behaviour of sentinel species. Together, these elements form a biomonitoring platform called I-Caging®, a registered trademark.
+The scientific vision, in the form of a research programme shared by the two laboratories, is combined with an economic vision. The project includes technology and scientific transfer, leading to the creation of a start-up, I-Caging System &amp;amp; Service. I-Caging® is part of a local and regional strategy, but also of the EU strategy for the protection of inland and marine waters, and aims to serve public and industrial stakeholders.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

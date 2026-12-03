@@ -1,0 +1,1789 @@
+<!DOCTYPE html><html lang="en-us" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.3.0 for Hugo" />
+  
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Damien Olivier" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Syllabus of the first-year Master&#39;s AI course — 7 modules, learning objectives, teaching hours, assessment and resources." />
+
+  
+    <link rel="alternate" hreflang="fr" href="https://Damien-Olivier.github.io/courses/ia/syllabus/" />
+  
+  <link rel="alternate" hreflang="en-us" href="https://Damien-Olivier.github.io/en/courses/ia/syllabus/" />
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    <meta name="theme-color" content="#3f51b5" />
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.70abd22c60a509b7c1a289a3b75ce838.css" />
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+  
+  
+  
+
+  
+
+  
+    <link rel="manifest" href="/en/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://Damien-Olivier.github.io/en/courses/ia/syllabus/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary" />
+  
+    <meta property="twitter:site" content="@https://twitter.com/EleveurDeK" />
+    <meta property="twitter:creator" content="@https://twitter.com/EleveurDeK" />
+  
+  <meta property="og:site_name" content="Damien Olivier" />
+  <meta property="og:url" content="https://Damien-Olivier.github.io/en/courses/ia/syllabus/" />
+  <meta property="og:title" content="Syllabus and learning objectives | Damien Olivier" />
+  <meta property="og:description" content="Syllabus of the first-year Master&#39;s AI course — 7 modules, learning objectives, teaching hours, assessment and resources." /><meta property="og:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" />
+    <meta property="twitter:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en-us" />
+  
+    
+      <meta
+        property="article:published_time"
+        content="2026-12-03T00:00:00&#43;00:00"
+      />
+    
+    <meta property="article:modified_time" content="2026-12-03T00:00:00&#43;00:00">
+  
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+
+  <title>Syllabus and learning objectives | Damien Olivier</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="809c16a6c6fe29366972c699106c8eaf" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.1d309c6b3f55725f8869af2651084961.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/en/">Damien Olivier</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#about"><span>About</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/en/courses/"><span>Teaching</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#talks"><span>Talks</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#projects"><span>Research</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#featured"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/en/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+      
+      
+        
+          
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://twitter.com/EleveurDeK" data-toggle="tooltip" data-placement="bottom" title="Follow me on Twitter" target="_blank" rel="noopener" aria-label="Follow me on Twitter">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+        
+      
+
+      
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown theme-dropdown">
+        <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item js-set-theme-light">
+            <span>Light</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-dark">
+            <span>Dark</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-auto">
+            <span>Automatic</span>
+          </a>
+        </div>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown i18n-dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+           aria-haspopup="true" aria-label="Languages">
+          <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">English</span></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-item dropdown-item-active">
+            <span>English</span>
+          </div>
+          
+          <a class="dropdown-item" href="https://Damien-Olivier.github.io/courses/ia/syllabus/">
+            <span>Français</span>
+          </a>
+          
+        </div>
+      </li>
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+
+
+
+<div class="container-fluid docs">
+  <div class="row flex-xl-nowrap">
+    <div class="col-12 col-md-3 col-xl-2 docs-sidebar">
+      <form class="docs-search d-flex align-items-center">
+  <button class="btn docs-toggle d-md-none p-0 mr-md-3 w-100" type="button" data-toggle="collapse" data-target="#docs-nav" aria-controls="docs-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    <div class="d-flex">
+      <span class="d-md-none pl-1 flex-grow-1 text-left overflow-hidden">
+        
+          AI
+        
+      </span>
+      <span><i class="fas fa-chevron-down"></i></span>
+    </div>
+  </button>
+
+  
+  <button class="form-control sidebar-search js-search d-none d-md-flex">
+    <i class="fas fa-search pr-2"></i>
+    <span class="sidebar-search-text">Search...</span>
+    <span class="sidebar-search-shortcut">/</span>
+  </button>
+  
+</form>
+
+<nav class="collapse docs-links" id="docs-nav">
+  
+  
+  
+  
+  
+  
+
+  
+  
+    
+
+    
+      
+
+      <ul class="nav docs-sidenav">
+        <li><a href="/en/courses/"><i class="fas fa-arrow-left pr-1"></i>Teaching</a></li>
+      </ul>
+
+      
+      
+        
+          
+        
+      
+
+
+  
+    
+    
+    
+    
+      
+    
+    
+
+    
+      <div class="docs-toc-item">
+        <a class="docs-toc-link " href="/en/courses/ia/">AI</a>
+    
+      
+        <ul class="nav docs-sidenav">
+      
+
+
+  <li class="active"><a href="/en/courses/ia/syllabus/">Syllabus</a></li>
+
+
+
+  <li class=""><a href="/en/courses/ia/videos/">Films</a></li>
+
+
+
+  <li class=""><a href="/en/courses/ia/coursia/">Course material</a></li>
+
+      
+        </ul>
+      
+    
+
+    
+      </div>
+    
+
+    
+  
+</nav>
+
+    </div>
+
+    
+    
+    <div class="d-none d-xl-block col-xl-2 docs-toc">
+      
+
+      <ul class="nav toc-top">
+        <li><a href="#" id="back_to_top" class="docs-toc-title">Contents</a></li>
+      </ul>
+
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#suggested-teaching-hours">Suggested teaching hours</a></li>
+    <li><a href="#course-learning-objectives">Course learning objectives</a></li>
+    <li><a href="#modules-and-detailed-objectives">Modules and detailed objectives</a>
+      <ul>
+        <li><a href="#m1--history-of-ai">M1 — History of AI</a></li>
+        <li><a href="#m2--problem-solving">M2 — Problem solving</a></li>
+        <li><a href="#m3--ai-and-games">M3 — AI and games</a></li>
+        <li><a href="#m4--knowledge-based-systems">M4 — Knowledge-based systems</a></li>
+        <li><a href="#m5--machine-learning">M5 — Machine learning</a></li>
+        <li><a href="#m6--neural-networks-and-backpropagation">M6 — Neural networks and backpropagation</a></li>
+        <li><a href="#m7--nlp-transformers-and-llms">M7 — NLP, Transformers and LLMs</a></li>
+      </ul>
+    </li>
+    <li><a href="#alignment-of-objectives-modules-and-activities">Alignment of objectives, modules and activities</a></li>
+    <li><a href="#assessment">Assessment</a>
+      <ul>
+        <li><a href="#marking-grid-for-the-project-and-the-oral-defence">Marking grid for the project and the oral defence</a></li>
+        <li><a href="#use-of-ai-tools">Use of AI tools</a></li>
+      </ul>
+    </li>
+    <li><a href="#resources">Resources</a></li>
+  </ul>
+</nav>
+
+      
+    </div>
+    
+
+    <main class="col-12 col-md-9 col-xl-8 py-md-3 pl-md-5 docs-content" role="main">
+
+      <article class="article">
+
+        <div class="docs-article-container">
+          
+            
+  <nav class="d-none d-md-flex" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      
+  
+  
+  
+
+  <li class="breadcrumb-item">
+    <a href="/en/">
+      
+        Home
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/">
+      
+        Teaching
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/en/courses/ia/">
+      
+        AI
+      
+    </a>
+  </li>
+
+
+      <li class="breadcrumb-item active" aria-current="page">
+        Syllabus
+      </li>
+    </ol>
+  </nav>
+
+
+          
+
+          <h1>Syllabus and learning objectives</h1>
+
+          <div class="article-style">
+            <div class="alert alert-note">
+  <div>
+    PDF version (in French): <a href="/uploads/Syllabus-IA-M1.pdf" target="_blank">download the syllabus</a> · Course films: <a href="../videos/">watch the videos</a>.
+  </div>
+</div>
+<details class="toc-inpage d-print-none d-xl-none " open>
+  <summary class="font-weight-bold">Table of Contents</summary>
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#suggested-teaching-hours">Suggested teaching hours</a></li>
+    <li><a href="#course-learning-objectives">Course learning objectives</a></li>
+    <li><a href="#modules-and-detailed-objectives">Modules and detailed objectives</a>
+      <ul>
+        <li><a href="#m1--history-of-ai">M1 — History of AI</a></li>
+        <li><a href="#m2--problem-solving">M2 — Problem solving</a></li>
+        <li><a href="#m3--ai-and-games">M3 — AI and games</a></li>
+        <li><a href="#m4--knowledge-based-systems">M4 — Knowledge-based systems</a></li>
+        <li><a href="#m5--machine-learning">M5 — Machine learning</a></li>
+        <li><a href="#m6--neural-networks-and-backpropagation">M6 — Neural networks and backpropagation</a></li>
+        <li><a href="#m7--nlp-transformers-and-llms">M7 — NLP, Transformers and LLMs</a></li>
+      </ul>
+    </li>
+    <li><a href="#alignment-of-objectives-modules-and-activities">Alignment of objectives, modules and activities</a></li>
+    <li><a href="#assessment">Assessment</a>
+      <ul>
+        <li><a href="#marking-grid-for-the-project-and-the-oral-defence">Marking grid for the project and the oral defence</a></li>
+        <li><a href="#use-of-ai-tools">Use of AI tools</a></li>
+      </ul>
+    </li>
+    <li><a href="#resources">Resources</a></li>
+  </ul>
+</nav>
+</details>
+
+<h2 id="overview">Overview</h2>
+<p>The course covers symbolic and connectionist AI in 7 modules, from the history of the field to LLMs and agents. Each module is built on a Git repository, a slide deck, a subtitled Manim film and its slide version. The idea behind the films is to let students follow the course at their own pace, pausing and going back over the parts they did not understand. They stand for the lectures and are made available to students ahead of the tutorials and lab sessions. They count towards teaching hours and can replace some or all of the lectures, as needed.</p>
+<ul>
+<li><strong>Audience</strong>: first-year Master&rsquo;s students in Computer Science, Université Le Havre Normandie; open in part or in full to any science student. The content can be spread over 2 years: final year of the Bachelor&rsquo;s and first year of the Master&rsquo;s, or first and second year of the Master&rsquo;s.</li>
+<li><strong>Prerequisites</strong>: Python programming (functions, classes, NumPy, Jupyter notebooks), graph algorithms, linear algebra (vectors, matrices, dot product), elementary probability and derivatives.</li>
+<li><strong>Teaching format</strong>: a flipped classroom is possible — the film (10 to 15 min) can be watched before the session; the session goes over the slides, then students work with the algorithms and notebooks.</li>
+<li><strong>Teaching hours</strong>: two scenarios are suggested below, 60 h or 42 h of contact time. These figures are of course to be adapted to local constraints.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Module</th>
+<th>Repository</th>
+<th>Film (<a href="../videos/">watch the films</a>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>History of AI</td>
+<td><code>HistoireDeL_IA</code></td>
+<td>14 min 25 + 8 min 16</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Problem solving</td>
+<td><code>IA-ResolutionDePb</code></td>
+<td>11 min 36</td>
+</tr>
+<tr>
+<td>3</td>
+<td>AI and games</td>
+<td><code>IA-Jeux</code></td>
+<td>11 min 28</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Knowledge-based systems</td>
+<td><code>IA-production_system</code></td>
+<td>14 min 27</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Machine learning</td>
+<td><code>IA-DesDonnees-M1</code>, module 01</td>
+<td>10 min 04</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Neural networks and backpropagation</td>
+<td><code>IA-DesDonnees-M1</code>, module 02 (<code>retropropagation-manim</code>)</td>
+<td>11 min 15</td>
+</tr>
+<tr>
+<td>7</td>
+<td>NLP, Transformers and LLMs</td>
+<td><code>IA-DesDonnees-M1</code>, module 03</td>
+<td>12 min 07</td>
+</tr>
+</tbody>
+</table>
+<h2 id="suggested-teaching-hours">Suggested teaching hours</h2>
+<p>Scenario A plans 60 contact hours for 6 ECTS; scenario B, as a flipped classroom, brings the course down to 42 h for 4 ECTS, with the films replacing part of the lectures.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Lectures (h)</th>
+<th>Tutorials (h)</th>
+<th>Labs (h)</th>
+<th>Total A (h)</th>
+<th>Total B (h)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 History of AI</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>M2 Problem solving</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>12</td>
+<td>8</td>
+</tr>
+<tr>
+<td>M3 AI and games</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>10</td>
+<td>7</td>
+</tr>
+<tr>
+<td>M4 Knowledge-based systems</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>10</td>
+<td>7</td>
+</tr>
+<tr>
+<td>M5 Machine learning</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>6</td>
+</tr>
+<tr>
+<td>M6 Backpropagation</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>M7 NLP, Transformers and LLMs</td>
+<td>3</td>
+<td>2</td>
+<td>5</td>
+<td>10</td>
+<td>8</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>21</strong></td>
+<td><strong>18</strong></td>
+<td><strong>21</strong></td>
+<td><strong>60</strong></td>
+<td><strong>42</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Scenario A (6 ECTS)</strong>: about 90 h of personal work on top of the 60 contact hours, including 1 h 35 of films, tutorial preparation and the pair project (about 30 h).</li>
+<li><strong>Scenario B (4 ECTS)</strong>: the films (1 h 35 in total, 8 films) are watched before each session; lectures become 1-hour question sessions per module, tutorials and labs are cut by a third; about 60 h of personal work.</li>
+<li>Labs require a computer room with Python 3.11 to 3.13; module M7 benefits from a GPU (to be arranged with LITIS) for the Transformer notebooks.</li>
+</ul>
+<h2 id="course-learning-objectives">Course learning objectives</h2>
+<p>The learning objectives are based on <strong>Bloom&rsquo;s taxonomy</strong> (as revised by Anderson and Krathwohl, 2001), a reference framework that orders cognitive skills from the simplest to the most complex (<em>remember, understand, apply, analyse, evaluate, create</em>). It helps state observable objectives with precise action verbs and raise expectations up to the higher levels (critical analysis and evaluation) in the first year of the Master&rsquo;s.</p>
+<p>By the end of the course, students should be able to:</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Learning objective (LO)</th>
+<th>Level (Bloom)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LO1</td>
+<td>Place an AI technique in the history of the field and distinguish symbolic AI, connectionist AI, weak AI and strong AI</td>
+<td>Understand</td>
+</tr>
+<tr>
+<td>LO2</td>
+<td>Formalise a real problem: state space, two-player game, constraint satisfaction problem, rule base or learning task</td>
+<td>Apply</td>
+</tr>
+<tr>
+<td>LO3</td>
+<td>Implement in Python the search, game, inference and learning algorithms seen in class, and check them with tests</td>
+<td>Apply</td>
+</tr>
+<tr>
+<td>LO4</td>
+<td>Trace an algorithm by hand on a small example (A*, alpha-beta, forward chaining, backpropagation, self-attention) and justify each step</td>
+<td>Analyse</td>
+</tr>
+<tr>
+<td>LO5</td>
+<td>Compare methods by their complexity, measured cost and guarantees (completeness, optimality, admissibility, convergence)</td>
+<td>Analyse</td>
+</tr>
+<tr>
+<td>LO6</td>
+<td>Choose and justify a method suited to a given problem, taking into account the data, the available computing power and the expected explainability</td>
+<td>Evaluate</td>
+</tr>
+<tr>
+<td>LO7</td>
+<td>Explain how an LLM works, from tokenisation to agents, and discuss its limits</td>
+<td>Understand</td>
+</tr>
+<tr>
+<td>LO8</td>
+<td>Take a critical view of the uses of AI: ethics, energy cost, regulation (AI Act), media announcements</td>
+<td>Evaluate</td>
+</tr>
+</tbody>
+</table>
+<h2 id="modules-and-detailed-objectives">Modules and detailed objectives</h2>
+<p>Each module lists its contents, then its learning objectives, numbered per module (M1.1, M1.2…): Mx for the module and Mx.x for the objective.</p>
+<h3 id="m1--history-of-ai">M1 — History of AI</h3>
+<p>Contents: intelligence(s), weak and strong AI; seven periods from 1948 to 2023 and the two AI winters; pioneers (Turing, Shannon, Dartmouth); symbolic AI (Logic Theorist, ELIZA, MYCIN, Prolog); games (Deep Blue, AlphaGo); robots; deep learning and the generative era; recent successes (ImageNet, ChatGPT, AlphaFold, AI Act); collective intelligence and artificial life.</p>
+<ol>
+<li><strong>M1.1</strong> Place the major milestones of AI from 1948 to 2026 on a timeline and explain the causes of the two winters.</li>
+<li><strong>M1.2</strong> Distinguish the four ways of defining AI (thinking or acting, humanly or rationally).</li>
+<li><strong>M1.3</strong> Distinguish supervised, unsupervised and reinforcement learning on an example.</li>
+<li><strong>M1.4</strong> Explain why games, and then ImageNet, served as test beds for AI.</li>
+<li><strong>M1.5</strong> Discuss a recent announcement (LLMs, agents, AI Act) by separating the fact, the promise and the ethical or energy issue.</li>
+</ol>
+<h3 id="m2--problem-solving">M2 — Problem solving</h3>
+<p>Contents: an 8-step problem-solving process; choosing a representation; state spaces (I, O, B); uninformed search (breadth-first, depth-first, uniform cost, iterative deepening, bidirectional); heuristic search (greedy, A, A*, IDA*, SMA*); admissibility and dominance; constraint satisfaction problems (backtracking, MRV, forward checking, AC-3, min-conflicts).</p>
+<ol>
+<li><strong>M2.1</strong> Formalise a problem as a state space: initial state, operators, goal test (wolf-goat-cabbage, sliding puzzle, Towers of Hanoi).</li>
+<li><strong>M2.2</strong> Trace breadth-first, depth-first, uniform-cost and A* search with the OPEN and CLOSED lists.</li>
+<li><strong>M2.3</strong> Compare strategies according to b, d and m: completeness, optimality, time and space complexity.</li>
+<li><strong>M2.4</strong> Design an admissible heuristic, show that $h_2$ dominates $h_1$ and measure the effective branching factor.</li>
+<li><strong>M2.5</strong> Model a CSP (V, D, C) and solve it with backtracking, MRV, forward checking and AC-3 (SEND + MORE = MONEY).</li>
+<li><strong>M2.6</strong> Choose a local search method (min-conflicts, simulated annealing, tabu search) for a large problem.</li>
+</ol>
+<h3 id="m3--ai-and-games">M3 — AI and games</h3>
+<p>Contents: two-player zero-sum games with perfect information; game tree; minimax and negamax; evaluation function; alpha-beta pruning and move ordering (Knuth–Moore); iterative deepening, transposition table and Zobrist hashing, killer moves, PVS; horizon effect and quiescence search; Deep Blue; MCTS/UCT; AlphaGo and AlphaZero.</p>
+<ol>
+<li><strong>M3.1</strong> Model a game (tic-tac-toe, Connect Four): states, moves, terminal test, utility.</li>
+<li><strong>M3.2</strong> Compute by hand the minimax value of a tree and the chosen move.</li>
+<li><strong>M3.3</strong> Trace alpha-beta, recording the window $[\alpha, \beta]$ and the cut-offs, and show that the value is the minimax value.</li>
+<li><strong>M3.4</strong> Explain the effect of move ordering (from $b^d$ to about $b^{(d/2)}$ leaves) and check it with a measurement.</li>
+<li><strong>M3.5</strong> Write an evaluation function and explain the horizon effect and quiescence search.</li>
+<li><strong>M3.6</strong> Describe what Deep Blue adds to alpha-beta, then what MCTS and AlphaZero change.</li>
+</ol>
+<h3 id="m4--knowledge-based-systems">M4 — Knowledge-based systems</h3>
+<p>Contents: declarative and procedural knowledge; architecture of an expert system; modes of reasoning; propositional and predicate logic, resolution and Prolog; rules and production systems; commutative and decomposable systems; AND/OR graphs and AO*; forward and backward chaining; ontologies, semantic networks, marker passing; frames and inheritance.</p>
+<ol>
+<li><strong>M4.1</strong> Distinguish declarative from procedural knowledge and describe the architecture of an expert system.</li>
+<li><strong>M4.2</strong> Translate statements into predicate logic and prove a conclusion by resolution (refutation).</li>
+<li><strong>M4.3</strong> Run forward and backward chaining on a rule base, cycle by cycle.</li>
+<li><strong>M4.4</strong> Represent a decomposable problem as an AND/OR graph and trace AO*.</li>
+<li><strong>M4.5</strong> Build a semantic network or frames and draw conclusions by inheritance and marker passing.</li>
+<li><strong>M4.6</strong> Compare the four modes of representation (logic, rules, networks, objects) and their limits.</li>
+</ol>
+<h3 id="m5--machine-learning">M5 — Machine learning</h3>
+<p>Contents: the model $\rightarrow$ cost $\rightarrow$ optimiser &ldquo;recipe&rdquo;; linear regression and MSE; logistic regression, sigmoid and log loss; gradient descent and learning rate; K-Means; PCA and explained variance; a map of the methods. <em>Running example</em>: Maya&rsquo;s 40 beehives and their 6 sensors.</p>
+<ol>
+<li><strong>M5.1</strong> Identify the model, the cost function and the optimiser of a learning method.</li>
+<li><strong>M5.2</strong> Fit a linear regression (closed-form solution and gradient descent) and interpret its parameters.</li>
+<li><strong>M5.3</strong> Train a logistic regression and choose a decision threshold.</li>
+<li><strong>M5.4</strong> Apply K-Means and PCA to real data and interpret the clusters and components.</li>
+<li><strong>M5.5</strong> Choose between regression, classification, clustering and dimensionality reduction for a given question.</li>
+</ol>
+<h3 id="m6--neural-networks-and-backpropagation">M6 — Neural networks and backpropagation</h3>
+<p>Contents: neuron, weights, bias, ReLU; forward pass; squared error; partial derivatives and gradient descent; chain rule; backpropagation (Rumelhart, Hinton and Williams, 1986); training on one example, full batch or mini-batch. <em>Running example</em>: a 2 $\rightarrow$ 2 $\rightarrow$ 2 $\rightarrow$ 1 network that learns to multiply.</p>
+<ol>
+<li><strong>M6.1</strong> Compute by hand the forward pass and the loss of a small network.</li>
+<li><strong>M6.2</strong> Apply the chain rule to obtain the gradient of a weight.</li>
+<li><strong>M6.3</strong> Explain why backpropagation computes all gradients in a single backward pass.</li>
+<li><strong>M6.4</strong> Implement a gradient descent step in NumPy and check the gradients numerically.</li>
+<li><strong>M6.5</strong> Compare training on one example, on the full batch and on mini-batches.</li>
+</ol>
+<h3 id="m7--nlp-transformers-and-llms">M7 — NLP, Transformers and LLMs</h3>
+<p>Contents: text representation (one-hot, subword tokenisation, embeddings, word2vec); cosine similarity and semantic search; NLP applications (named entities, TF-IDF, topics); RNNs and encoder-decoder; attention and self-attention (Q, K, V); the Transformer; pre-training, SFT, preference tuning, LoRA; inference, KV cache, RAG, tools and agents; evaluation and limits.</p>
+<ol>
+<li><strong>M7.1</strong> Tokenise a text and explain why dense embeddings replace one-hot encoding.</li>
+<li><strong>M7.2</strong> Compute a cosine similarity and build a simple semantic search.</li>
+<li><strong>M7.3</strong> Trace self-attention (Q, K, V, softmax, weighted sum) and give its cost O(T²d).</li>
+<li><strong>M7.4</strong> Describe a Transformer block and distinguish the BERT, GPT and T5 families.</li>
+<li><strong>M7.5</strong> Explain the life cycle of an LLM: pre-training, supervised fine-tuning, preference tuning.</li>
+<li><strong>M7.6</strong> Design a RAG system or a tool-using agent and identify its risks (hallucinations, cost, evaluation).</li>
+</ol>
+<h2 id="alignment-of-objectives-modules-and-activities">Alignment of objectives, modules and activities</h2>
+<p>Each course objective is worked on in at least two modules. ● = core objective of the module, ○ = secondary objective.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>LO1</th>
+<th>LO2</th>
+<th>LO3</th>
+<th>LO4</th>
+<th>LO5</th>
+<th>LO6</th>
+<th>LO7</th>
+<th>LO8</th>
+<th>Learning activities</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 History</td>
+<td>●</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td>Films, timeline to complete, debate on a recent announcement</td>
+</tr>
+<tr>
+<td>M2 Problem solving</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td></td>
+<td>OPEN/CLOSED lists by hand, sliding puzzle and CSP in Python</td>
+</tr>
+<tr>
+<td>M3 Games</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td></td>
+<td>Alpha-beta traces, Connect Four engine, node counts, 11 tests</td>
+</tr>
+<tr>
+<td>M4 Knowledge</td>
+<td>○</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td></td>
+<td></td>
+<td>Resolution, chaining cycle by cycle, AO*, frames</td>
+</tr>
+<tr>
+<td>M5 Machine learning</td>
+<td></td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td></td>
+<td>○</td>
+<td>Notebooks on Maya&rsquo;s beehives</td>
+</tr>
+<tr>
+<td>M6 Backpropagation</td>
+<td></td>
+<td></td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td>○</td>
+<td></td>
+<td>The 2 × 3 example by hand, NumPy notebook, 5 exercises</td>
+</tr>
+<tr>
+<td>M7 NLP and LLMs</td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>Notebooks from tokenisation to Transformers, mini-RAG</td>
+</tr>
+</tbody>
+</table>
+<h2 id="assessment">Assessment</h2>
+<p>A proposal to be adjusted: four assessments cover the eight objectives. Since AI tools can produce a complete project, the mark rewards what students explain, measure, justify and modify themselves, more than the code they hand in.</p>
+<table>
+<thead>
+<tr>
+<th>Assessment</th>
+<th>Format</th>
+<th>Objectives assessed</th>
+<th>Suggested weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>End-of-module quiz</td>
+<td>Auto Multiple Choice, 15 min, in class, on the films and slides</td>
+<td>LO1, LO5, LO7</td>
+<td>15 %</td>
+</tr>
+<tr>
+<td>Pair project</td>
+<td>A variant specific to each pair (A*, CSP, alpha-beta, neural network or mini-RAG), Git repository, reproducible measurements, 5-page report and statement of AI use</td>
+<td>LO2, LO3, LO5, LO6, LO8</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Individual oral defence</td>
+<td>15 min per student: explaining the code, live modification, interpreting the measurements</td>
+<td>LO3, LO4, LO5, LO6</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>Written exam</td>
+<td>2 h without a computer: tracing algorithms by hand, formalising a problem, discussing a use case</td>
+<td>LO2, LO4, LO6, LO8</td>
+<td>40 %</td>
+</tr>
+</tbody>
+</table>
+<p>The project mark is multiplied by a mastery coefficient between 0.5 and 1, set by the oral defence: an excellent submission that the student cannot explain earns at most half the points.</p>
+<h3 id="marking-grid-for-the-project-and-the-oral-defence">Marking grid for the project and the oral defence</h3>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Insufficient</th>
+<th>Satisfactory</th>
+<th>Very good</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problem formalisation</td>
+<td>States, moves or constraints incomplete or wrong</td>
+<td>Correct formalisation of the variant</td>
+<td>Correct formalisation and discussion of the representation choices</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Code and tests</td>
+<td>Does not run, or no tests</td>
+<td>Runs, basic tests</td>
+<td>Tests that check the reported values, results reproducible with the provided script</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Measurements and analysis</td>
+<td>Figures missing or not reproducible</td>
+<td>Consistent, commented measurements</td>
+<td>Gaps between theory and measurement explained (e.g. alpha-beta far from b^(d/2))</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Choices and limits</td>
+<td>Method imposed without justification</td>
+<td>Justified choice</td>
+<td>Comparison with another method and limits identified</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Record of the work</td>
+<td>Repository pushed in one go, no AI statement</td>
+<td>Regular commits, statement present</td>
+<td>Logbook, precise statement of what was kept, corrected or rejected</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Oral defence: explanation</td>
+<td>Cannot explain the code</td>
+<td>Explains the main parts</td>
+<td>Explains any line picked at random and its alternatives</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Oral defence: live modification</td>
+<td>Fails</td>
+<td>Succeeds with help</td>
+<td>Succeeds alone and measures the effect (changing the heuristic, adding a node counter)</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Total out of 20. The two oral defence criteria, out of 5 points, set the mastery coefficient: 0–1 point → 0.5; 2–3 → 0.75; 4–5 → 1.</p>
+<h3 id="use-of-ai-tools">Use of AI tools</h3>
+<ul>
+<li><strong>Allowed and declared</strong>: AI may be used to write, debug or explain, provided its use is declared (tools, uses, what was kept, corrected or rejected). An honest statement is never penalised.</li>
+<li><strong>Critical exercise</strong>: a lab provides AI-generated code containing errors; students test it, fix it and analyse its flaws (LO5, LO8).</li>
+<li><strong>In-class checkpoints</strong>: in each module, a trace to work out by hand in tutorials (A*, alpha-beta, chaining, backpropagation, self-attention), without a computer.</li>
+<li><strong>No automatic detector</strong>: their false positives are too frequent; checking relies on the oral defence and in-class assessments.</li>
+<li>Open question: resit arrangements and the share of continuous assessment required by the curriculum.</li>
+</ul>
+<h2 id="resources">Resources</h2>
+<p>All course material is on the LITIS GitLab; films, subtitles and Manim slides are regenerated from each repository (<code>render.sh</code>, <code>slides.sh</code>). The material is in French.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Repository</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td><a href="https://git.litislab.fr/dolivier/HistoireDeL_IA" target="_blank" rel="noopener">HistoireDeL_IA</a></td>
+<td>reveal-md slides &ldquo;History of AI&rdquo; and &ldquo;Success story&rdquo;, Slidev &ldquo;From neuron to LLM&rdquo;, 2 films</td>
+</tr>
+<tr>
+<td>M2</td>
+<td><a href="https://git.litislab.fr/dolivier/ResolutionDePb" target="_blank" rel="noopener">ResolutionDePb</a></td>
+<td>reveal-md slides, formalisation of the wolf-goat-cabbage problem, notes on constraints, film</td>
+</tr>
+<tr>
+<td>M3</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-Jeux" target="_blank" rel="noopener">IA-Jeux</a></td>
+<td>Tested Python algorithms, Slidev slides, film</td>
+</tr>
+<tr>
+<td>M4</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-production_system" target="_blank" rel="noopener">IA-production_system</a></td>
+<td>Beamer slides, tested demonstrations, film</td>
+</tr>
+<tr>
+<td>M5–M7</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-DesDonnees-M1" target="_blank" rel="noopener">IA-DesDonnees-M1</a></td>
+<td>Slidev, Jupyter notebooks, 3 films</td>
+</tr>
+<tr>
+<td>M6</td>
+<td><a href="https://git.litislab.fr/dolivier/retropropagation" target="_blank" rel="noopener">retropropagation</a></td>
+<td>NumPy notebook, hand-written network, film</td>
+</tr>
+</tbody>
+</table>
+<p>Main bibliography:</p>
+<ul>
+<li>S. Russell, P. Norvig, <em>Artificial Intelligence: A Modern Approach</em>, 4th edition, Pearson, 2020.</li>
+<li>D. Knuth, R. Moore, &ldquo;An Analysis of Alpha-Beta Pruning&rdquo;, <em>Artificial Intelligence</em> 6, 1975.</li>
+<li>M. Campbell, A. J. Hoane, F.-h. Hsu, &ldquo;Deep Blue&rdquo;, <em>Artificial Intelligence</em> 134, 2002.</li>
+<li>D. Rumelhart, G. Hinton, R. Williams, &ldquo;Learning representations by back-propagating errors&rdquo;, <em>Nature</em> 323, 1986.</li>
+<li>A. Vaswani et al., &ldquo;Attention Is All You Need&rdquo;, NeurIPS 2017.</li>
+<li>D. Silver et al., &ldquo;A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play&rdquo;, <em>Science</em> 362, 2018.</li>
+<li>I. Goodfellow, Y. Bengio, A. Courville, <em>Deep Learning</em>, MIT Press, 2016.</li>
+<li>B. S. Bloom (ed.), <em>Taxonomy of Educational Objectives: The Classification of Educational Goals — Handbook I: Cognitive Domain</em>, Longmans, Green, 1956; revised as L. W. Anderson, D. R. Krathwohl (eds.), <em>A Taxonomy for Learning, Teaching, and Assessing</em>, Longman, 2001.</li>
+</ul>
+          </div>
+
+          
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/en/tag/course/">Course</a>
+  
+  <a class="badge badge-light" href="/en/tag/ai/">AI</a>
+  
+</div>
+
+
+
+          
+          
+          <div class="article-widget">
+            
+<div class="post-nav">
+  
+  
+  
+  <div class="post-nav-item">
+    <div class="meta-nav">Next</div>
+    <a href="/en/courses/ia/videos/" rel="prev">Course films</a>
+  </div>
+  
+</div>
+
+          </div>
+          
+        </div>
+
+        <div class="body-footer">
+          <p>Last updated on Thursday, 03 Dec 2026</p>
+
+          
+
+
+
+
+
+          
+
+
+
+
+          
+
+
+  
+  
+  <div class="article-widget content-widget-hr">
+    <h3>Related</h3>
+    <ul>
+      
+      <li><a href="/en/courses/ia/videos/">Course films</a></li>
+      
+      <li><a href="/en/courses/ia/coursia/">Course material</a></li>
+      
+      <li><a href="/en/courses/java/tdjava/">Exercises</a></li>
+      
+      <li><a href="/en/courses/java/coursjava/">Course material</a></li>
+      
+      <li><a href="/en/courses/epistemologie/supportepistemo/">Course material</a></li>
+      
+    </ul>
+  </div>
+  
+
+
+
+        </div>
+
+      </article>
+
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+  <p class="powered-by">
+    © Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.
+  </p>
+  
+
+  
+  
+
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+  </p>
+</footer>
+
+
+    </main>
+  </div>
+</div>
+
+  </div>
+
+  <div class="page-footer">
+    
+    
+  </div>
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.39c2c2890f0b42f46fe5d6e8216f4117.js"></script>
+
+    
+    
+    
+      
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      
+
+      
+      
+
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.8.4/mermaid.min.js" integrity="sha512-as1BF4+iHZ3BVO6LLDQ7zrbvTXM+c/1iZ1qII/c3c4L8Rn5tHLpFUtpaEtBNS92f+xGsCzsD7b62XP3XYap6oA==" crossorigin="anonymous" title="mermaid"></script>
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/highlight.min.js" integrity="sha512-TDKKr+IvoqZnPzc3l35hdjpHD0m+b2EC2SrLEgKDRWpxf2rFCxemkgvJ5kfU48ip+Y+m2XVKyOCD85ybtlZDmw==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/r.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/python.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/latex.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/java.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/en/js/wowchemy.min.044b7b922f06bf768cc5ef9d92a3dd10.js"></script>
+
+    
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+
+
+</body>
+</html>

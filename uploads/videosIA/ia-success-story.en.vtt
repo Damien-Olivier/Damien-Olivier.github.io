@@ -1,0 +1,501 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.216
+Artificial intelligence: the success story.
+After the history and its winters, here are the
+
+2
+00:00:06.296 --> 00:00:06.940
+successes.
+
+3
+00:00:07.100 --> 00:00:14.410
+In 2015, Google showed what its networks
+"see": by amplifying their detections, they
+
+4
+00:00:14.490 --> 00:00:16.873
+produce dreamlike images.
+
+5
+00:00:17.033 --> 00:00:22.048
+On the programme: the ways of learning,
+deep learning, ChatGPT,
+
+6
+00:00:22.128 --> 00:00:26.507
+collective intelligence, emotions and
+artificial life.
+
+7
+00:00:26.667 --> 00:00:32.442
+Then the advances from 2024 to 2026, and a
+discussion of what we can, or cannot,
+
+8
+00:00:32.522 --> 00:00:33.671
+expect from AI.
+
+9
+00:00:34.498 --> 00:00:40.130
+Supervised learning: we show the program
+examples whose right answer we know,
+
+10
+00:00:40.210 --> 00:00:42.771
+validated by a human.
+
+11
+00:00:42.931 --> 00:00:49.183
+Unsupervised: no answer is given.
+The program looks for how the data are
+
+12
+00:00:49.263 --> 00:00:52.171
+distributed, which groups they form.
+
+13
+00:00:52.331 --> 00:00:57.959
+Reinforcement: the agent acts on its
+environment, observes the result and the
+
+14
+00:00:58.039 --> 00:01:00.670
+reward, and adjusts the way it acts.
+
+15
+00:01:01.497 --> 00:01:07.517
+Thirteen mussels: we know their food ration
+and their size. Can we predict the
+
+16
+00:01:07.597 --> 00:01:09.670
+size from the ration?
+
+17
+00:01:09.830 --> 00:01:14.682
+The model is a straight line:
+size = a × ration + b. Learning means
+
+18
+00:01:14.762 --> 00:01:17.003
+turning the two knobs a and b.
+
+19
+00:01:17.163 --> 00:01:23.583
+We look for the settings that make the mean
+squared error as small as possible.
+
+20
+00:01:23.663 --> 00:01:30.551
+The best settings: a ≈ 1.11 and b ≈ 0.14.
+For 20 mg a day, we predict a mussel of
+
+21
+00:01:30.631 --> 00:01:31.170
+22.4 mm.
+
+22
+00:01:31.330 --> 00:01:36.992
+In general, relationships are more
+complicated. A neural network generalises
+
+23
+00:01:37.072 --> 00:01:40.537
+the idea: here, 62 knobs to tune instead of
+two.
+
+24
+00:01:40.697 --> 00:01:47.149
+But to recognise a cat in a photo,
+which variables should we give the network?
+
+25
+00:01:47.895 --> 00:01:54.113
+In unsupervised learning, all variables are
+treated the same way: we look at
+
+26
+00:01:54.193 --> 00:01:55.902
+their distribution, p of X.
+
+27
+00:01:56.062 --> 00:02:01.819
+K-means, for example, places
+centres then moves them until
+
+28
+00:02:01.899 --> 00:02:05.235
+each group is tightly gathered around its
+own.
+
+29
+00:02:05.395 --> 00:02:11.061
+It is used to spot fraudsters,
+recommend products, or measure the
+
+30
+00:02:11.141 --> 00:02:13.000
+distance between languages.
+
+31
+00:02:13.826 --> 00:02:20.097
+A 500 by 500 pixel photo of a cat is
+250,000 inputs. Impossible to train a
+
+32
+00:02:20.177 --> 00:02:22.166
+network directly on that.
+
+33
+00:02:22.326 --> 00:02:27.927
+The classic idea: extract features by hand
+— colours, edges,
+
+34
+00:02:28.007 --> 00:02:31.833
+dimensions — and give only those to the
+classifier.
+
+35
+00:02:31.993 --> 00:02:38.969
+All the quality depends on these human choices:
+the intelligence is in the engineer, not in
+
+36
+00:02:39.049 --> 00:02:39.966
+the program.
+
+37
+00:02:40.126 --> 00:02:46.645
+Deep learning removes this step:
+successive layers learn by themselves
+
+38
+00:02:46.725 --> 00:02:49.200
+edges, shapes, parts, then objects.
+
+39
+00:02:49.360 --> 00:02:55.593
+This is the idea championed by Yann LeCun from the
+1990s: code nothing by hand any more,
+
+40
+00:02:55.673 --> 00:02:57.530
+learn everything from the data.
+
+41
+00:02:58.357 --> 00:03:04.101
+The ImageNet challenge: recognise a thousand
+categories of objects in photos. In 2010,
+
+42
+00:03:04.181 --> 00:03:07.297
+the best system is still wrong 28 times out of 100.
+
+43
+00:03:07.457 --> 00:03:12.644
+2011: 26% errors. Progress with
+classic methods is slow.
+
+44
+00:03:12.724 --> 00:03:19.194
+2012: the SuperVision team from Toronto gets down
+to 16%. Ten points ahead in one go: it is
+
+45
+00:03:19.274 --> 00:03:21.330
+a deep neural network.
+
+46
+00:03:21.490 --> 00:03:27.945
+This network, AlexNet, comes from
+Geoffrey Hinton's team. From 2013, everyone is doing
+
+47
+00:03:28.025 --> 00:03:29.997
+deep learning.
+
+48
+00:03:30.157 --> 00:03:36.596
+Why 2012? Three ingredients came together:
+powerful graphics cards, millions
+
+49
+00:03:36.676 --> 00:03:39.997
+of labelled images, and old
+algorithms.
+
+50
+00:03:40.157 --> 00:03:46.571
+Combined with reinforcement learning, it
+would lead to AlphaGo, then AlphaZero, which learns
+
+51
+00:03:46.651 --> 00:03:48.926
+on its own to play Go and chess.
+
+52
+00:03:49.753 --> 00:03:56.117
+ChatGPT is built on a language model: it
+computes the probability of each next word,
+
+53
+00:03:56.197 --> 00:03:58.193
+picks one, and starts again.
+
+54
+00:03:58.353 --> 00:04:04.513
+Three stages: pre-training on
+huge corpora, supervised fine-tuning on
+
+55
+00:04:04.593 --> 00:04:10.093
+dialogues, then reinforcement
+learning guided by humans.
+
+56
+00:04:10.253 --> 00:04:16.052
+Beware of a common misconception: during a
+conversation, the model does not learn. Its
+
+57
+00:04:16.132 --> 00:04:19.593
+weights are frozen; it only keeps the
+context.
+
+58
+00:04:19.753 --> 00:04:26.070
+The conversations may however be used,
+later, to train the next versions.
+
+59
+00:04:26.817 --> 00:04:32.839
+Distributed AI hands a problem to
+many simple agents, which interact and
+
+60
+00:04:32.919 --> 00:04:34.490
+organise themselves without a leader.
+
+61
+00:04:34.650 --> 00:04:40.153
+Collective intelligence relies on
+interaction, self-organisation,
+
+62
+00:04:40.233 --> 00:04:42.324
+emergence and adaptation.
+
+63
+00:04:42.484 --> 00:04:48.070
+Deneubourg's double bridge experiment:
+ants connect their nest to
+
+64
+00:04:48.150 --> 00:04:51.824
+food by two paths of different
+lengths.
+
+65
+00:04:51.984 --> 00:04:58.109
+Each ant chooses a branch according to the
+pheromone laid down. On the short branch,
+
+66
+00:04:58.189 --> 00:05:02.057
+round trips are faster: the trail gets
+stronger.
+
+67
+00:05:02.217 --> 00:05:08.480
+With no plan and no leader, the colony converges on the
+shortest path: 99% of the last
+
+68
+00:05:08.560 --> 00:05:09.922
+ants take it.
+
+69
+00:05:10.748 --> 00:05:17.199
+Affective computing, launched by Rosalind
+Picard at MIT, teaches machines to detect
+
+70
+00:05:17.279 --> 00:05:19.755
+and take emotions into account.
+
+71
+00:05:19.915 --> 00:05:26.047
+Artificial life, defined by Christopher
+Langton in 1987, seeks to recreate
+
+72
+00:05:26.127 --> 00:05:29.788
+phenomena of living things on artificial
+media.
+
+73
+00:05:29.948 --> 00:05:36.254
+As early as the 1940s, John von Neumann imagined
+machines able to reproduce themselves, then
+
+74
+00:05:36.334 --> 00:05:39.022
+reduced them to cellular automata.
+
+75
+00:05:39.182 --> 00:05:44.668
+Conway's Game of Life: two very simple
+local rules, and yet
+
+76
+00:05:44.748 --> 00:05:48.022
+structures that move and
+reproduce.
+
+77
+00:05:48.182 --> 00:05:54.515
+This pattern, the glider, rebuilds itself identically
+while shifting by one cell every four
+
+78
+00:05:54.595 --> 00:05:57.151
+generations: a behaviour emerges.
+
+79
+00:05:57.978 --> 00:06:03.869
+October 2024: the Nobel Prize in Physics
+rewards John Hopfield and Geoffrey Hinton
+
+80
+00:06:03.949 --> 00:06:06.784
+for artificial neural networks.
+
+81
+00:06:06.944 --> 00:06:13.122
+The next day, the Nobel Prize in Chemistry goes to Demis
+Hassabis and John Jumper for AlphaFold, and to
+
+82
+00:06:13.202 --> 00:06:16.251
+David Baker for protein design.
+
+83
+00:06:16.411 --> 00:06:22.124
+2024 also brought multimodal models,
+AlphaFold 3, and AI at silver medal
+
+84
+00:06:22.204 --> 00:06:26.151
+level at the International Mathematical
+Olympiad.
+
+85
+00:06:26.311 --> 00:06:31.407
+The European AI Act comes into force; the
+first reasoning models
+
+86
+00:06:31.487 --> 00:06:35.449
+appear; AI beats the European reference
+weather forecast.
+
+87
+00:06:36.276 --> 00:06:42.307
+January 2025: DeepSeek R1, an open-weight
+reasoning model, rivals
+
+88
+00:06:42.387 --> 00:06:45.149
+the best for a fraction of the cost.
+
+89
+00:06:45.309 --> 00:06:51.962
+Then the Paris summit, the gold medal at the
+Mathematical Olympiad, and GPT-5 in August.
+
+90
+00:06:52.042 --> 00:06:58.654
+2025 is also the year of agents: on
+real computer tasks, their success rate
+
+91
+00:06:58.734 --> 00:07:02.149
+rises from 5% to 66%, close to
+humans.
+
+92
+00:07:02.309 --> 00:07:07.840
+2026: AI contributes to mathematical
+research. In May, a model disproves a
+
+93
+00:07:07.920 --> 00:07:11.249
+geometry conjecture posed by Erdős in
+1946.
+
+94
+00:07:11.409 --> 00:07:17.541
+According to the 2026 AI Index, generative AI has
+reached 53% adoption in three years, but
+
+95
+00:07:17.621 --> 00:07:20.182
+incidents are also at a record high.
+
+96
+00:07:20.342 --> 00:07:26.655
+On the rules side: the New Delhi summit, then in
+August the AI Act transparency
+
+97
+00:07:26.735 --> 00:07:29.780
+obligations; high-risk rules are postponed to late 2027.
+
+98
+00:07:30.606 --> 00:07:36.634
+In 2018, the Villani report set a French
+strategy: data first, four
+
+99
+00:07:36.714 --> 00:07:39.546
+priority sectors, 3IA institutes.
+
+100
+00:07:39.706 --> 00:07:45.760
+It stresses green AI and ethics:
+two points more topical than ever.
+
+101
+00:07:45.840 --> 00:07:52.242
+Predictions or prophecies? AI has already known
+euphoria followed by winters; its systems
+
+102
+00:07:52.322 --> 00:07:54.380
+remain fallible and costly.
+
+103
+00:07:54.540 --> 00:08:01.375
+Social insects are more than a hundred million
+years ahead. And every advance calls for
+
+104
+00:08:01.455 --> 00:08:03.046
+ethical reflection.
+
+105
+00:08:03.206 --> 00:08:08.393
+AI programs do not dream: they
+learn, better and better.
+
+106
+00:08:08.473 --> 00:08:14.913
+It is up to us to decide what they should learn,
+for what purpose, and at what cost. Over to
+
+107
+00:08:14.993 --> 00:08:15.710
+the discussion.

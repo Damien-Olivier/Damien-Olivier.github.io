@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Video | Damien Olivier</title>
+    <link>https://Damien-Olivier.github.io/en/tag/video/</link>
+      <atom:link href="https://Damien-Olivier.github.io/en/tag/video/index.xml" rel="self" type="application/rss+xml" />
+    <description>Video</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.</copyright><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png</url>
+      <title>Video</title>
+      <link>https://Damien-Olivier.github.io/en/tag/video/</link>
+    </image>
+    
+    <item>
+      <title>Course films</title>
+      <link>https://Damien-Olivier.github.io/en/courses/ia/videos/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/ia/videos/</guid>
+      <description>&lt;p&gt;Each part of the course comes with an 8 to 15 minute animated film made with &lt;a href=&#34;https://www.manim.community/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Manim&lt;/a&gt;. The films have no voice-over: subtitles explain each step. English subtitles are shown by default; French subtitles can be selected with the &lt;strong&gt;CC&lt;/strong&gt; button of the player. The on-screen text is in French.&lt;/p&gt;
+&lt;p&gt;The films are best watched before the class, then the slides and exercises are taken up in class. The source code of the films, algorithms and notebooks is on the &lt;a href=&#34;https://git.litislab.fr/dolivier&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LITIS GitLab&lt;/a&gt;.&lt;/p&gt;
+&lt;details class=&#34;toc-inpage d-print-none d-xl-none &#34; open&gt;
+  &lt;summary class=&#34;font-weight-bold&#34;&gt;Table of Contents&lt;/summary&gt;
+  &lt;nav id=&#34;TableOfContents&#34;&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href=&#34;#1-history-of-ai&#34;&gt;1. History of AI&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#2-problem-solving&#34;&gt;2. Problem solving&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#3-ai-and-games&#34;&gt;3. AI and games&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#4-knowledge-based-systems&#34;&gt;4. Knowledge-based systems&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#5-machine-learning&#34;&gt;5. Machine learning&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#6-neural-networks-and-backpropagation&#34;&gt;6. Neural networks and backpropagation&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;#7-nlp-transformers-and-llms&#34;&gt;7. NLP, Transformers and LLMs&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/details&gt;
+
+&lt;h2 id=&#34;1-history-of-ai&#34;&gt;1. History of AI&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/histoire-ia.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/histoire-ia.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;What do programs dream of?&lt;/strong&gt; From 1948 to LLMs: pioneers, symbolic AI, winters, games, robots, deep learning and the generative era — 14 min 26.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ia-success-story.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-success-story.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;AI: a success story.&lt;/strong&gt; The three kinds of learning, ImageNet, ChatGPT, collective intelligence, artificial life and the advances of 2024–2026 — 8 min 16.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;2-problem-solving&#34;&gt;2. Problem solving&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/resolution-de-problemes.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/resolution-de-problemes.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;Representing a problem, state spaces, uninformed search, A* and the sliding puzzle, constraint satisfaction problems — 11 min 36.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;3-ai-and-games&#34;&gt;3. AI and games&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ia-jeux-minimax-alphabeta.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ia-jeux-minimax-alphabeta.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;Minimax, alpha-beta pruning, move ordering, the horizon effect, Deep Blue, Monte Carlo and AlphaZero — 11 min 28.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;4-knowledge-based-systems&#34;&gt;4. Knowledge-based systems&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/systemes-a-base-de-connaissances.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/systemes-a-base-de-connaissances.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;Logic and resolution, rules and production systems, AND/OR graphs and AO*, chaining, semantic networks and frames — 14 min 28.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;5-machine-learning&#34;&gt;5. Machine learning&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/ml-idees-simples.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/ml-idees-simples.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;Machine learning, simple ideas&lt;/strong&gt;: model, cost, optimiser; regressions, K-Means and PCA on Maya&amp;rsquo;s beehives — 10 min 04.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;6-neural-networks-and-backpropagation&#34;&gt;6. Neural networks and backpropagation&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/retropropagation.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/retropropagation.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;A 2 → 2 → 2 → 1 network learns to multiply: forward pass, chain rule, backpropagation, training — 11 min 14.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;7-nlp-transformers-and-llms&#34;&gt;7. NLP, Transformers and LLMs&lt;/h2&gt;
+&lt;figure class=&#34;video-st&#34; style=&#34;margin: 1.5rem 0;&#34;&gt;
+  &lt;video controls preload=&#34;none&#34; playsinline poster=&#34;/uploads/videosIA/llm-du-token-a-l-agent.jpg&#34; style=&#34;width: 100%; max-width: 960px; border-radius: 6px; background: #0b1220;&#34;&gt;
+    &lt;source src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.mp4&#34; type=&#34;video/mp4&#34;&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.en.vtt&#34; srclang=&#34;en&#34; label=&#34;English&#34; default&gt;
+    &lt;track kind=&#34;subtitles&#34; src=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.vtt&#34; srclang=&#34;fr&#34; label=&#34;Français&#34;&gt;
+    Your browser cannot play this video: &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/videosIA/llm-du-token-a-l-agent.mp4&#34;&gt;download the film&lt;/a&gt;.
+  &lt;/video&gt;&lt;figcaption&gt;&lt;strong&gt;From token to agent&lt;/strong&gt;: tokenisation, embeddings, attention, the Transformer, pre-training, RAG, tools and agents — 12 min 07.&lt;/figcaption&gt;
+&lt;/figure&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

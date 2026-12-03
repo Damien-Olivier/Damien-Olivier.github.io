@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Java | Damien Olivier</title>
+    <link>https://Damien-Olivier.github.io/en/tag/java/</link>
+      <atom:link href="https://Damien-Olivier.github.io/en/tag/java/index.xml" rel="self" type="application/rss+xml" />
+    <description>Java</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.</copyright><lastBuildDate>Thu, 05 Jan 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png</url>
+      <title>Java</title>
+      <link>https://Damien-Olivier.github.io/en/tag/java/</link>
+    </image>
+    
+    <item>
+      <title>Course material</title>
+      <link>https://Damien-Olivier.github.io/en/courses/java/coursjava/</link>
+      <pubDate>Wed, 01 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/java/coursjava/</guid>
+      <description>&lt;p&gt;Here you will find the links to the slides presented in class during the semester (in French).&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;
+  &lt;i class=&#34;fas fa-clock  pr-1 fa-fw&#34;&gt;&lt;/i&gt; 1.5 hours per week, for 12 weeks.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;The lecture slides are &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/1troduction.pdf&#34; target=&#34;_blank&#34;&gt;here&lt;/a&gt;. The examples are not always accessible from the PDF file, so here is an &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/exemples.tar.bz2&#34; target=&#34;_blank&#34;&gt;archive&lt;/a&gt; with the source files. Be warned, it may be a bit messy: they were commented in class, so some are poorly written and/or do not use the newer features of Java. Additional material has therefore been added, and that is what we will refer to.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursJava/collection.html&#34; target=&#34;_blank&#34;&gt;Generic types and collections&lt;/a&gt;, &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursJava/Lambda.html&#34; target=&#34;_blank&#34;&gt;lambda expressions, method references and streams&lt;/a&gt; are now widely used. A first overview is provided.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;NIO 2&lt;/code&gt; API replaces the &lt;code&gt;File&lt;/code&gt; class of the very old &lt;code&gt;IO&lt;/code&gt; API. A set of &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursJava/fichier.html&#34; target=&#34;_blank&#34;&gt;slides&lt;/a&gt; covers this.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursJava/Threads.html&#34; target=&#34;_blank&#34;&gt;Threads&lt;/a&gt; are also covered.&lt;/p&gt;
+&lt;p&gt;The JavaFX library now officially replaces Swing. Rather than update my slides, I made a &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/diapoCoursJava/JavaFX.html&#34; target=&#34;_blank&#34;&gt;separate presentation&lt;/a&gt;.
+For those who would like to use &lt;code&gt;Swing&lt;/code&gt; and threads, there is some &lt;a href=&#34;http://litis.univ-lehavre.fr/~dolivier/PagePerso/pub/cours/java/index.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;additional material&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Exercises</title>
+      <link>https://Damien-Olivier.github.io/en/courses/java/tdjava/</link>
+      <pubDate>Thu, 05 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/java/tdjava/</guid>
+      <description>&lt;p&gt;Here you will find the tutorial and lab exercises (in French).&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;
+  &lt;i class=&#34;fas fa-clock  pr-1 fa-fw&#34;&gt;&lt;/i&gt; 4 hours per week, for 12 weeks.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;A handy tool for writing Java programs is the integrated development environment (IDE) &lt;a href=&#34;https://www.eclipse.org/downloads/packages/installer&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Eclipse&lt;/a&gt;. It makes writing code easier with a number of shortcuts and helpers. It is free and available for most operating systems. A quick overview is available &lt;a href=&#34;https://litis.univ-lehavre.fr/~dolivier/PagePerso/pmwiki.php?n=Enseignement.Eclipse&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;. There is also &lt;a href=&#34;https://code.visualstudio.com/Download&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Visual Studio Code&lt;/a&gt;, with installation instructions &lt;a href=&#34;https://eureka.univ-lehavre.fr/course/view.php?id=5710&amp;amp;section=2&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;An exercise &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/TD_TP.pdf&#34; target=&#34;_blank&#34;&gt;workbook&lt;/a&gt; is available; we will pick exercises from it for the tutorials and labs. Some exercises will be left out, but nothing stops you from doing them!&lt;/p&gt;
+&lt;p&gt;Other additional exercises are also available:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://litis.univ-lehavre.fr/~dolivier/PagePerso/pmwiki.php?n=Enseignement.Polymorphisme&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Polymorphism&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://litis.univ-lehavre.fr/~dolivier/PagePerso/pmwiki.php?n=Enseignement.ExoCollections&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Generics, collections and exceptions&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/en/courses/java/exos/fichiersmesures/&#34;&gt;File handling&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/&#34;&gt;Files and collections&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://litis.univ-lehavre.fr/~dolivier/PagePerso/pmwiki.php?n=Enseignement.ExoThreads&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Threads&lt;/a&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/Taquin.pdf&#34; target=&#34;_blank&#34;&gt;Swing&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;some-solutions-over-time&#34;&gt;Some solutions over time&lt;/h1&gt;
+&lt;p&gt;They will come along with the exercises!&lt;/p&gt;
+&lt;!-- * &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/Polynomes.zip&#34; target=&#34;_blank&#34;&gt;Polynomes&lt;/a&gt;.
+* &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/Western.zip&#34; target=&#34;_blank&#34;&gt;Le farwest&lt;/a&gt;.
+* &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/SuiteReccurente.tar.bz2&#34; target=&#34;_blank&#34;&gt;Les suites récurrentes&lt;/a&gt;.
+* &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/Integration.zip&#34; target=&#34;_blank&#34;&gt;Integration&lt;/a&gt;.
+* &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/Bou%c3%a9es.tar.gz&#34; target=&#34;_blank&#34;&gt;Fichiers de mesure (bouées)&lt;/a&gt;. --&gt;
+&lt;h2 id=&#34;solutions-to-the-202122-mid-term-exam&#34;&gt;Solutions to the 2021/22 mid-term exam&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/ExamJava/EntierNat.tar.bz2&#34; target=&#34;_blank&#34;&gt;Exceptions&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/ExamJava/Vehicules.tar.bz2&#34; target=&#34;_blank&#34;&gt;Inheritance, polymorphism, interfaces&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    
+    <item>
+      <title>Spell checker</title>
+      <link>https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/</link>
+      <pubDate>Wed, 02 Feb 2022 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/java/exos/correcteur/</guid>
+      <description>&lt;h1 id=&#34;files-and-collections&#34;&gt;Files and collections&lt;/h1&gt;
+&lt;p&gt;This lab is inspired by the book &lt;strong&gt;Introduction to Programming in Java&lt;/strong&gt; by Robert Sedgewick and Kevin Wayne.&lt;/p&gt;
+&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;The goal is to build a spell checker that detects spelling mistakes and corrects them when possible. The program is only a sketch, but it shows an approach commonly used in computer science, based on a corpus. The corpus and the texts to check are in French.&lt;/p&gt;
+&lt;h2 id=&#34;principle&#34;&gt;Principle&lt;/h2&gt;
+&lt;p&gt;The method is simple: build a &amp;ldquo;dictionary&amp;rdquo;, and when a word is not in it, consider it misspelled.&lt;/p&gt;
+&lt;p&gt;Building such a dictionary from scratch is hard and tedious. You would have to list every known word of a language&amp;hellip; and add verb conjugations, feminine and plural forms of nouns, proper nouns, acronyms&amp;hellip; A dictionary usually lists the lemma (e.g. the infinitive of a verb) and its inflections (e.g. its conjugation).&lt;/p&gt;
+&lt;p&gt;Another way is to use a corpus of texts assumed to be correctly spelled and to collect the words automatically to generate the dictionary. If the corpus is large and diverse enough, we can hope to obtain a usable system. The limits of this idea will not escape you!&lt;/p&gt;
+&lt;h2 id=&#34;implementation&#34;&gt;Implementation&lt;/h2&gt;
+&lt;p&gt;We proceed in two steps: finding the incorrect (or presumed incorrect) words, then correcting them.&lt;/p&gt;
+&lt;h3 id=&#34;checking-a-text&#34;&gt;Checking a text&lt;/h3&gt;
+&lt;p&gt;You must be able to build the dictionary from a corpus of text files, then use it to detect spelling mistakes. The implementation choices imposed below are not necessarily the best ones. Their main purpose is to make you use collections and files.&lt;/p&gt;
+&lt;p&gt;The dictionary is stored in a map &lt;code&gt;HashMap&amp;lt;K, V&amp;gt;&lt;/code&gt;. The word is the key and the value is the number of occurrences of the word in the corpus.&lt;/p&gt;
+&lt;p&gt;First, write a class &lt;code&gt;UtilitaireFichier&lt;/code&gt; that includes in particular the following methods:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;public static ArrayList&amp;lt;File&amp;gt; listeRepertoire(String nomDuRepertoire)&lt;/code&gt;. This method returns all the files with the &lt;code&gt;.txt&lt;/code&gt; extension in a given directory. If the directory is empty, your method must throw an exception of type &lt;code&gt;RepertoireVideException&lt;/code&gt;, which you will have defined beforehand.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;public static String LireFichier(File f)&lt;/code&gt;. This method returns the content of a text file. Empty lines are removed and the newline character (&amp;quot;\n&amp;quot;) is replaced by a space.
+This class must belong to a package &lt;code&gt;utilfic&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you have trouble writing these methods, you can use this [[Attach:UtilitaireFichier.java|solution]].&lt;/p&gt;
+&lt;p&gt;Now create a class &lt;code&gt;Dictionnaire&lt;/code&gt; that builds the dictionary from a set of documents. You are given the name of the directory containing the documents with the &lt;code&gt;.txt&lt;/code&gt; extension. The dictionary is a map &lt;code&gt;HashMap&amp;lt;String, Integer&amp;gt;&lt;/code&gt;: the key is the word and the value is the number of times the word appears in the documents.&lt;/p&gt;
+&lt;p&gt;Now on to correction. Assume the text has no punctuation and that all words are in lower case. Define a class &lt;code&gt;Correction&lt;/code&gt; holding the dictionary and the text to correct. Its method &lt;code&gt;corrige&lt;/code&gt; must return an &lt;code&gt;ArrayList&lt;/code&gt; of booleans with the same number of elements as the list describing the text. The n^th^ element of the list corresponds to the n^th^ word of the text. It is true if the word appears in the dictionary, false otherwise. For example, if the input text is &lt;code&gt;ceci estt un exemple&lt;/code&gt;, the function returns &lt;code&gt;true, false, true, true&lt;/code&gt;. Complete your class with a method &lt;code&gt;afficheTexteAnnote()&lt;/code&gt; that displays the annotated text. Incorrect words could be printed in red, for example, or surrounded by two asterisks.&lt;/p&gt;
+&lt;p&gt;You still need to write a class &lt;code&gt;MainCorrection&lt;/code&gt; to test it all. The user must first be able to type the text on the keyboard and give the directory containing the corpus used to build the dictionary. Also test the error cases.&lt;/p&gt;
+&lt;h3 id=&#34;correcting-the-text&#34;&gt;Correcting the text&lt;/h3&gt;
+&lt;p&gt;We can now detect misspelled words, or more precisely words that are not in our dictionary. We now want to correct them automatically, in two steps:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;for each word presumed wrong, generate the set of possible words;&lt;/li&gt;
+&lt;li&gt;give each correction a score: the higher it is, the more likely the suggested word is correct.
+Correcting therefore means replacing the wrong word with the one that has the best score.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;the-set-of-possible-corrections&#34;&gt;The set of possible corrections&lt;/h4&gt;
+&lt;p&gt;First, let us introduce the edit distance (or Levenshtein distance), which is widely used. For two strings, this distance is the number of characters to delete, insert or replace to go from one string to the other. It measures how similar two strings are.
+One application of this distance is spell checking. For a misspelled word, we look in the dictionary for the words whose &lt;em&gt;Levenshtein&lt;/em&gt; distance to the typed word is below a given limit. You can try it, but you will find that it is rather slow. Instead we use a heuristic based on the observation that the distance between a wrong word and its correction is usually 1. It is therefore enough to generate all the following words:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;those with one more character than the word;&lt;/li&gt;
+&lt;li&gt;those with one character fewer than the word;&lt;/li&gt;
+&lt;li&gt;those with one character different from the word;&lt;/li&gt;
+&lt;li&gt;those with two consecutive characters swapped (&amp;ldquo;abc&amp;rdquo; gives &amp;ldquo;bac&amp;rdquo; and &amp;ldquo;acb&amp;rdquo;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To keep things simple, words are written in lower case and the alphabet has [[https://fr.wikipedia.org/wiki/Alphabet_fran%C3%A7ais|42 letters]] (the 26 basic letters a..z, 13 accented vowels, ç, œ and æ).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;How many words generated with the rules above does the set of candidate corrections contain if the word to correct has n letters?\
+How many words are at Levenshtein distance 2 from a word of n letters?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;To generate the candidate corrections, define four methods (&lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsInsertion(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsDeletion(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsSubstitution(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsInversion(String)&lt;/code&gt;) matching the transformation rules above.&lt;/p&gt;
+&lt;h4 id=&#34;correction&#34;&gt;Correction&lt;/h4&gt;
+&lt;p&gt;The most likely correction is chosen by giving each candidate a score. The higher it is, the more likely it is the correct spelling of the word. This score is the number of occurrences of the word in the reference corpus.&lt;/p&gt;
+&lt;p&gt;To sum up, given a word to correct, you must:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Generate all possible corrections using the methods &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsInsertion(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsDeletion(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsSubstitution(String)&lt;/code&gt;, &lt;code&gt;ArrayList&amp;lt;String&amp;gt; candidatsInversion(String)&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;Compute the score of each possible correction; you need to write a new method for this;&lt;/li&gt;
+&lt;li&gt;Find the correction with the best score. If several corrections have the same score, pick one at random.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Finish by writing a method &lt;code&gt;correction&lt;/code&gt; that takes a misspelled word and returns its correction, if there is one.&lt;/p&gt;
+&lt;p&gt;You should now be able to take a text as input and return it corrected. The text can be given either as a file or typed in the console.&lt;/p&gt;
+&lt;h2 id=&#34;resources&#34;&gt;Resources&lt;/h2&gt;
+&lt;p&gt;The first corpus is made of 6 French books from &lt;a href=&#34;http://www.gutenberg.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Project Gutenberg&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/DicoJava/data.tar.bz2&#34; target=&#34;_blank&#34;&gt;The archive&lt;/a&gt;: extract it into a directory and give that directory to your program.&lt;/li&gt;
+&lt;li&gt;Histoires extraordinaires, by Edgar Allan Poe;&lt;/li&gt;
+&lt;li&gt;Nouvelles histoires extraordinaires, by Edgar Allan Poe;&lt;/li&gt;
+&lt;li&gt;Le barbier de Séville ou la précaution inutile, by Pierre Augustin Caron de Beaumarchais;&lt;/li&gt;
+&lt;li&gt;Les épaves, by Charles Baudelaire;&lt;/li&gt;
+&lt;li&gt;Correspondance inédite, by Hector Berlioz;&lt;/li&gt;
+&lt;li&gt;Les Fleurs du Mal, by Charles Baudelaire.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The texts are pre-processed (chapter headings, special characters and punctuation removed&amp;hellip;) and segmented so that each word is preceded and followed by a single space. In the end, this corpus has 388,476 words (which is very, very small by today&amp;rsquo;s standards).&lt;/p&gt;
+&lt;p&gt;The &lt;a href=&#34;https://Damien-Olivier.github.io/uploads/CorrectionTPJava/DicoJava/wikipedia.txt.bz2&#34; target=&#34;_blank&#34;&gt;second corpus&lt;/a&gt; is larger; it comes from the French Wikipedia and has been pre-processed. It contains 4,162,309 words.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Measurement files</title>
+      <link>https://Damien-Olivier.github.io/en/courses/java/exos/fichiersmesures/</link>
+      <pubDate>Wed, 02 Feb 2022 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/java/exos/fichiersmesures/</guid>
+      <description>&lt;p&gt;Putting the lecture on files into practice.&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  id=&#34;figure-connected-buoy&#34;&gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;../../Exos/boueeConnectee.png&#34; alt=&#34;Connected buoy&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;figcaption&gt;
+      Connected buoy
+    &lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2 id=&#34;measurement-files&#34;&gt;Measurement files&lt;/h2&gt;
+&lt;p&gt;The Seine estuary is heavily industrialised, and water quality can be monitored with connected buoys that send measurements collected centrally. These data are then stored in a CSV file in UTF-8. Here is an example &lt;a href=&#34;https://eureka.univ-lehavre.fr/pluginfile.php/198367/mod_resource/content/1/mesure0.csv&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;CSV&lt;/code&gt; file&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;computing-the-overall-average&#34;&gt;Computing the overall average&lt;/h3&gt;
+&lt;p&gt;Write code that reads this file, parses it and computes the average temperature over the whole period. Columns may be empty (no measurement) or contain &lt;code&gt;NaN&lt;/code&gt; (faulty measurement).&lt;/p&gt;
+&lt;h3 id=&#34;computing-the-daily-average&#34;&gt;Computing the daily average&lt;/h3&gt;
+&lt;p&gt;We want to compute the average of the daily values and store all the results in a CSV file with two columns: the date and the average for that day. The overall average must also be returned.&lt;/p&gt;
+&lt;h3 id=&#34;computing-the-daily-and-overall-average-between-two-dates&#34;&gt;Computing the daily and overall average between two dates&lt;/h3&gt;
+&lt;p&gt;The goal now is to do the same processing as before, but between two given dates.&lt;/p&gt;
+&lt;h3 id=&#34;several-measurement-files&#34;&gt;Several measurement files&lt;/h3&gt;
+&lt;p&gt;In fact, the measurement files are stored in a directory, and we must be able to read all of them and compute the various averages.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Using threads</title>
+      <link>https://Damien-Olivier.github.io/en/courses/java/exos/threads/</link>
+      <pubDate>Wed, 02 Feb 2022 00:00:00 +0000</pubDate>
+      <guid>https://Damien-Olivier.github.io/en/courses/java/exos/threads/</guid>
+      <description>&lt;h1 id=&#34;a-heating-story&#34;&gt;A heating story&lt;/h1&gt;
+&lt;p&gt;Consider a building heated by a single boiler, with 10 flats, each fitted with a control that raises or lowers the temperature of the boiler water.
+I know it is probably a bad idea, but it gives a simple problem that highlights the issues that can arise with threads.
+To avoid cooking or freezing the tenants, the controls have a safety device that prevents the temperature from going too high or too low.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Write a class &lt;code&gt;Chaudiere&lt;/code&gt; (boiler) whose state is a temperature;&lt;/li&gt;
+&lt;li&gt;Write a class &lt;code&gt;Commande&lt;/code&gt; (control) that queries the boiler and changes its temperature, provided it is not already too high or too low.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Now define the whole system; this can be done in a &lt;code&gt;main&lt;/code&gt; method. Each tenant is a &amp;ldquo;thread&amp;rdquo; with a control. As we are going through a cold spell, each tenant will try to raise the temperature five times.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Write the program accordingly.&lt;/li&gt;
+&lt;li&gt;Check how your boiler behaves by displaying its temperature.&lt;/li&gt;
+&lt;li&gt;If your program works correctly, explain your code, focusing on the key points of thread management; otherwise, fix it, thinking in particular about concurrent access.&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

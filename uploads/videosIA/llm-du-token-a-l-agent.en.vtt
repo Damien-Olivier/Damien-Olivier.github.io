@@ -1,0 +1,777 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.549
+How can a machine read, understand
+and generate text? This module answers step by
+
+2
+00:00:06.629 --> 00:00:06.840
+step.
+
+3
+00:00:07.000 --> 00:00:13.428
+Running example: a short sentence, "Un joli ours
+en peluche lit." (A cute teddy bear is reading.), which we will follow all the way to
+
+4
+00:00:13.508 --> 00:00:14.440
+its translation.
+
+5
+00:00:14.600 --> 00:00:20.712
+Before LLMs, each task had its own model:
+classification, translation, entity
+
+6
+00:00:20.792 --> 00:00:21.440
+extraction…
+
+7
+00:00:21.600 --> 00:00:27.753
+2017: the Transformer removes recurrence
+and makes computation massively parallel.
+
+8
+00:00:27.833 --> 00:00:32.653
+2022: we talk to a general-purpose model
+in natural language.
+
+9
+00:00:32.733 --> 00:00:39.508
+Today, models plan, call
+tools, edit code and check
+
+10
+00:00:39.588 --> 00:00:40.740
+their results.
+
+11
+00:00:40.900 --> 00:00:46.596
+The thread of the module: from raw text
+all the way to agents, through
+
+12
+00:00:46.676 --> 00:00:48.473
+embeddings and attention.
+
+13
+00:00:48.633 --> 00:00:54.615
+We start from the question "how do we represent
+text?" and end with "how does a
+
+14
+00:00:54.695 --> 00:00:57.539
+Transformer generate a sequence?".
+
+15
+00:00:58.365 --> 00:01:04.616
+A model reads neither letters nor words:
+it reads tokens, units drawn from a
+
+16
+00:01:04.696 --> 00:01:05.839
+fixed vocabulary.
+
+17
+00:01:05.999 --> 00:01:11.852
+By words: 7 tokens. It is readable, but
+every rare word becomes an unknown word.
+
+18
+00:01:11.932 --> 00:01:18.385
+By characters: 28 tokens. The vocabulary is
+tiny, but sequences get longer.
+
+19
+00:01:18.465 --> 00:01:24.566
+In subwords: "ours" becomes "our" +
+"##s", "peluche" becomes "pel" +
+
+20
+00:01:24.646 --> 00:01:27.505
+"##uche". The roots are reused.
+
+21
+00:01:27.665 --> 00:01:33.747
+Special tokens are added: [BOS] and [EOS]
+mark the bounds of the sequence, [PAD] fills out the
+
+22
+00:01:33.827 --> 00:01:35.539
+short sentences in a batch.
+
+23
+00:01:35.699 --> 00:01:42.238
+A mask tells the model to ignore the
+padding. [UNK] replaces a word missing from the
+
+24
+00:01:42.318 --> 00:01:43.172
+vocabulary.
+
+25
+00:01:43.332 --> 00:01:49.219
+Finally, each token is replaced by its
+ID in the vocabulary: the text
+
+26
+00:01:49.299 --> 00:01:51.304
+becomes a sequence of numbers.
+
+27
+00:01:52.130 --> 00:01:58.647
+First idea: a one-hot vector. As many
+slots as there are words, a single 1 at the position of the
+
+28
+00:01:58.727 --> 00:01:58.937
+word.
+
+29
+00:01:59.097 --> 00:02:05.563
+The problem: with a real vocabulary, these
+vectors are huge, almost empty, and say
+
+30
+00:02:05.643 --> 00:02:07.104
+nothing about meaning.
+
+31
+00:02:07.264 --> 00:02:13.438
+The solution: an embedding, a dense vector
+of a few hundred numbers, learned from
+
+32
+00:02:13.518 --> 00:02:14.804
+the data.
+
+33
+00:02:14.964 --> 00:02:21.201
+With 50,000 words and 300 dimensions, each word
+fits in 300 numbers: 166 times fewer
+
+34
+00:02:21.281 --> 00:02:21.637
+slots.
+
+35
+00:02:21.797 --> 00:02:27.938
+In practice, multiplying a one-hot by the
+embedding matrix simply amounts to reading
+
+36
+00:02:28.018 --> 00:02:29.869
+one row of that matrix.
+
+37
+00:02:30.695 --> 00:02:37.104
+The idea of Word2vec: a word is defined by the
+words around it. We learn by predicting
+
+38
+00:02:37.184 --> 00:02:37.969
+its neighbours.
+
+39
+00:02:38.129 --> 00:02:44.353
+A window slides over the text: each central
+word must predict its neighbours. The corpus
+
+40
+00:02:44.433 --> 00:02:46.502
+makes its own examples.
+
+41
+00:02:46.662 --> 00:02:53.215
+The network is tiny: one-hot, hidden
+layer, output. After training, the hidden
+
+42
+00:02:53.295 --> 00:02:54.969
+layer is the embedding.
+
+43
+00:02:55.129 --> 00:03:01.410
+In the learned space, words used in
+similar contexts are close: "ours" (bear)
+
+44
+00:03:01.490 --> 00:03:03.269
+and "peluche" (plush) move closer.
+
+45
+00:03:03.429 --> 00:03:09.349
+Directions even have a meaning: king minus
+man plus woman lands near queen.
+
+46
+00:03:09.429 --> 00:03:15.437
+A limit: a single vector per word, whatever
+the context. "Avocat" the fruit (avocado) and
+
+47
+00:03:15.517 --> 00:03:17.801
+"avocat" the profession (lawyer) get mixed up.
+
+48
+00:03:18.627 --> 00:03:24.666
+To compare two embeddings, three measures:
+distance, dot product and
+
+49
+00:03:24.746 --> 00:03:26.034
+cosine similarity.
+
+50
+00:03:26.194 --> 00:03:32.860
+Two vectors pointing the same way: the distance
+is 3.16, but the cosine is 1. Same
+
+51
+00:03:32.940 --> 00:03:35.134
+meaning, up to a scale factor.
+
+52
+00:03:35.294 --> 00:03:41.460
+Semantic search: the query and each
+document are turned into vectors, then
+
+53
+00:03:41.540 --> 00:03:42.967
+compared by cosine.
+
+54
+00:03:43.127 --> 00:03:48.759
+Keyword search finds the bears
+of Alaska. Semantic search understands
+
+55
+00:03:48.839 --> 00:03:51.401
+that we are talking about caring for a teddy bear.
+
+56
+00:03:51.561 --> 00:03:57.634
+For millions of documents, a vector
+index such as FAISS finds the nearest
+
+57
+00:03:57.714 --> 00:03:59.634
+neighbours very quickly.
+
+58
+00:03:59.794 --> 00:04:05.851
+For a whole sentence, the simplest
+idea: average the vectors of its
+
+59
+00:04:05.931 --> 00:04:07.367
+words, a "pooling".
+
+60
+00:04:07.527 --> 00:04:14.008
+Models such as Sentence-BERT are trained
+so that two sentences with the same meaning have
+
+61
+00:04:14.088 --> 00:04:15.234
+close vectors.
+
+62
+00:04:15.394 --> 00:04:21.440
+Multilingual models even place a
+sentence and its translation at the same point in
+
+63
+00:04:21.520 --> 00:04:22.097
+the space.
+
+64
+00:04:22.923 --> 00:04:28.731
+Pre-processing prepares the text:
+lower case, punctuation, stop words, then
+
+65
+00:04:28.811 --> 00:04:31.330
+lemmatisation, with NLTK or spaCy.
+
+66
+00:04:31.490 --> 00:04:37.530
+Named entity recognition spots the
+people, places, dates or
+
+67
+00:04:37.610 --> 00:04:39.330
+organisations in a text.
+
+68
+00:04:39.490 --> 00:04:45.795
+Keyword extraction with TF-IDF: a word
+counts if it is frequent in the document and
+
+69
+00:04:45.875 --> 00:04:47.230
+rare in the corpus.
+
+70
+00:04:47.390 --> 00:04:53.567
+In the first document, "peluche"
+wins: the other words also appear
+
+71
+00:04:53.647 --> 00:04:57.663
+elsewhere. RAKE and KeyBERT offer other
+methods.
+
+72
+00:04:57.823 --> 00:05:04.324
+Finally, topic modelling discovers the
+themes of a corpus: LDA with statistics,
+
+73
+00:05:04.404 --> 00:05:06.327
+BERTopic with embeddings.
+
+74
+00:05:07.154 --> 00:05:13.266
+A recurrent network reads the sentence word by word.
+Its hidden state sums up everything it has read
+
+75
+00:05:13.346 --> 00:05:13.994
+so far.
+
+76
+00:05:14.154 --> 00:05:20.604
+LSTMs add gates to remember
+better. But the computation remains sequential,
+
+77
+00:05:20.684 --> 00:05:22.294
+so it is slow to train.
+
+78
+00:05:22.454 --> 00:05:28.232
+To translate, an encoder reads the source
+sentence and sums it up in a single context
+
+79
+00:05:28.312 --> 00:05:30.661
+vector, which the decoder unrolls.
+
+80
+00:05:30.821 --> 00:05:37.313
+A bottleneck: a single vector for
+the whole sentence. On long sentences,
+
+81
+00:05:37.393 --> 00:05:38.994
+information gets lost.
+
+82
+00:05:39.154 --> 00:05:45.286
+Attention removes this bottleneck: to produce
+each word, the decoder looks directly at
+
+83
+00:05:45.366 --> 00:05:47.927
+all the source words, with weights.
+
+84
+00:05:48.087 --> 00:05:54.019
+To write "teddy bear", it looks mostly at
+"ours" and "en peluche". The attention
+
+85
+00:05:54.099 --> 00:05:56.524
+weights perform the alignment.
+
+86
+00:05:58.118 --> 00:06:03.925
+Each token asks a question: its query,
+the Query. Here, what is "ours en
+
+87
+00:06:04.005 --> 00:06:04.724
+peluche" looking for?
+
+88
+00:06:04.884 --> 00:06:11.159
+Each token displays a label: its key,
+the Key. The query is compared with all the
+
+89
+00:06:11.239 --> 00:06:11.524
+keys.
+
+90
+00:06:11.684 --> 00:06:17.257
+And each token offers a content: its
+value, the Value. That is what will be
+
+91
+00:06:17.337 --> 00:06:17.991
+passed on.
+
+92
+00:06:18.151 --> 00:06:24.379
+The three combine into a single formula:
+query-key scores, scaling,
+
+93
+00:06:24.459 --> 00:06:27.458
+softmax, then a weighted sum of the values.
+
+94
+00:06:27.618 --> 00:06:34.118
+We compare the query of "ours en peluche"
+with the keys of the four tokens: we get four
+
+95
+00:06:34.198 --> 00:06:34.624
+scores.
+
+96
+00:06:34.784 --> 00:06:40.909
+The softmax turns them into positive weights
+that add up to 1: 0.57 for itself,
+
+97
+00:06:40.989 --> 00:06:42.424
+0.24 for "joli" (cute).
+
+98
+00:06:42.584 --> 00:06:49.338
+The output is the sum of the values, weighted
+by these weights: a new vector that blends the
+
+99
+00:06:49.418 --> 00:06:52.191
+meaning of "cute" with that of "bear".
+
+100
+00:06:52.351 --> 00:06:58.775
+In practice, all the queries are processed
+at once: the product QKᵀ gives a matrix
+
+101
+00:06:58.855 --> 00:07:00.991
+of scores, one row per token.
+
+102
+00:07:01.151 --> 00:07:07.589
+The advantage: everything is computed in parallel. The price
+to pay: a cost that grows with the square of
+
+103
+00:07:07.669 --> 00:07:09.522
+the sequence length.
+
+104
+00:07:10.349 --> 00:07:16.358
+The 2017 Transformer combines two stacks:
+an encoder that reads the source sentence, a
+
+105
+00:07:16.438 --> 00:07:18.722
+decoder that writes the translation.
+
+106
+00:07:18.882 --> 00:07:25.711
+Each block chains attention and a small
+feed-forward network, with residual connections
+
+107
+00:07:25.791 --> 00:07:28.489
+and normalisation, repeated N times.
+
+108
+00:07:28.649 --> 00:07:34.751
+Attention ignores word order. So we add
+to each embedding a position signature,
+
+109
+00:07:34.831 --> 00:07:37.522
+made of sines and cosines.
+
+110
+00:07:37.682 --> 00:07:43.605
+In the decoder, a causal mask prevents
+each position from looking at the following
+
+111
+00:07:43.685 --> 00:07:46.189
+words: no cheating.
+
+112
+00:07:46.349 --> 00:07:52.481
+Multi-head attention computes several
+attentions in parallel: each head can
+
+113
+00:07:52.561 --> 00:07:55.122
+specialise in one type of relation.
+
+114
+00:07:55.282 --> 00:08:01.762
+Three families: encoder only, like BERT,
+to understand; decoder only, like GPT,
+
+115
+00:08:01.842 --> 00:08:04.186
+to generate; both, like T5.
+
+116
+00:08:05.013 --> 00:08:10.459
+Let us follow "Un joli ours en peluche lit."
+to the end. On the source side: tokens,
+
+117
+00:08:10.539 --> 00:08:13.186
+IDs, embeddings and positions.
+
+118
+00:08:13.346 --> 00:08:19.488
+The encoder processes all the tokens in
+parallel, layer after layer, and produces a
+
+119
+00:08:19.568 --> 00:08:22.220
+contextualised embedding for each one.
+
+120
+00:08:22.380 --> 00:08:28.666
+On the target side, the decoder starts from the [BOS]
+token alone and queries the encoder's memory.
+
+121
+00:08:28.746 --> 00:08:34.968
+The decoder projects its state onto the whole
+vocabulary: the softmax gives a probability
+
+122
+00:08:35.048 --> 00:08:36.686
+to each possible token.
+
+123
+00:08:36.846 --> 00:08:42.966
+The most likely token, "A", is chosen,
+then fed back into the decoder input.
+
+124
+00:08:43.046 --> 00:08:49.166
+The decoder starts again with "[BOS] A": it
+is autoregressive, one token at a time.
+
+125
+00:08:49.246 --> 00:08:55.566
+The causal mask stays in place: each
+position only sees the tokens already produced.
+
+126
+00:08:55.646 --> 00:09:00.833
+After the full stop, the decoder emits [EOS]:
+generation stops.
+
+127
+00:09:00.913 --> 00:09:07.288
+The full translation: "A cute teddy bear
+is reading." Each word required a full
+
+128
+00:09:07.368 --> 00:09:09.081
+pass through the decoder.
+
+129
+00:09:09.908 --> 00:09:16.118
+A Transformer is not yet an LLM: it
+has to be trained at a very large scale, then
+
+130
+00:09:16.198 --> 00:09:18.048
+built into a system.
+
+131
+00:09:18.208 --> 00:09:23.666
+The life cycle of an LLM: data,
+pre-training, post-training,
+
+132
+00:09:23.746 --> 00:09:26.281
+inference, and continuous evaluation.
+
+133
+00:09:26.441 --> 00:09:32.468
+Pre-training: on billions of
+sentences, the model learns to predict the next
+
+134
+00:09:32.548 --> 00:09:34.048
+token. Nothing more.
+
+135
+00:09:34.208 --> 00:09:39.983
+If the right word is "attention", predicted at 62
+%, the loss is −log 0.62 ≈ 0.48.
+
+136
+00:09:40.063 --> 00:09:42.481
+Backpropagation corrects the weights.
+
+137
+00:09:42.641 --> 00:09:48.359
+Three scaling axes: the number of
+parameters, the amount of data and the
+
+138
+00:09:48.439 --> 00:09:51.181
+compute. They must grow together.
+
+139
+00:09:51.341 --> 00:09:57.258
+Post-training: we show instruction-response
+pairs so that the predictor
+
+140
+00:09:57.338 --> 00:09:58.848
+becomes an assistant.
+
+141
+00:09:59.008 --> 00:10:05.210
+Then we teach it human preferences,
+by comparing answers: RLHF, DPO or
+
+142
+00:10:05.290 --> 00:10:05.648
+RLAIF.
+
+143
+00:10:05.808 --> 00:10:11.938
+To adapt a model to a need, LoRA
+only trains small added matrices:
+
+144
+00:10:12.018 --> 00:10:13.310
+much less costly.
+
+145
+00:10:14.137 --> 00:10:20.165
+At inference, the model first reads the whole
+prompt, then generates one token at a time,
+
+146
+00:10:20.245 --> 00:10:23.077
+reusing a cache of keys and values.
+
+147
+00:10:23.237 --> 00:10:28.742
+The choice of token is controlled by the
+temperature: "attention" goes from 88% at
+
+148
+00:10:28.822 --> 00:10:30.410
+T = 0.5 to 43% at T = 2.
+
+149
+00:10:30.570 --> 00:10:37.509
+Greedy, temperature, top-k or top-p change
+the model's behaviour without touching its
+
+150
+00:10:37.589 --> 00:10:37.977
+weights.
+
+151
+00:10:38.137 --> 00:10:44.562
+RAG gives the model knowledge: we
+first search for the relevant passages, then
+
+152
+00:10:44.642 --> 00:10:46.277
+it answers by citing them.
+
+153
+00:10:46.437 --> 00:10:52.940
+With tool calling, the model chooses a
+tool and its parameters; the software
+
+154
+00:10:53.020 --> 00:10:54.777
+runs it and keeps control.
+
+155
+00:10:54.937 --> 00:11:01.173
+An agent is a controlled loop: observe,
+plan, act with a tool, check the
+
+156
+00:11:01.253 --> 00:11:03.110
+result, then start again.
+
+157
+00:11:03.270 --> 00:11:09.434
+Its memory can range from the immediate context to
+a persistent profile. The richer it is,
+
+158
+00:11:09.514 --> 00:11:11.444
+the greater the risks.
+
+159
+00:11:11.604 --> 00:11:17.608
+Golden rule: choose the simplest
+solution. An agent only if the path must
+
+160
+00:11:17.688 --> 00:11:18.839
+stay adaptive.
+
+161
+00:11:19.666 --> 00:11:25.756
+Evaluating an LLM system is done in tiers:
+from automated tests to production
+
+162
+00:11:25.836 --> 00:11:28.806
+feedback, more realistic and more costly.
+
+163
+00:11:28.966 --> 00:11:35.114
+The limits are well known: hallucinations,
+bias, prompt injection, data leaks,
+
+164
+00:11:35.194 --> 00:11:36.273
+fragility, cost.
+
+165
+00:11:36.433 --> 00:11:43.156
+Hence defence in depth: validate
+inputs and outputs, confirm sensitive actions,
+
+166
+00:11:43.236 --> 00:11:45.273
+log everything.
+
+167
+00:11:45.433 --> 00:11:51.126
+From token to agent, the complete chain:
+each tier adds capabilities, and
+
+168
+00:11:51.206 --> 00:11:53.906
+new evaluation responsibilities.
+
+169
+00:11:54.066 --> 00:11:59.819
+Key points: tokens, attention, Transformer,
+LLM, system and evaluation.
+
+170
+00:11:59.899 --> 00:12:05.954
+Understand the mechanism, build the
+system, evaluate the behaviour: from token to
+
+171
+00:12:06.034 --> 00:12:06.538
+agent.

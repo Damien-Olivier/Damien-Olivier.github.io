@@ -1,0 +1,644 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.718
+Machine learning seems complicated.
+Yet a single idea lies behind
+
+2
+00:00:05.798 --> 00:00:07.240
+all its algorithms.
+
+3
+00:00:07.400 --> 00:00:12.920
+Books often present machine
+learning as a wall of formulas.
+
+4
+00:00:13.000 --> 00:00:19.953
+In reality, every algorithm repeats three
+moves: assume, measure the error, correct.
+
+5
+00:00:20.033 --> 00:00:25.053
+Here is the loop at the heart of the whole course:
+Model, Cost, Optimiser.
+
+6
+00:00:25.133 --> 00:00:31.249
+In the kitchen: the model is the recipe, the cost
+is tasting, the optimiser adjusts
+
+7
+00:00:31.329 --> 00:00:32.473
+the seasoning.
+
+8
+00:00:32.633 --> 00:00:39.609
+We do not program the answer: we program
+the improvement loop, and the data do
+
+9
+00:00:39.689 --> 00:00:40.307
+the rest.
+
+10
+00:00:40.467 --> 00:00:45.881
+On the menu, the four questions of Maya
+the beekeeper, one per major family
+
+11
+00:00:45.961 --> 00:00:46.907
+of algorithms.
+
+12
+00:00:47.067 --> 00:00:53.421
+A number, a category, hidden groups,
+a simplification: the shape of the answer
+
+13
+00:00:53.501 --> 00:00:54.505
+guides the choice.
+
+14
+00:00:55.332 --> 00:01:00.952
+Maya manages 40 hives. Each one has six
+sensors: temperature, CO₂, vibrations,
+
+15
+00:01:01.032 --> 00:01:02.972
+weight, population, humidity.
+
+16
+00:01:03.132 --> 00:01:09.644
+Underestimating the harvest means losing
+honey; missing a swarm means losing a
+
+17
+00:01:09.724 --> 00:01:10.272
+colony.
+
+18
+00:01:10.432 --> 00:01:16.524
+Maya's spreadsheet: each week, the
+temperature, the population, the CO₂ and the honey
+
+19
+00:01:16.604 --> 00:01:17.105
+harvested.
+
+20
+00:01:17.265 --> 00:01:22.527
+The warmer it is, the more the bees
+forage: the harvest rises with the
+
+21
+00:01:22.607 --> 00:01:23.405
+temperature…
+
+22
+00:01:23.565 --> 00:01:30.397
+… until the heatwave: at 28 °C, the bees
+ventilate the hive instead of foraging, and the
+
+23
+00:01:30.477 --> 00:01:31.472
+harvest drops.
+
+24
+00:01:31.632 --> 00:01:37.350
+Four algorithms will answer her four
+questions, with the same recipe.
+
+25
+00:01:38.097 --> 00:01:43.850
+It will be 24 °C this week: how many kilos
+of honey should Maya expect?
+
+26
+00:01:43.930 --> 00:01:49.688
+The simplest model: a straight line. It
+has only two settings, the slope w and
+
+27
+00:01:49.768 --> 00:01:50.637
+the intercept b.
+
+28
+00:01:50.797 --> 00:01:56.150
+Changing w rotates the line; changing b
+moves it up or down.
+
+29
+00:01:56.230 --> 00:02:02.717
+Learning, here, is just finding the
+two numbers that best fit the data.
+
+30
+00:02:02.797 --> 00:02:08.417
+With w = 0.27 and b = −2.60, at 24 °C, the line
+predicts about 3.9 kg of honey.
+
+31
+00:02:08.497 --> 00:02:14.116
+The real question remains: how does the machine
+find these two numbers?
+
+32
+00:02:14.863 --> 00:02:21.055
+To judge a line, connect each point to
+the line with a rubber band: its length
+
+33
+00:02:21.135 --> 00:02:22.136
+is the error.
+
+34
+00:02:22.296 --> 00:02:28.816
+The cost adds up the squares of these errors:
+it is the mean squared error, the MSE.
+
+35
+00:02:28.896 --> 00:02:34.818
+Squaring makes errors positive and
+penalises large ones heavily: an error
+
+36
+00:02:34.898 --> 00:02:36.336
+of 6 costs 36 points.
+
+37
+00:02:36.496 --> 00:02:43.516
+So the algorithm prefers to be a little wrong,
+often, rather than very wrong, just once.
+
+38
+00:02:43.596 --> 00:02:49.850
+Let us vary the slope: the MSE draws a
+bowl. The best line is at the very bottom.
+
+39
+00:02:49.930 --> 00:02:56.345
+At the bottom of the bowl, the rubber bands are as
+slack as possible. But they do not disappear:
+
+40
+00:02:56.425 --> 00:03:00.003
+no line goes through all the
+points.
+
+41
+00:03:00.163 --> 00:03:06.493
+Here, no need to search: least
+squares give the bottom of the bowl with an exact
+
+42
+00:03:06.573 --> 00:03:07.003
+formula.
+
+43
+00:03:07.163 --> 00:03:13.743
+Slope: covariance over variance, that is 0.27.
+Intercept: −2.6. A single calculation, an optimal
+
+44
+00:03:13.823 --> 00:03:14.370
+result.
+
+45
+00:03:14.530 --> 00:03:19.650
+Result: MSE ≈ 0.1, a typical error
+of 0.32 kg per week.
+
+46
+00:03:19.730 --> 00:03:26.143
+The line follows the trend, not the whims
+of the weather: no setting can erase
+
+47
+00:03:26.223 --> 00:03:27.370
+those deviations.
+
+48
+00:03:27.530 --> 00:03:34.300
+But at 28 °C the line predicts 5 kg, whereas
+the heatwave only gave 1.2: a linear
+
+49
+00:03:34.380 --> 00:03:36.203
+model does not extrapolate.
+
+50
+00:03:36.363 --> 00:03:42.479
+Recipe card for linear regression: a
+straight line, the MSE, and an exact formula.
+
+51
+00:03:43.226 --> 00:03:49.278
+Second question: will this hive
+swarm? The answer is no longer a number,
+
+52
+00:03:49.358 --> 00:03:50.433
+but yes or no.
+
+53
+00:03:50.593 --> 00:03:56.313
+Beyond 50,000 bees, the colony is
+cramped and tries to split.
+
+54
+00:03:56.393 --> 00:04:03.136
+A straight line does not fit: it goes outside
+the bounds 0 and 1, which makes no sense for a
+
+55
+00:04:03.216 --> 00:04:04.066
+probability.
+
+56
+00:04:04.226 --> 00:04:10.353
+The solution: the sigmoid. It squashes
+any number into a value between 0 and
+
+57
+00:04:10.433 --> 00:04:10.499
+1.
+
+58
+00:04:10.659 --> 00:04:16.013
+It passes through 0.5 when the score is zero:
+that is the decision threshold.
+
+59
+00:04:16.093 --> 00:04:21.993
+The model computes a raw score, like a
+linear regression, then the sigmoid
+
+60
+00:04:22.073 --> 00:04:23.866
+turns it into a probability.
+
+61
+00:04:24.026 --> 00:04:29.635
+With w = 0.25 and b = −11.5, the threshold falls at
+46,000 bees: between 42,000 (no
+
+62
+00:04:29.715 --> 00:04:33.333
+swarming) and 50,000 (swarming) in the
+data.
+
+63
+00:04:33.493 --> 00:04:39.432
+At 56,000 bees, the score is 2.5: the
+probability of swarming is 92%. Maya
+
+64
+00:04:39.512 --> 00:04:40.230
+steps in.
+
+65
+00:04:41.057 --> 00:04:46.577
+For a probability, we change the cost: the
+log loss, or cross-entropy.
+
+66
+00:04:46.657 --> 00:04:53.108
+Predicting 80% and being wrong costs 1.61. Predicting
+99% and being wrong costs 4.61: misplaced
+
+67
+00:04:53.188 --> 00:04:54.830
+confidence comes at a high price.
+
+68
+00:04:54.990 --> 00:05:01.435
+Unlike the MSE of the line, the log
+loss has no exact formula for its
+
+69
+00:05:01.515 --> 00:05:02.063
+minimum.
+
+70
+00:05:02.223 --> 00:05:08.632
+Like a hiker in the fog: you
+feel the slope under your feet and take a step
+
+71
+00:05:08.712 --> 00:05:09.497
+downhill.
+
+72
+00:05:09.657 --> 00:05:15.610
+The gradient is the local slope. We step back
+by α times this slope: here α = 0.3.
+
+73
+00:05:15.690 --> 00:05:21.999
+The slope shrinks at each step, and so do the
+steps: we converge to the minimum, at
+
+74
+00:05:22.079 --> 00:05:22.630
+w = 0.6.
+
+75
+00:05:22.790 --> 00:05:29.249
+It all depends on α, the learning rate:
+too small, we move slowly; too large,
+
+76
+00:05:29.329 --> 00:05:30.830
+we overshoot the minimum.
+
+77
+00:05:30.990 --> 00:05:37.919
+This same engine now trains all the
+large neural networks, with billions
+
+78
+00:05:37.999 --> 00:05:38.997
+of parameters.
+
+79
+00:05:39.157 --> 00:05:45.272
+Recipe card for logistic regression:
+a sigmoid, the log loss, gradient
+
+80
+00:05:45.352 --> 00:05:45.928
+descent.
+
+81
+00:05:46.755 --> 00:05:52.635
+A big turning point: so far, the answers
+were known. This is called supervised
+
+82
+00:05:52.715 --> 00:05:53.361
+learning.
+
+83
+00:05:53.521 --> 00:06:00.586
+Without answers, the algorithm is on its own: it must
+discover a structure. This is unsupervised
+
+84
+00:06:00.666 --> 00:06:01.661
+learning.
+
+85
+00:06:01.821 --> 00:06:08.241
+Maya wonders whether her hives are all
+alike, or whether there are natural profiles.
+
+86
+00:06:08.321 --> 00:06:13.341
+The K-Means algorithm: we place three centres
+at random, the stars.
+
+87
+00:06:13.421 --> 00:06:16.975
+Each hive joins the nearest centre…
+
+88
+00:06:17.055 --> 00:06:21.275
+… then each centre moves to the middle of
+its group.
+
+89
+00:06:21.355 --> 00:06:27.075
+We start again: one hive changes group,
+the centres move a little more.
+
+90
+00:06:27.155 --> 00:06:33.127
+At each step, the cost J, the sum of
+squared distances, can only go down: the
+
+91
+00:06:33.207 --> 00:06:34.928
+convergence is guaranteed.
+
+92
+00:06:35.088 --> 00:06:41.273
+Three profiles emerge: overwintering,
+productive, and hives stressed by the
+
+93
+00:06:41.353 --> 00:06:41.928
+heatwave.
+
+94
+00:06:42.088 --> 00:06:49.141
+Maya had asked for nothing of the sort: K-Means
+discovered the group of stressed hives on its own.
+
+95
+00:06:49.221 --> 00:06:55.317
+Careful: depending on the starting centres,
+K-Means can get stuck in a worse
+
+96
+00:06:55.397 --> 00:06:56.261
+clustering.
+
+97
+00:06:56.421 --> 00:07:03.350
+In practice, we run it several times and
+keep the solution with the lowest
+
+98
+00:07:03.430 --> 00:07:03.895
+cost.
+
+99
+00:07:04.055 --> 00:07:09.920
+Recipe card for K-Means: centres, the
+sum of squared distances, the assign-and-move
+
+100
+00:07:10.000 --> 00:07:11.225
+loop.
+
+101
+00:07:12.052 --> 00:07:18.277
+Fourth question: a human can only see
+two or three dimensions. With 6 sensors, it
+
+102
+00:07:18.357 --> 00:07:19.925
+would take 15 plots.
+
+103
+00:07:20.085 --> 00:07:26.868
+With 100 sensors, it would take 4,950. PCA
+looks for the two best axes to summarise
+
+104
+00:07:26.948 --> 00:07:27.492
+everything.
+
+105
+00:07:27.652 --> 00:07:33.738
+The lamp analogy: we project the cloud
+of points onto an axis, like a shadow.
+
+106
+00:07:33.818 --> 00:07:40.138
+Badly oriented, the shadow is squashed: the points
+merge, the information is lost.
+
+107
+00:07:40.218 --> 00:07:46.121
+By turning the axis, the shadow spreads out. PCA
+chooses the direction where it is
+
+108
+00:07:46.201 --> 00:07:46.558
+widest.
+
+109
+00:07:46.718 --> 00:07:52.772
+This direction of maximum variance is the
+first principal component, PC1.
+
+110
+00:07:52.852 --> 00:07:58.905
+PC2 is the perpendicular direction that
+spreads out the most, and so on.
+
+111
+00:07:58.985 --> 00:08:04.838
+Projected onto PC1 and PC2, Maya's ten hives
+fit on a single plot.
+
+112
+00:08:04.918 --> 00:08:10.761
+The coefficients give the axes a meaning:
+PC1 measures vitality, PC2 heat
+
+113
+00:08:10.841 --> 00:08:11.492
+stress.
+
+114
+00:08:11.652 --> 00:08:18.605
+And the three profiles found by K-Means
+separate naturally: blue, orange, red.
+
+115
+00:08:18.685 --> 00:08:25.195
+How many axes should we keep? We look at the share of
+variance, of information, explained by each
+
+116
+00:08:25.275 --> 00:08:25.992
+component.
+
+117
+00:08:26.152 --> 00:08:31.932
+Here, two axes are enough: PC1 and PC2
+retain 99.6% of the information from the six
+
+118
+00:08:32.012 --> 00:08:32.592
+sensors.
+
+119
+00:08:32.752 --> 00:08:39.270
+Like linear regression, PCA has an
+exact solution: the eigenvectors of the
+
+120
+00:08:39.350 --> 00:08:40.958
+covariance matrix.
+
+121
+00:08:41.118 --> 00:08:47.636
+Recipe card for PCA: projections, the
+variance lost, and an exact decomposition.
+
+122
+00:08:48.382 --> 00:08:52.869
+The four algorithms fit on a
+map with two axes.
+
+123
+00:08:52.949 --> 00:08:59.452
+In columns, the shape of the answer: a
+continuous number, or a category. In rows:
+
+124
+00:08:59.532 --> 00:09:01.289
+known answers or not.
+
+125
+00:09:01.449 --> 00:09:07.636
+The universal matrix: each row follows the
+same recipe, Model, Cost, Optimiser.
+
+126
+00:09:07.716 --> 00:09:14.536
+Two exact solutions, the line and PCA;
+two iterative procedures, logistic regression and
+
+127
+00:09:14.616 --> 00:09:15.156
+K-Means.
+
+128
+00:09:15.316 --> 00:09:21.859
+To choose, two questions are enough: do I have
+known answers? What is the shape of
+
+129
+00:09:21.939 --> 00:09:22.722
+the answer?
+
+130
+00:09:22.882 --> 00:09:28.987
+Advice: always start with the
+simplest model. It is often surprisingly
+
+131
+00:09:29.067 --> 00:09:29.787
+competitive.
+
+132
+00:09:30.613 --> 00:09:36.330
+You now know the universal
+structure, Model, Cost, Optimiser, and
+
+133
+00:09:36.410 --> 00:09:38.620
+four fundamental algorithms.
+
+134
+00:09:38.780 --> 00:09:45.329
+Next step: a neural network stacks
+logistic regressions and is trained by
+
+135
+00:09:45.409 --> 00:09:46.553
+backpropagation.
+
+136
+00:09:46.713 --> 00:09:53.172
+Deep learning and large language
+models are not magic: it is the same
+
+137
+00:09:53.252 --> 00:09:55.453
+loop, at a very large scale.
+
+138
+00:09:55.613 --> 00:10:01.408
+Machine learning is not black
+magic: it is a loop, applied with
+
+139
+00:10:01.488 --> 00:10:03.486
+ingenuity. Over to you.
