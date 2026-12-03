@@ -1,0 +1,1 @@
+var e=`/uploads/diapoCoursIA/apprentissage/figures/pca-scores.svg`;export{e as t};

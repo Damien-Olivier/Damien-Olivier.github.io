@@ -1,0 +1,1 @@
+import{R as e,V as t,g as n,y as r}from"../modules/shiki-DY0DGJsA.js";import{nt as i}from"../index-GPHQjlvj.js";var a={class:`slidev-layout intro`},o={class:`my-auto`},s={__name:`intro`,setup(s){let{$slidev:c,$nav:l,$clicksContext:u,$clicks:d,$page:f,$renderContext:p,$frontmatter:m}=i();return(i,s)=>(e(),r(`div`,a,[n(`div`,o,[t(i.$slots,`default`)])]))}};export{s as t};

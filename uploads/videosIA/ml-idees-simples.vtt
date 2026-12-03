@@ -1,0 +1,644 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.718
+Le Machine Learning semble compliqué.
+Pourtant, une seule idée se cache derrière
+
+2
+00:00:05.798 --> 00:00:07.240
+tous ses algorithmes.
+
+3
+00:00:07.400 --> 00:00:12.920
+Les livres présentent souvent le Machine
+Learning comme un mur de formules.
+
+4
+00:00:13.000 --> 00:00:19.953
+En réalité, chaque algorithme répète trois
+gestes : supposer, mesurer l’erreur, corriger.
+
+5
+00:00:20.033 --> 00:00:25.053
+Voici la boucle au cœur de tout le cours :
+Modèle, Coût, Optimiseur.
+
+6
+00:00:25.133 --> 00:00:31.249
+En cuisine : le modèle est la recette, le coût
+consiste à goûter, l’optimiseur corrige
+
+7
+00:00:31.329 --> 00:00:32.473
+l’assaisonnement.
+
+8
+00:00:32.633 --> 00:00:39.609
+On ne programme pas la réponse : on programme
+la boucle d’amélioration, et les données font
+
+9
+00:00:39.689 --> 00:00:40.307
+le reste.
+
+10
+00:00:40.467 --> 00:00:45.881
+Au menu, les quatre questions de Maya
+l’apicultrice, une par grande famille
+
+11
+00:00:45.961 --> 00:00:46.907
+d’algorithmes.
+
+12
+00:00:47.067 --> 00:00:53.421
+Un nombre, une catégorie, des groupes cachés,
+une simplification : la forme de la réponse
+
+13
+00:00:53.501 --> 00:00:54.505
+guide le choix.
+
+14
+00:00:55.332 --> 00:01:00.952
+Maya gère 40 ruches. Chacune porte six
+capteurs : température, CO₂, vibrations,
+
+15
+00:01:01.032 --> 00:01:02.972
+poids, population, humidité.
+
+16
+00:01:03.132 --> 00:01:09.644
+Sous-estimer la récolte, c’est perdre du
+miel ; rater un essaimage, c’est perdre une
+
+17
+00:01:09.724 --> 00:01:10.272
+colonie.
+
+18
+00:01:10.432 --> 00:01:16.524
+Le tableur de Maya : chaque semaine, la
+température, la population, le CO₂ et le miel
+
+19
+00:01:16.604 --> 00:01:17.105
+récolté.
+
+20
+00:01:17.265 --> 00:01:22.527
+Plus il fait chaud, plus les abeilles
+butinent : la récolte monte avec la
+
+21
+00:01:22.607 --> 00:01:23.405
+température…
+
+22
+00:01:23.565 --> 00:01:30.397
+… jusqu’à la canicule : à 28 °C, les abeilles
+ventilent la ruche au lieu de butiner, et la
+
+23
+00:01:30.477 --> 00:01:31.472
+récolte chute.
+
+24
+00:01:31.632 --> 00:01:37.350
+Quatre algorithmes vont répondre à ses quatre
+questions, avec la même recette.
+
+25
+00:01:38.097 --> 00:01:43.850
+Il fera 24 °C cette semaine : combien de kilos
+de miel Maya doit-elle prévoir ?
+
+26
+00:01:43.930 --> 00:01:49.688
+Le modèle le plus simple : une droite. Elle
+n’a que deux réglages, la pente w et
+
+27
+00:01:49.768 --> 00:01:50.637
+l’ordonnée b.
+
+28
+00:01:50.797 --> 00:01:56.150
+Changer w fait pivoter la droite ; changer b
+la fait monter ou descendre.
+
+29
+00:01:56.230 --> 00:02:02.717
+Apprendre, ici, c’est seulement trouver les
+deux nombres qui collent le mieux aux données.
+
+30
+00:02:02.797 --> 00:02:08.417
+Avec w = 0,27 et b = −2,60, à 24 °C, la droite
+prédit environ 3,9 kg de miel.
+
+31
+00:02:08.497 --> 00:02:14.116
+Reste la vraie question : comment la machine
+trouve-t-elle ces deux nombres ?
+
+32
+00:02:14.863 --> 00:02:21.055
+Pour juger une droite, relions chaque point à
+la droite par un élastique : sa longueur,
+
+33
+00:02:21.135 --> 00:02:22.136
+c’est l’erreur.
+
+34
+00:02:22.296 --> 00:02:28.816
+Le coût additionne les carrés de ces erreurs :
+c’est l’erreur quadratique moyenne, la MSE.
+
+35
+00:02:28.896 --> 00:02:34.818
+Le carré rend les erreurs positives et
+pénalise lourdement les grosses : une erreur
+
+36
+00:02:34.898 --> 00:02:36.336
+de 6 coûte 36 points.
+
+37
+00:02:36.496 --> 00:02:43.516
+L’algorithme préfère donc se tromper un peu,
+souvent, plutôt que beaucoup, une seule fois.
+
+38
+00:02:43.596 --> 00:02:49.850
+Faisons varier la pente : la MSE dessine un
+bol. La meilleure droite est tout au fond.
+
+39
+00:02:49.930 --> 00:02:56.345
+Au fond du bol, les élastiques sont le moins
+tendus possible. Mais ils ne disparaissent
+
+40
+00:02:56.425 --> 00:03:00.003
+pas : aucune droite ne passe par tous les
+points.
+
+41
+00:03:00.163 --> 00:03:06.493
+Ici, pas besoin de chercher : les moindres
+carrés donnent le fond du bol par une formule
+
+42
+00:03:06.573 --> 00:03:07.003
+exacte.
+
+43
+00:03:07.163 --> 00:03:13.743
+Pente : covariance sur variance, soit 0,27.
+Ordonnée : −2,6. Un seul calcul, résultat
+
+44
+00:03:13.823 --> 00:03:14.370
+optimal.
+
+45
+00:03:14.530 --> 00:03:19.650
+Résultat : MSE ≈ 0,1, soit une erreur typique
+de 0,32 kg par semaine.
+
+46
+00:03:19.730 --> 00:03:26.143
+La droite suit la tendance, pas les caprices
+de la météo : ces écarts-là, aucun réglage ne
+
+47
+00:03:26.223 --> 00:03:27.370
+peut les effacer.
+
+48
+00:03:27.530 --> 00:03:34.300
+Mais à 28 °C la droite prédit 5 kg, alors que
+la canicule n’en a donné que 1,2 : un modèle
+
+49
+00:03:34.380 --> 00:03:36.203
+linéaire n’extrapole pas.
+
+50
+00:03:36.363 --> 00:03:42.479
+Fiche recette de la régression linéaire : une
+droite, la MSE, et une formule exacte.
+
+51
+00:03:43.226 --> 00:03:49.278
+Deuxième question : cette ruche va-t-elle
+essaimer ? La réponse n’est plus un nombre,
+
+52
+00:03:49.358 --> 00:03:50.433
+mais oui ou non.
+
+53
+00:03:50.593 --> 00:03:56.313
+Au-delà de 50 000 abeilles, la colonie est à
+l’étroit et cherche à se diviser.
+
+54
+00:03:56.393 --> 00:04:03.136
+Une droite ne convient pas : elle sort des
+bornes 0 et 1, ce qui n’a aucun sens pour une
+
+55
+00:04:03.216 --> 00:04:04.066
+probabilité.
+
+56
+00:04:04.226 --> 00:04:10.353
+La solution : la sigmoïde. Elle écrase
+n’importe quel nombre en une valeur entre 0 et
+
+57
+00:04:10.433 --> 00:04:10.499
+1.
+
+58
+00:04:10.659 --> 00:04:16.013
+Elle passe par 0,5 quand le score vaut zéro :
+c’est le seuil de décision.
+
+59
+00:04:16.093 --> 00:04:21.993
+Le modèle calcule un score brut, comme une
+régression linéaire, puis la sigmoïde le
+
+60
+00:04:22.073 --> 00:04:23.866
+transforme en probabilité.
+
+61
+00:04:24.026 --> 00:04:29.635
+Avec w = 0,25 et b = −11,5, le seuil tombe à
+46 000 abeilles : entre 42 000 (pas
+
+62
+00:04:29.715 --> 00:04:33.333
+d’essaimage) et 50 000 (essaimage) dans les
+données.
+
+63
+00:04:33.493 --> 00:04:39.432
+À 56 000 abeilles, le score vaut 2,5 : la
+probabilité d’essaimage est de 92 %. Maya
+
+64
+00:04:39.512 --> 00:04:40.230
+intervient.
+
+65
+00:04:41.057 --> 00:04:46.577
+Pour une probabilité, on change de coût : la
+Log Loss, ou entropie croisée.
+
+66
+00:04:46.657 --> 00:04:53.108
+Prédire 80 % et avoir tort coûte 1,61. Prédire
+99 % et avoir tort coûte 4,61 : la confiance
+
+67
+00:04:53.188 --> 00:04:54.830
+mal placée se paie cher.
+
+68
+00:04:54.990 --> 00:05:01.435
+Contrairement à la MSE de la droite, la Log
+Loss n’a pas de formule exacte pour son
+
+69
+00:05:01.515 --> 00:05:02.063
+minimum.
+
+70
+00:05:02.223 --> 00:05:08.632
+Comme un randonneur dans le brouillard : on
+sent la pente sous ses pieds et on fait un pas
+
+71
+00:05:08.712 --> 00:05:09.497
+vers le bas.
+
+72
+00:05:09.657 --> 00:05:15.610
+Le gradient, c’est la pente locale. On recule
+de α fois cette pente : ici α = 0,3.
+
+73
+00:05:15.690 --> 00:05:21.999
+La pente diminue à chaque pas, et les pas
+aussi : on converge vers le minimum, en
+
+74
+00:05:22.079 --> 00:05:22.630
+w = 0,6.
+
+75
+00:05:22.790 --> 00:05:29.249
+Tout se joue sur α, le taux d’apprentissage :
+trop petit, on avance lentement ; trop grand,
+
+76
+00:05:29.329 --> 00:05:30.830
+on dépasse le minimum.
+
+77
+00:05:30.990 --> 00:05:37.919
+Ce même moteur entraîne aujourd’hui tous les
+grands réseaux de neurones, avec des milliards
+
+78
+00:05:37.999 --> 00:05:38.997
+de paramètres.
+
+79
+00:05:39.157 --> 00:05:45.272
+Fiche recette de la régression logistique :
+une sigmoïde, la Log Loss, la descente de
+
+80
+00:05:45.352 --> 00:05:45.928
+gradient.
+
+81
+00:05:46.755 --> 00:05:52.635
+Grand tournant : jusqu’ici, les réponses
+étaient connues. On parle d’apprentissage
+
+82
+00:05:52.715 --> 00:05:53.361
+supervisé.
+
+83
+00:05:53.521 --> 00:06:00.586
+Sans réponses, l’algorithme est seul : il doit
+découvrir une structure. C’est l’apprentissage
+
+84
+00:06:00.666 --> 00:06:01.661
+non supervisé.
+
+85
+00:06:01.821 --> 00:06:08.241
+Maya se demande si ses ruches se ressemblent
+toutes, ou s’il existe des profils naturels.
+
+86
+00:06:08.321 --> 00:06:13.341
+L’algorithme K-Means : on pose trois centres
+au hasard, les étoiles.
+
+87
+00:06:13.421 --> 00:06:16.975
+Chaque ruche rejoint le centre le plus proche…
+
+88
+00:06:17.055 --> 00:06:21.275
+… puis chaque centre se déplace au milieu de
+son groupe.
+
+89
+00:06:21.355 --> 00:06:27.075
+On recommence : une ruche change de groupe,
+les centres bougent encore un peu.
+
+90
+00:06:27.155 --> 00:06:33.127
+À chaque étape, le coût J, la somme des
+distances au carré, ne peut que baisser : la
+
+91
+00:06:33.207 --> 00:06:34.928
+convergence est garantie.
+
+92
+00:06:35.088 --> 00:06:41.273
+Trois profils apparaissent : hiverneuses,
+productrices, et des ruches stressées par la
+
+93
+00:06:41.353 --> 00:06:41.928
+canicule.
+
+94
+00:06:42.088 --> 00:06:49.141
+Maya n’avait rien demandé de tel : K-Means a
+découvert seul le groupe des ruches stressées.
+
+95
+00:06:49.221 --> 00:06:55.317
+Attention : selon les centres de départ,
+K-Means peut rester bloqué dans un moins bon
+
+96
+00:06:55.397 --> 00:06:56.261
+regroupement.
+
+97
+00:06:56.421 --> 00:07:03.350
+En pratique, on le relance plusieurs fois et
+on garde la solution dont le coût est le plus
+
+98
+00:07:03.430 --> 00:07:03.895
+faible.
+
+99
+00:07:04.055 --> 00:07:09.920
+Fiche recette de K-Means : des centres, la
+somme des distances au carré, la boucle
+
+100
+00:07:10.000 --> 00:07:11.225
+assigner-déplacer.
+
+101
+00:07:12.052 --> 00:07:18.277
+Quatrième question : un humain ne voit que
+deux ou trois dimensions. Avec 6 capteurs, il
+
+102
+00:07:18.357 --> 00:07:19.925
+faudrait 15 graphiques.
+
+103
+00:07:20.085 --> 00:07:26.868
+Avec 100 capteurs  il en faudrait 4 950. L’ACP
+cherche les deux meilleurs axes pour tout
+
+104
+00:07:26.948 --> 00:07:27.492
+résumer.
+
+105
+00:07:27.652 --> 00:07:33.738
+L’analogie de la lampe : on projette le nuage
+de points sur un axe, comme une ombre.
+
+106
+00:07:33.818 --> 00:07:40.138
+Mal orientée, l’ombre est écrasée : les points
+se confondent, l’information est perdue.
+
+107
+00:07:40.218 --> 00:07:46.121
+En tournant l’axe, l’ombre s’étale. L’ACP
+choisit la direction où elle est la plus
+
+108
+00:07:46.201 --> 00:07:46.558
+large.
+
+109
+00:07:46.718 --> 00:07:52.772
+Cette direction de variance maximale, c’est la
+première composante principale, CP1.
+
+110
+00:07:52.852 --> 00:07:58.905
+CP2 est la direction perpendiculaire qui
+s’étale le plus, et ainsi de suite.
+
+111
+00:07:58.985 --> 00:08:04.838
+Projetées sur CP1 et CP2, les dix ruches de
+Maya tiennent sur un seul graphique.
+
+112
+00:08:04.918 --> 00:08:10.761
+Les coefficients donnent un sens aux axes :
+CP1 mesure la vitalité, CP2 le stress
+
+113
+00:08:10.841 --> 00:08:11.492
+thermique.
+
+114
+00:08:11.652 --> 00:08:18.605
+Et les trois profils trouvés par K-Means se
+séparent naturellement : bleu, orange, rouge.
+
+115
+00:08:18.685 --> 00:08:25.195
+Combien d’axes garder ? On regarde la part de
+variance, d’information, expliquée par chaque
+
+116
+00:08:25.275 --> 00:08:25.992
+composante.
+
+117
+00:08:26.152 --> 00:08:31.932
+Ici, deux axes suffisent : CP1 et CP2
+conservent 99,6 % de l’information des six
+
+118
+00:08:32.012 --> 00:08:32.592
+capteurs.
+
+119
+00:08:32.752 --> 00:08:39.270
+Comme la régression linéaire, l’ACP a une
+solution exacte : les vecteurs propres de la
+
+120
+00:08:39.350 --> 00:08:40.958
+matrice de covariance.
+
+121
+00:08:41.118 --> 00:08:47.636
+Fiche recette de l’ACP : des projections, la
+variance perdue, et une décomposition exacte.
+
+122
+00:08:48.382 --> 00:08:52.869
+Les quatre algorithmes se rangent sur une
+carte à deux axes.
+
+123
+00:08:52.949 --> 00:08:59.452
+En colonnes, la forme de la réponse : un
+nombre continu, ou une catégorie. En lignes :
+
+124
+00:08:59.532 --> 00:09:01.289
+réponses connues ou non.
+
+125
+00:09:01.449 --> 00:09:07.636
+La matrice universelle : chaque ligne suit la
+même recette, Modèle, Coût, Optimiseur.
+
+126
+00:09:07.716 --> 00:09:14.536
+Deux solutions exactes, la droite et l’ACP ;
+deux procédures itératives, la logistique et
+
+127
+00:09:14.616 --> 00:09:15.156
+K-Means.
+
+128
+00:09:15.316 --> 00:09:21.859
+Pour choisir, deux questions suffisent : ai-je
+des réponses connues ? Quelle est la forme de
+
+129
+00:09:21.939 --> 00:09:22.722
+la réponse ?
+
+130
+00:09:22.882 --> 00:09:28.987
+Conseil : commencer toujours par le modèle le
+plus simple. Il est souvent étonnamment
+
+131
+00:09:29.067 --> 00:09:29.787
+compétitif.
+
+132
+00:09:30.613 --> 00:09:36.330
+Vous connaissez maintenant la structure
+universelle, Modèle, Coût, Optimiseur, et
+
+133
+00:09:36.410 --> 00:09:38.620
+quatre algorithmes fondamentaux.
+
+134
+00:09:38.780 --> 00:09:45.329
+Prochaine étape : un réseau de neurones empile
+des régressions logistiques et s’entraîne par
+
+135
+00:09:45.409 --> 00:09:46.553
+rétropropagation.
+
+136
+00:09:46.713 --> 00:09:53.172
+Le deep learning et les grands modèles de
+langage ne sont pas magiques : c’est la même
+
+137
+00:09:53.252 --> 00:09:55.453
+boucle, à très grande échelle.
+
+138
+00:09:55.613 --> 00:10:01.408
+Le Machine Learning n’est pas de la magie
+noire : c’est une boucle, appliquée avec
+
+139
+00:10:01.488 --> 00:10:03.486
+ingéniosité. À vous de jouer.

@@ -1,0 +1,1771 @@
+<!DOCTYPE html><html lang="fr-FR" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.3.0 for Hugo" />
+  
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
+  <meta name="author" content="Damien Olivier" />
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Programme du cours d’IA du Master 1 — 7 modules, objectifs d’apprentissage, volume horaire, évaluation et ressources." />
+
+  
+  <link rel="alternate" hreflang="fr-FR" href="https://Damien-Olivier.github.io/courses/ia/syllabus/" />
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    <meta name="theme-color" content="#3f51b5" />
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.css" integrity="sha512-1xoFisiGdy9nvho8EgXuXvnpR5GAMSjFwp40gSRE3NwdUdIMIKuPa7bqoUhLD0O/5tPNhteAsE5XyyMi5reQVA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&family=Source+Sans+Pro:wght@200;300;400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.70abd22c60a509b7c1a289a3b75ce838.css" />
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+  
+  
+  
+
+  
+
+  
+    <link rel="manifest" href="/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://Damien-Olivier.github.io/courses/ia/syllabus/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary" />
+  
+    <meta property="twitter:site" content="@https://twitter.com/EleveurDeK" />
+    <meta property="twitter:creator" content="@https://twitter.com/EleveurDeK" />
+  
+  <meta property="og:site_name" content="Damien Olivier" />
+  <meta property="og:url" content="https://Damien-Olivier.github.io/courses/ia/syllabus/" />
+  <meta property="og:title" content="Syllabus et objectifs d’apprentissage | Damien Olivier" />
+  <meta property="og:description" content="Programme du cours d’IA du Master 1 — 7 modules, objectifs d’apprentissage, volume horaire, évaluation et ressources." /><meta property="og:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" />
+    <meta property="twitter:image" content="https://Damien-Olivier.github.io/media/icon_hubd9a6434f994e18d069f13c1a1a2fbac_1095_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="fr-FR" />
+  
+    
+      <meta
+        property="article:published_time"
+        content="2026-12-03T00:00:00&#43;00:00"
+      />
+    
+    <meta property="article:modified_time" content="2026-12-03T00:00:00&#43;00:00">
+  
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+
+  <title>Syllabus et objectifs d’apprentissage | Damien Olivier</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="809c16a6c6fe29366972c699106c8eaf" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.1d309c6b3f55725f8869af2651084961.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Rechercher</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Recherche..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Recherche...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+  <div class="container-xl">
+
+    
+    <div class="d-none d-lg-inline-flex">
+      <a class="navbar-brand" href="/">Damien Olivier</a>
+    </div>
+    
+
+    
+    <button type="button" class="navbar-toggler" data-toggle="collapse"
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Ouvrir la barre de navigation">
+    <span><i class="fas fa-bars"></i></span>
+    </button>
+    
+
+    
+    <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+      <a class="navbar-brand" href="/">Damien Olivier</a>
+    </div>
+    
+
+    
+    
+    <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+      
+      <ul class="navbar-nav d-md-inline-flex">
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#about"><span>Renseignements</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link  active" href="/courses/"><span>Enseignements</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#talks"><span>Présentations</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#projects"><span>Recherche</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#featured"><span>Publications</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#posts"><span>Posts</span></a>
+        </li>
+
+        
+        
+
+        
+
+        
+        
+        
+          
+        
+
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+            
+          
+          
+            
+            
+            
+              
+            
+            
+          
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/#contact"><span>Contact</span></a>
+        </li>
+
+        
+        
+
+      
+
+        
+      </ul>
+    </div>
+
+    <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+      
+      
+        
+          
+          <li class="nav-item d-none d-lg-inline-flex">
+            <a class="nav-link" href="https://twitter.com/EleveurDeK" data-toggle="tooltip" data-placement="bottom" title="Follow me on Twitter" target="_blank" rel="noopener" aria-label="Follow me on Twitter">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </li>
+        
+      
+
+      
+      
+      <li class="nav-item">
+        <a class="nav-link js-search" href="#" aria-label="Rechercher"><i class="fas fa-search" aria-hidden="true"></i></a>
+      </li>
+      
+
+      
+      
+      <li class="nav-item dropdown theme-dropdown">
+        <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item js-set-theme-light">
+            <span>Light</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-dark">
+            <span>Dark</span>
+          </a>
+          <a href="#" class="dropdown-item js-set-theme-auto">
+            <span>Automatic</span>
+          </a>
+        </div>
+      </li>
+      
+
+      
+      
+
+    </ul>
+
+  </div>
+</nav>
+
+
+  </div>
+
+  <div class="page-body">
+    
+
+
+
+
+
+<div class="container-fluid docs">
+  <div class="row flex-xl-nowrap">
+    <div class="col-12 col-md-3 col-xl-2 docs-sidebar">
+      <form class="docs-search d-flex align-items-center">
+  <button class="btn docs-toggle d-md-none p-0 mr-md-3 w-100" type="button" data-toggle="collapse" data-target="#docs-nav" aria-controls="docs-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    <div class="d-flex">
+      <span class="d-md-none pl-1 flex-grow-1 text-left overflow-hidden">
+        
+          IA
+        
+      </span>
+      <span><i class="fas fa-chevron-down"></i></span>
+    </div>
+  </button>
+
+  
+  <button class="form-control sidebar-search js-search d-none d-md-flex">
+    <i class="fas fa-search pr-2"></i>
+    <span class="sidebar-search-text">Recherche...</span>
+    <span class="sidebar-search-shortcut">/</span>
+  </button>
+  
+</form>
+
+<nav class="collapse docs-links" id="docs-nav">
+  
+  
+  
+  
+  
+  
+
+  
+  
+    
+
+    
+      
+
+      <ul class="nav docs-sidenav">
+        <li><a href="/courses/"><i class="fas fa-arrow-left pr-1"></i>Enseignements</a></li>
+      </ul>
+
+      
+      
+        
+          
+        
+      
+
+
+  
+    
+    
+    
+    
+      
+    
+    
+
+    
+      <div class="docs-toc-item">
+        <a class="docs-toc-link " href="/courses/ia/">IA</a>
+    
+      
+        <ul class="nav docs-sidenav">
+      
+
+
+  <li class="active"><a href="/courses/ia/syllabus/">Syllabus</a></li>
+
+
+
+  <li class=""><a href="/courses/ia/videos/">Films</a></li>
+
+
+
+  <li class=""><a href="/courses/ia/coursia/">Les supports de cours</a></li>
+
+      
+        </ul>
+      
+    
+
+    
+      </div>
+    
+
+    
+  
+</nav>
+
+    </div>
+
+    
+    
+    <div class="d-none d-xl-block col-xl-2 docs-toc">
+      
+
+      <ul class="nav toc-top">
+        <li><a href="#" id="back_to_top" class="docs-toc-title">Dans cette page</a></li>
+      </ul>
+
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#présentation">Présentation</a></li>
+    <li><a href="#volume-horaire-proposé">Volume horaire proposé</a></li>
+    <li><a href="#objectifs-dapprentissage-du-cours">Objectifs d&rsquo;apprentissage du cours</a></li>
+    <li><a href="#modules-et-objectifs-détaillés">Modules et objectifs détaillés</a>
+      <ul>
+        <li><a href="#m1--histoire-de-lia">M1 — Histoire de l&rsquo;IA</a></li>
+        <li><a href="#m2--résolution-de-problèmes">M2 — Résolution de problèmes</a></li>
+        <li><a href="#m3--lia-et-les-jeux">M3 — L&rsquo;IA et les jeux</a></li>
+        <li><a href="#m4--systèmes-à-base-de-connaissances">M4 — Systèmes à base de connaissances</a></li>
+        <li><a href="#m5--apprentissage-automatique">M5 — Apprentissage automatique</a></li>
+        <li><a href="#m6--réseaux-de-neurones-et-rétropropagation">M6 — Réseaux de neurones et rétropropagation</a></li>
+        <li><a href="#m7--nlp-transformers-et-llm">M7 — NLP, Transformers et LLM</a></li>
+      </ul>
+    </li>
+    <li><a href="#alignement-objectifs--modules--activités">Alignement objectifs ↔ modules ↔ activités</a></li>
+    <li><a href="#évaluation-des-acquis">Évaluation des acquis</a>
+      <ul>
+        <li><a href="#grille-de-critères-du-projet-et-de-la-soutenance">Grille de critères du projet et de la soutenance</a></li>
+        <li><a href="#usage-des-outils-dia">Usage des outils d’IA</a></li>
+      </ul>
+    </li>
+    <li><a href="#ressources">Ressources</a></li>
+  </ul>
+</nav>
+
+      
+    </div>
+    
+
+    <main class="col-12 col-md-9 col-xl-8 py-md-3 pl-md-5 docs-content" role="main">
+
+      <article class="article">
+
+        <div class="docs-article-container">
+          
+            
+  <nav class="d-none d-md-flex" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      
+  
+  
+  
+
+  <li class="breadcrumb-item">
+    <a href="/">
+      
+        Home
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/courses/">
+      
+        Enseignements
+      
+    </a>
+  </li>
+
+
+  <li class="breadcrumb-item">
+    <a href="/courses/ia/">
+      
+        IA
+      
+    </a>
+  </li>
+
+
+      <li class="breadcrumb-item active" aria-current="page">
+        Syllabus
+      </li>
+    </ol>
+  </nav>
+
+
+          
+
+          <h1>Syllabus et objectifs d’apprentissage</h1>
+
+          <div class="article-style">
+            <div class="alert alert-note">
+  <div>
+    Version PDF : <a href="/uploads/Syllabus-IA-M1.pdf" target="_blank">télécharger le syllabus</a> · Films du cours : <a href="../videos/">voir les vidéos</a>.
+  </div>
+</div>
+<details class="toc-inpage d-print-none d-xl-none " open>
+  <summary class="font-weight-bold">Table des matières</summary>
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#présentation">Présentation</a></li>
+    <li><a href="#volume-horaire-proposé">Volume horaire proposé</a></li>
+    <li><a href="#objectifs-dapprentissage-du-cours">Objectifs d&rsquo;apprentissage du cours</a></li>
+    <li><a href="#modules-et-objectifs-détaillés">Modules et objectifs détaillés</a>
+      <ul>
+        <li><a href="#m1--histoire-de-lia">M1 — Histoire de l&rsquo;IA</a></li>
+        <li><a href="#m2--résolution-de-problèmes">M2 — Résolution de problèmes</a></li>
+        <li><a href="#m3--lia-et-les-jeux">M3 — L&rsquo;IA et les jeux</a></li>
+        <li><a href="#m4--systèmes-à-base-de-connaissances">M4 — Systèmes à base de connaissances</a></li>
+        <li><a href="#m5--apprentissage-automatique">M5 — Apprentissage automatique</a></li>
+        <li><a href="#m6--réseaux-de-neurones-et-rétropropagation">M6 — Réseaux de neurones et rétropropagation</a></li>
+        <li><a href="#m7--nlp-transformers-et-llm">M7 — NLP, Transformers et LLM</a></li>
+      </ul>
+    </li>
+    <li><a href="#alignement-objectifs--modules--activités">Alignement objectifs ↔ modules ↔ activités</a></li>
+    <li><a href="#évaluation-des-acquis">Évaluation des acquis</a>
+      <ul>
+        <li><a href="#grille-de-critères-du-projet-et-de-la-soutenance">Grille de critères du projet et de la soutenance</a></li>
+        <li><a href="#usage-des-outils-dia">Usage des outils d’IA</a></li>
+      </ul>
+    </li>
+    <li><a href="#ressources">Ressources</a></li>
+  </ul>
+</nav>
+</details>
+
+<h2 id="présentation">Présentation</h2>
+<p>Le cours couvre l&rsquo;IA symbolique et l&rsquo;IA connexionniste en 7 modules, de l&rsquo;histoire de la discipline aux LLM et aux agents. Chaque module s&rsquo;appuie sur un dépôt Git, un diaporama, un film Manim sous-titré en français et sa version en diapos. L&rsquo;idée derrière les vidéos est de permettre aux étudiants de suivre le cours à leur rythme, en pouvant mettre en pause et revenir sur les parties qu&rsquo;ils n&rsquo;ont pas comprises. Elles correspondent au cours dit magistral et sont mises à disposition des étudiants en amont des séances de TD et de TP. Elles rentrent dans le service horaire et peuvent remplacer en partie ou en totalité les CM, selon les besoins.</p>
+<ul>
+<li><strong>Public</strong> : étudiants du Master 1 Informatique, Université Le Havre Normandie ; ouvert partiellement ou totalement à tout étudiant scientifique. Le contenu peut être vu sur 2 ans éventuellement : L3/M1 ou encore M1/M2.</li>
+<li><strong>Prérequis</strong> : programmation Python (fonctions, classes, NumPy, notebooks Jupyter), algorithmique des graphes, algèbre linéaire (vecteurs, matrices, produit scalaire), probabilités élémentaires et dérivées.</li>
+<li><strong>Organisation pédagogique</strong> : classe inversée possible — le film (10 à 15 min) peut se regarder avant la séance ; la séance reprend le diaporama, puis les étudiants manipulent les algorithmes et les notebooks.</li>
+<li><strong>Volume horaire</strong> : deux scénarios proposés ci-dessous entre 60 h ou 42 h encadrées. Ces volumes horaires sont bien évidemment à adapter suivant les contraintes.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Module</th>
+<th>Dépôt</th>
+<th>Film (<a href="../videos/">voir les films</a>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Histoire de l&rsquo;IA</td>
+<td><code>HistoireDeL_IA</code></td>
+<td>14 min 25 + 8 min 16</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Résolution de problèmes</td>
+<td><code>IA-ResolutionDePb</code></td>
+<td>11 min 36</td>
+</tr>
+<tr>
+<td>3</td>
+<td>L&rsquo;IA et les jeux</td>
+<td><code>IA-Jeux</code></td>
+<td>11 min 28</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Systèmes à base de connaissances</td>
+<td><code>IA-production_system</code></td>
+<td>14 min 27</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Apprentissage automatique</td>
+<td><code>IA-DesDonnees-M1</code>, module 01</td>
+<td>10 min 04</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Réseaux de neurones et rétropropagation</td>
+<td><code>IA-DesDonnees-M1</code>, module 02 (<code>retropropagation-manim</code>)</td>
+<td>11 min 15</td>
+</tr>
+<tr>
+<td>7</td>
+<td>NLP, Transformers et LLM</td>
+<td><code>IA-DesDonnees-M1</code>, module 03</td>
+<td>12 min 07</td>
+</tr>
+</tbody>
+</table>
+<h2 id="volume-horaire-proposé">Volume horaire proposé</h2>
+<p>Le scénario A prévoit 60 h encadrées pour 6 ECTS ; le scénario B, en classe inversée, ramène le cours à 42 h pour 4 ECTS, les films remplaçent alors une partie des CM.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>CM (h)</th>
+<th>TD (h)</th>
+<th>TP (h)</th>
+<th>Total A (h)</th>
+<th>Total B (h)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Histoire de l&rsquo;IA</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>M2 Résolution de problèmes</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>12</td>
+<td>8</td>
+</tr>
+<tr>
+<td>M3 L&rsquo;IA et les jeux</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>10</td>
+<td>7</td>
+</tr>
+<tr>
+<td>M4 Systèmes à base de connaissances</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>10</td>
+<td>7</td>
+</tr>
+<tr>
+<td>M5 Apprentissage automatique</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>6</td>
+</tr>
+<tr>
+<td>M6 Rétropropagation</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>M7 NLP, Transformers et LLM</td>
+<td>3</td>
+<td>2</td>
+<td>5</td>
+<td>10</td>
+<td>8</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>21</strong></td>
+<td><strong>18</strong></td>
+<td><strong>21</strong></td>
+<td><strong>60</strong></td>
+<td><strong>42</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Scénario A (6 ECTS)</strong> : environ 90 h de travail personnel en plus des 60 h encadrées, dont 1 h 35 de films, la préparation des TD et le projet en binôme (environ 30 h).</li>
+<li><strong>Scénario B (4 ECTS)</strong> : les films (1 h 35 au total, 8 films) sont vus avant chaque séance ; les CM deviennent des séances de questions de 1 h par module, TD et TP sont réduits d&rsquo;un tiers ; environ 60 h de travail personnel.</li>
+<li>Les TP demandent une salle machine avec Python 3.11 à 3.13 ; le module M7 bénéficie d&rsquo;un GPU (voir avec le LITIS) pour les notebooks Transformers.</li>
+</ul>
+<h2 id="objectifs-dapprentissage-du-cours">Objectifs d&rsquo;apprentissage du cours</h2>
+<p>Les objectifs d&rsquo;apprentissage s&rsquo;appuient sur la <strong>taxonomie de Bloom</strong> (version révisée par Anderson et Krathwohl, 2001), un cadre de référence qui hiérarchise les habiletés cognitives du plus simple au plus complexe (<em>mémoriser, comprendre, appliquer, analyser, évaluer, créer</em>). Elle permet de formuler des objectifs observables à l&rsquo;aide de verbes d&rsquo;action précis et de graduer les attentes jusqu&rsquo;aux niveaux supérieurs (analyse critique et évaluation) en Master 1.</p>
+<p>À la fin du cours, l&rsquo;étudiant devrait être capable de :</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Objectif d&rsquo;apprentissage (LO)</th>
+<th>Niveau (Bloom)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LO1</td>
+<td>Situer une technique d&rsquo;IA dans l&rsquo;histoire de la discipline et distinguer IA symbolique, IA connexionniste, IA faible et IA forte</td>
+<td>Comprendre</td>
+</tr>
+<tr>
+<td>LO2</td>
+<td>Formaliser un problème réel : espace d&rsquo;états, jeu à deux joueurs, problème de satisfaction de contraintes, base de règles ou tâche d&rsquo;apprentissage</td>
+<td>Appliquer</td>
+</tr>
+<tr>
+<td>LO3</td>
+<td>Mettre en œuvre en Python les algorithmes de recherche, de jeu, d&rsquo;inférence et d&rsquo;apprentissage vus en cours, et les vérifier par des tests</td>
+<td>Appliquer</td>
+</tr>
+<tr>
+<td>LO4</td>
+<td>Dérouler un algorithme à la main sur un petit exemple (A*, alpha-bêta, chaînage avant, rétropropagation, auto-attention) et justifier chaque étape</td>
+<td>Analyser</td>
+</tr>
+<tr>
+<td>LO5</td>
+<td>Comparer des méthodes par leur complexité, leur coût mesuré et leurs garanties (complétude, optimalité, admissibilité, convergence)</td>
+<td>Analyser</td>
+</tr>
+<tr>
+<td>LO6</td>
+<td>Choisir et justifier une méthode adaptée à un problème donné, en tenant compte des données, du calcul disponible et de l&rsquo;explicabilité attendue</td>
+<td>Évaluer</td>
+</tr>
+<tr>
+<td>LO7</td>
+<td>Expliquer le fonctionnement d&rsquo;un LLM, de la tokenisation aux agents, et en discuter les limites</td>
+<td>Comprendre</td>
+</tr>
+<tr>
+<td>LO8</td>
+<td>Porter un regard critique sur les usages de l&rsquo;IA : éthique, coût énergétique, régulation (AI Act), annonces médiatiques</td>
+<td>Évaluer</td>
+</tr>
+</tbody>
+</table>
+<h2 id="modules-et-objectifs-détaillés">Modules et objectifs détaillés</h2>
+<p>Chaque module liste ses contenus, puis ses objectifs d&rsquo;apprentissage, numérotés par module (M1.1, M1.2…). Mx comme module et Mx.x comme objectif !</p>
+<h3 id="m1--histoire-de-lia">M1 — Histoire de l&rsquo;IA</h3>
+<p>Contenus : intelligence(s), IA faible et forte ; sept périodes de 1948 à 2023 et les deux hivers ; précurseurs (Turing, Shannon, Dartmouth) ; IA symbolique (Logic Theorist, ELIZA, MYCIN, Prolog) ; jeux (Deep Blue, AlphaGo) ; robots ; apprentissage profond et ère générative ; succès récents (ImageNet, ChatGPT, AlphaFold, AI Act) ; intelligence collective et vie artificielle.</p>
+<ol>
+<li><strong>M1.1</strong> Placer sur une frise les grandes étapes de l&rsquo;IA de 1948 à 2026 et expliquer les causes des deux hivers.</li>
+<li><strong>M1.2</strong> Distinguer les quatre façons de définir l&rsquo;IA (penser ou agir, comme un humain ou rationnellement).</li>
+<li><strong>M1.3</strong> Distinguer apprentissage supervisé, non supervisé et par renforcement sur un exemple.</li>
+<li><strong>M1.4</strong> Expliquer pourquoi les jeux, puis ImageNet, ont servi de bancs d&rsquo;essai à l&rsquo;IA.</li>
+<li><strong>M1.5</strong> Discuter une annonce récente (LLM, agents, AI Act) en séparant le fait, la promesse et l&rsquo;enjeu éthique ou énergétique.</li>
+</ol>
+<h3 id="m2--résolution-de-problèmes">M2 — Résolution de problèmes</h3>
+<p>Contenus : démarche de résolution en 8 étapes ; choix d&rsquo;une représentation ; espaces d&rsquo;états (I, O, B) ; recherches aveugles (largeur, profondeur, coût uniforme, approfondissement itératif, bidirectionnelle) ; recherche heuristique (glouton, A, A*, IDA*, SMA*) ; admissibilité et dominance ; problèmes de satisfaction de contraintes (backtracking, MRV, forward checking, AC-3, min-conflicts).</p>
+<ol>
+<li><strong>M2.1</strong> Formaliser un problème en espace d&rsquo;états : état initial, opérateurs, test de but (loup-chèvre-chou, taquin, Hanoï).</li>
+<li><strong>M2.2</strong> Dérouler largeur, profondeur, coût uniforme et A* avec les listes OUVERT et FERMÉE.</li>
+<li><strong>M2.3</strong> Comparer les stratégies selon b, d et m : complétude, optimalité, complexité en temps et en mémoire.</li>
+<li><strong>M2.4</strong> Concevoir une heuristique admissible, montrer la dominance de $h_2$ sur $h_1$ et mesurer le facteur de branchement effectif.</li>
+<li><strong>M2.5</strong> Modéliser un CSP (V, D, C) et le résoudre par backtracking, MRV, forward checking et AC-3 (SEND + MORE = MONEY).</li>
+<li><strong>M2.6</strong> Choisir une recherche locale (min-conflicts, recuit simulé, tabou) pour un problème de grande taille.</li>
+</ol>
+<h3 id="m3--lia-et-les-jeux">M3 — L&rsquo;IA et les jeux</h3>
+<p>Contenus : jeux à deux joueurs à somme nulle et information complète ; arbre de jeu ; minimax et negamax ; fonction d&rsquo;évaluation ; coupure alpha-bêta et ordre des coups (Knuth–Moore) ; approfondissement itératif, table de transposition et hachage de Zobrist, coups tueurs, PVS ; effet d&rsquo;horizon et quiescence ; Deep Blue ; MCTS/UCT ; AlphaGo et AlphaZero.</p>
+<ol>
+<li><strong>M3.1</strong> Modéliser un jeu (morpion, Puissance 4) : états, coups, test terminal, utilité.</li>
+<li><strong>M3.2</strong> Calculer à la main la valeur minimax d&rsquo;un arbre et le coup choisi.</li>
+<li><strong>M3.3</strong> Dérouler alpha-bêta en notant la fenêtre $[\alpha, \beta]$ et les coupures, et montrer que la valeur est celle de minimax.</li>
+<li><strong>M3.4</strong> Expliquer l&rsquo;effet de l&rsquo;ordre des coups (de $b^d$ à environ $b^{(d/2)}$ feuilles) et le vérifier par une mesure.</li>
+<li><strong>M3.5</strong> Écrire une fonction d&rsquo;évaluation et expliquer l&rsquo;effet d&rsquo;horizon et la recherche de quiescence.</li>
+<li><strong>M3.6</strong> Décrire ce que Deep Blue ajoute à alpha-bêta, puis ce que MCTS et AlphaZero changent.</li>
+</ol>
+<h3 id="m4--systèmes-à-base-de-connaissances">M4 — Systèmes à base de connaissances</h3>
+<p>Contenus : connaissances déclaratives et procédurales ; architecture d&rsquo;un système expert ; modes de raisonnement ; logique des propositions et des prédicats, résolution et Prolog ; règles et systèmes de production ; systèmes commutatifs et décomposables ; graphes ET/OU et AO* ; chaînages avant et arrière ; ontologies, réseaux sémantiques, marquage ; frames et héritage.</p>
+<ol>
+<li><strong>M4.1</strong> Distinguer connaissance déclarative et procédurale, et décrire l&rsquo;architecture d&rsquo;un système expert.</li>
+<li><strong>M4.2</strong> Traduire des énoncés en logique des prédicats et prouver une conclusion par résolution (réfutation).</li>
+<li><strong>M4.3</strong> Exécuter un chaînage avant et un chaînage arrière sur une base de règles, cycle par cycle.</li>
+<li><strong>M4.4</strong> Représenter un problème décomposable en graphe ET/OU et dérouler AO*.</li>
+<li><strong>M4.5</strong> Construire un réseau sémantique ou des frames et en tirer des conclusions par héritage et par marquage.</li>
+<li><strong>M4.6</strong> Comparer les quatre modes de représentation (logique, règles, réseaux, objets) et leurs limites.</li>
+</ol>
+<h3 id="m5--apprentissage-automatique">M5 — Apprentissage automatique</h3>
+<p>Contenus : la &ldquo;recette&rdquo; modèle $\rightarrow$ coût $\rightarrow$ optimiseur ; régression linéaire et MSE ; régression logistique, sigmoïde et log loss ; descente de gradient et taux d&rsquo;apprentissage ; K-Means ; ACP et variance expliquée ; carte des méthodes. <em>Fil rouge</em> : les 40 ruches de Maya et leurs 6 capteurs.</p>
+<ol>
+<li><strong>M5.1</strong> Identifier le modèle, la fonction de coût et l&rsquo;optimiseur d&rsquo;une méthode d&rsquo;apprentissage.</li>
+<li><strong>M5.2</strong> Ajuster une régression linéaire (formule exacte et descente de gradient) et interpréter ses paramètres.</li>
+<li><strong>M5.3</strong> Entraîner une régression logistique et choisir un seuil de décision.</li>
+<li><strong>M5.4</strong> Appliquer K-Means et l&rsquo;ACP à des données réelles et interpréter les groupes et les composantes.</li>
+<li><strong>M5.5</strong> Choisir entre régression, classification, regroupement et réduction de dimension pour une question donnée.</li>
+</ol>
+<h3 id="m6--réseaux-de-neurones-et-rétropropagation">M6 — Réseaux de neurones et rétropropagation</h3>
+<p>Contenus : neurone, poids, biais, ReLU ; propagation avant ; erreur quadratique ; dérivées partielles et descente de gradient ; règle de la chaîne ; rétropropagation (Rumelhart, Hinton et Williams, 1986) ; entraînement par exemple, par lot, par mini-lot. <em>Fil rouge</em> : un réseau 2 $\rightarrow$ 2 $\rightarrow$ 2 $\rightarrow$ 1 qui apprend à multiplier.</p>
+<ol>
+<li><strong>M6.1</strong> Calculer à la main la propagation avant et la perte d&rsquo;un petit réseau.</li>
+<li><strong>M6.2</strong> Appliquer la règle de la chaîne pour obtenir le gradient d&rsquo;un poids.</li>
+<li><strong>M6.3</strong> Expliquer pourquoi la rétropropagation calcule tous les gradients en une seule passe arrière.</li>
+<li><strong>M6.4</strong> Implémenter en NumPy un pas de descente de gradient et vérifier les gradients numériquement.</li>
+<li><strong>M6.5</strong> Comparer l&rsquo;entraînement par exemple, par lot complet et par mini-lot.</li>
+</ol>
+<h3 id="m7--nlp-transformers-et-llm">M7 — NLP, Transformers et LLM</h3>
+<p>Contenus : représentation du texte (one-hot, tokenisation en sous-mots, embeddings, word2vec) ; similarité cosinus et recherche sémantique ; applications NLP (entités nommées, TF-IDF, sujets) ; RNN et encodeur-décodeur ; attention et auto-attention (Q, K, V) ; Transformer ; pré-entraînement, SFT, préférences, LoRA ; inférence, cache KV, RAG, outils et agents ; évaluation et limites.</p>
+<ol>
+<li><strong>M7.1</strong> Tokeniser un texte et expliquer pourquoi les embeddings denses remplacent le one-hot.</li>
+<li><strong>M7.2</strong> Calculer une similarité cosinus et construire une recherche sémantique simple.</li>
+<li><strong>M7.3</strong> Dérouler l&rsquo;auto-attention (Q, K, V, softmax, somme pondérée) et en donner le coût O(T²d).</li>
+<li><strong>M7.4</strong> Décrire un bloc Transformer et distinguer les familles BERT, GPT et T5.</li>
+<li><strong>M7.5</strong> Expliquer le cycle de vie d&rsquo;un LLM : pré-entraînement, ajustement supervisé, préférences.</li>
+<li><strong>M7.6</strong> Concevoir un système RAG ou un agent outillé et en identifier les risques (hallucinations, coût, évaluation).</li>
+</ol>
+<h2 id="alignement-objectifs--modules--activités">Alignement objectifs ↔ modules ↔ activités</h2>
+<p>Chaque objectif du cours est travaillé dans au moins deux modules. ● = objectif central du module, ○ = objectif secondaire.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>LO1</th>
+<th>LO2</th>
+<th>LO3</th>
+<th>LO4</th>
+<th>LO5</th>
+<th>LO6</th>
+<th>LO7</th>
+<th>LO8</th>
+<th>Activités d&rsquo;apprentissage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1 Histoire</td>
+<td>●</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td>Films, frise à compléter, débat sur une annonce récente</td>
+</tr>
+<tr>
+<td>M2 Résolution</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td></td>
+<td>Listes OUVERT/FERMÉE à la main, taquin et CSP en Python</td>
+</tr>
+<tr>
+<td>M3 Jeux</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td></td>
+<td>Traces alpha-bêta, moteur Puissance 4, mesures de nœuds, 11 tests</td>
+</tr>
+<tr>
+<td>M4 Connaissances</td>
+<td>○</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td></td>
+<td></td>
+<td>Résolution, chaînages cycle par cycle, AO*, frames</td>
+</tr>
+<tr>
+<td>M5 Apprentissage</td>
+<td></td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td></td>
+<td>○</td>
+<td>Notebooks sur les ruches de Maya</td>
+</tr>
+<tr>
+<td>M6 Rétropropagation</td>
+<td></td>
+<td></td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td></td>
+<td>○</td>
+<td></td>
+<td>Calcul à la main du 2 × 3, notebook NumPy, 5 exercices</td>
+</tr>
+<tr>
+<td>M7 NLP et LLM</td>
+<td>○</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>Notebooks de la tokenisation aux Transformers, mini-RAG</td>
+</tr>
+</tbody>
+</table>
+<h2 id="évaluation-des-acquis">Évaluation des acquis</h2>
+<p>Proposition à ajuster : quatre épreuves couvrent les huit objectifs. Comme les outils d’IA peuvent produire un projet complet, la note porte sur ce que l’étudiant explique, mesure, justifie et modifie lui-même, plus que sur le code rendu.</p>
+<table>
+<thead>
+<tr>
+<th>Épreuve</th>
+<th>Forme</th>
+<th>Objectifs évalués</th>
+<th>Poids proposé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>QCM de fin de module</td>
+<td>Auto Multiple Choice, 15 min, en salle, sur les films et diaporamas</td>
+<td>LO1, LO5, LO7</td>
+<td>15 %</td>
+</tr>
+<tr>
+<td>Projet en binôme</td>
+<td>Variante propre à chaque binôme (A*, CSP, alpha-bêta, réseau de neurones ou mini-RAG), dépôt Git, mesures reproductibles, rapport de 5 pages et déclaration d’usage de l’IA</td>
+<td>LO2, LO3, LO5, LO6, LO8</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Soutenance individuelle</td>
+<td>15 min par étudiant : explication du code, modification en direct, interprétation des mesures</td>
+<td>LO3, LO4, LO5, LO6</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>Examen écrit</td>
+<td>2 h sans ordinateur : dérouler des algorithmes à la main, formaliser un problème, discuter un cas d’usage</td>
+<td>LO2, LO4, LO6, LO8</td>
+<td>40 %</td>
+</tr>
+</tbody>
+</table>
+<p>La note de projet est multipliée par un coefficient de maîtrise compris entre 0,5 et 1, fixé par la soutenance : un rendu excellent que l’étudiant n’explique pas rapporte au plus la moitié des points.</p>
+<h3 id="grille-de-critères-du-projet-et-de-la-soutenance">Grille de critères du projet et de la soutenance</h3>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>Insuffisant</th>
+<th>Satisfaisant</th>
+<th>Très bien</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Formalisation du problème</td>
+<td>États, coups ou contraintes incomplets ou faux</td>
+<td>Formalisation correcte de la variante</td>
+<td>Formalisation correcte et discussion des choix de représentation</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Code et tests</td>
+<td>Ne s’exécute pas ou sans tests</td>
+<td>S’exécute, tests de base</td>
+<td>Tests qui vérifient les valeurs annoncées, résultats reproductibles par le script fourni</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Mesures et analyse</td>
+<td>Chiffres absents ou non reproductibles</td>
+<td>Mesures cohérentes, commentées</td>
+<td>Écarts entre théorie et mesure expliqués (par exemple alpha-bêta loin de b^(d/2))</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Choix et limites</td>
+<td>Méthode imposée sans justification</td>
+<td>Choix justifié</td>
+<td>Comparaison avec une autre méthode et limites identifiées</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Trace du travail</td>
+<td>Dépôt poussé en une fois, pas de déclaration IA</td>
+<td>Commits réguliers, déclaration présente</td>
+<td>Journal de bord, déclaration précise de ce qui a été gardé, corrigé ou refusé</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Soutenance : explication</td>
+<td>Ne sait pas expliquer son code</td>
+<td>Explique les parties principales</td>
+<td>Explique toute ligne choisie au hasard et ses alternatives</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Soutenance : modification en direct</td>
+<td>Échoue</td>
+<td>Réussit avec de l’aide</td>
+<td>Réussit seul et en mesure l’effet (changer l’heuristique, ajouter un compteur de nœuds)</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Total sur 20. Les deux critères de soutenance, rapportés à 5 points, fixent le coefficient de maîtrise : 0–1 point → 0,5 ; 2–3 → 0,75 ; 4–5 → 1.</p>
+<h3 id="usage-des-outils-dia">Usage des outils d’IA</h3>
+<ul>
+<li><strong>Autorisé et déclaré</strong> : l’IA peut servir à écrire, déboguer ou expliquer, à condition de le déclarer (outils, usages, ce qui a été gardé, corrigé ou refusé). Une déclaration honnête n’est jamais pénalisée.</li>
+<li><strong>Exercice critique</strong> : un TP fournit du code généré par une IA et contenant des erreurs ; les étudiants le testent, le corrigent et analysent ses défauts (LO5, LO8).</li>
+<li><strong>Points de contrôle en séance</strong> : dans chaque module, une trace à dérouler à la main en TD (A*, alpha-bêta, chaînage, rétropropagation, auto-attention), sans ordinateur.</li>
+<li><strong>Pas de détecteur automatique</strong> : leurs faux positifs sont trop fréquents ; la vérification passe par la soutenance et les épreuves en salle.</li>
+<li>Question ouverte : modalités de seconde session et part du contrôle continu imposée par la maquette.</li>
+</ul>
+<h2 id="ressources">Ressources</h2>
+<p>Tous les supports sont sur le GitLab du LITIS ; films, sous-titres et diapos Manim se régénèrent depuis chaque dépôt (<code>render.sh</code>, <code>slides.sh</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Dépôt</th>
+<th>Supports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td><a href="https://git.litislab.fr/dolivier/HistoireDeL_IA" target="_blank" rel="noopener">HistoireDeL_IA</a></td>
+<td>Diaporamas reveal-md « Histoire de l&rsquo;IA » et « Success story », Slidev « Du neurone au LLM », 2 films</td>
+</tr>
+<tr>
+<td>M2</td>
+<td><a href="https://git.litislab.fr/dolivier/ResolutionDePb" target="_blank" rel="noopener">ResolutionDePb</a></td>
+<td>Diaporama reveal-md, formalisation du loup-chèvre-chou, support sur les contraintes, film</td>
+</tr>
+<tr>
+<td>M3</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-Jeux" target="_blank" rel="noopener">IA-Jeux</a></td>
+<td>Algorithmes Python testés, diaporama Slidev, film</td>
+</tr>
+<tr>
+<td>M4</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-production_system" target="_blank" rel="noopener">IA-production_system</a></td>
+<td>Diaporama Beamer, démonstrations testées, film</td>
+</tr>
+<tr>
+<td>M5–M7</td>
+<td><a href="https://git.litislab.fr/dolivier/IA-DesDonnees-M1" target="_blank" rel="noopener">IA-DesDonnees-M1</a></td>
+<td>Slidev, notebooks Jupyter, 3 films</td>
+</tr>
+<tr>
+<td>M6</td>
+<td><a href="https://git.litislab.fr/dolivier/retropropagation" target="_blank" rel="noopener">retropropagation</a></td>
+<td>Notebook NumPy, réseau écrit à la main, film</td>
+</tr>
+</tbody>
+</table>
+<p>Bibliographie principale :</p>
+<ul>
+<li>S. Russell, P. Norvig, <em>Artificial Intelligence: A Modern Approach</em>, 4e édition, Pearson, 2020.</li>
+<li>D. Knuth, R. Moore, « An Analysis of Alpha-Beta Pruning », <em>Artificial Intelligence</em> 6, 1975.</li>
+<li>M. Campbell, A. J. Hoane, F.-h. Hsu, « Deep Blue », <em>Artificial Intelligence</em> 134, 2002.</li>
+<li>D. Rumelhart, G. Hinton, R. Williams, « Learning representations by back-propagating errors », <em>Nature</em> 323, 1986.</li>
+<li>A. Vaswani et al., « Attention Is All You Need », NeurIPS 2017.</li>
+<li>D. Silver et al., « A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play », <em>Science</em> 362, 2018.</li>
+<li>I. Goodfellow, Y. Bengio, A. Courville, <em>Deep Learning</em>, MIT Press, 2016.</li>
+<li>B. S. Bloom (dir.), <em>Taxonomy of Educational Objectives: The Classification of Educational Goals — Handbook I: Cognitive Domain</em>, Longmans, Green, 1956 ; révision : L. W. Anderson, D. R. Krathwohl (dir.), <em>A Taxonomy for Learning, Teaching, and Assessing</em>, Longman, 2001.</li>
+</ul>
+          </div>
+
+          
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/tag/cours/">Cours</a>
+  
+  <a class="badge badge-light" href="/tag/ia/">IA</a>
+  
+</div>
+
+
+
+          
+          
+          <div class="article-widget">
+            
+<div class="post-nav">
+  
+  
+  
+  <div class="post-nav-item">
+    <div class="meta-nav">Suivant</div>
+    <a href="/courses/ia/videos/" rel="prev">Les films du cours</a>
+  </div>
+  
+</div>
+
+          </div>
+          
+        </div>
+
+        <div class="body-footer">
+          <p>Dernière mise à jour le Thursday, 03 Dec 2026</p>
+
+          
+
+
+
+
+
+          
+
+
+
+
+          
+
+
+  
+  
+  <div class="article-widget content-widget-hr">
+    <h3>Sur le même sujet</h3>
+    <ul>
+      
+      <li><a href="/courses/ia/videos/">Les films du cours</a></li>
+      
+      <li><a href="/courses/ia/coursia/">Les supports de cours</a></li>
+      
+      <li><a href="/courses/java/tdjava/">Les exercices</a></li>
+      
+      <li><a href="/courses/java/coursjava/">Les supports de cours</a></li>
+      
+      <li><a href="/courses/epistemologie/supportepistemo/">Les supports de cours</a></li>
+      
+    </ul>
+  </div>
+  
+
+
+
+        </div>
+
+      </article>
+
+      <footer class="site-footer">
+
+  
+
+
+
+  
+
+  
+
+  
+  <p class="powered-by">
+    © Copyright 2021 Damien Olivier. Powered by Hugo with academic theme. Hosted by GitHub Pages.
+  </p>
+  
+
+  
+  
+
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+  </p>
+</footer>
+
+
+    </main>
+  </div>
+</div>
+
+  </div>
+
+  <div class="page-footer">
+    
+    
+  </div>
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Citation</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copier
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Télécharger
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.39c2c2890f0b42f46fe5d6e8216f4117.js"></script>
+
+    
+    
+    
+      
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      
+
+      
+      
+
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.8.4/mermaid.min.js" integrity="sha512-as1BF4+iHZ3BVO6LLDQ7zrbvTXM+c/1iZ1qII/c3c4L8Rn5tHLpFUtpaEtBNS92f+xGsCzsD7b62XP3XYap6oA==" crossorigin="anonymous" title="mermaid"></script>
+      
+
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/highlight.min.js" integrity="sha512-TDKKr+IvoqZnPzc3l35hdjpHD0m+b2EC2SrLEgKDRWpxf2rFCxemkgvJ5kfU48ip+Y+m2XVKyOCD85ybtlZDmw==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/r.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/python.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/latex.min.js" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.2.0/languages/java.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.min.js" integrity="sha512-SeiQaaDh73yrb56sTW/RgVdi/mMqNeM2oBwubFHagc5BkixSpP1fvqF47mKzPGWYSSy4RwbBunrJBQ4Co8fRWA==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.2.2/anchor.min.js" integrity="sha512-I7w3ZdSFzw5j3jU3ZkNikBNeIrl3i+hEuEdwNmqUJvwNcaBUNcijnP2gd9DtGlgVYDplfjGoD8vTNsID+lCjqg==" crossorigin="anonymous"></script>
+    <script>
+      anchors.add();
+    </script>
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/fr/js/wowchemy.min.973613e4468dd8f5c69fda0b341fd54d.js"></script>
+
+    
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+
+
+
+
+
+</body>
+</html>

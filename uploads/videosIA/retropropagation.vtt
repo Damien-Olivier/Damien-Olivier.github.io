@@ -1,0 +1,633 @@
+WEBVTT
+
+1
+00:00:00.667 --> 00:00:06.453
+Les manuels résument la rétropropagation en
+quatre équations pleines d’indices.
+
+2
+00:00:06.533 --> 00:00:12.853
+Ici, on part d’un tout petit réseau : une
+seule réécriture suffit pour tout comprendre.
+
+3
+00:00:12.933 --> 00:00:19.420
+La pente de la perte par rapport à w₁ passe
+par celle de h₁ : c’est la règle de la chaîne.
+
+4
+00:00:19.500 --> 00:00:24.853
+Notre réseau doit apprendre à multiplier : 2
+et 3 en entrée, 6 en sortie.
+
+5
+00:00:24.933 --> 00:00:30.487
+Apprendre, c’est répéter trois étapes :
+prédire, mesurer l’erreur, corriger.
+
+6
+00:00:30.567 --> 00:00:35.251
+Ce que le réseau ajuste : 15 nombres, 10 poids
+et 5 biais.
+
+7
+00:00:35.997 --> 00:00:40.084
+Un neurone reçoit deux nombres : ici x₁ = 2 et
+x₂ = 3.
+
+8
+00:00:40.164 --> 00:00:44.217
+Étape 1 : chaque entrée est multipliée par son
+poids.
+
+9
+00:00:44.297 --> 00:00:47.284
+Étape 2 : on additionne les produits.
+
+10
+00:00:47.364 --> 00:00:52.517
+Étape 3 : on ajoute le biais. Le neurone
+obtient sa somme, z = 1,7.
+
+11
+00:00:52.597 --> 00:00:57.551
+Après la somme, chaque neurone caché passe par
+une porte : la ReLU.
+
+12
+00:00:57.631 --> 00:01:02.584
+Si la somme est négative, la porte se ferme :
+le neurone renvoie 0.
+
+13
+00:01:02.664 --> 00:01:07.817
+Si elle est positive, la porte s’ouvre : la
+valeur passe telle quelle.
+
+14
+00:01:07.897 --> 00:01:13.015
+Seule la sortie n’a pas de porte : elle
+renvoie directement sa somme.
+
+15
+00:01:13.761 --> 00:01:19.181
+Nos données : les neuf produits de 1 × 1 à
+3 × 3. On suit l’exemple 2 × 3.
+
+16
+00:01:19.261 --> 00:01:25.715
+La bonne réponse, 6, ne sert pas à calculer la
+prédiction : seulement à mesurer l’erreur.
+
+17
+00:01:25.795 --> 00:01:31.906
+Le réseau : 2 entrées, deux couches de 2
+neurones cachés, 1 sortie. Poids de départ au
+
+18
+00:01:31.986 --> 00:01:33.201
+hasard, biais à 0.
+
+19
+00:01:33.361 --> 00:01:41.361
+La propagation avant calcule les neurones de
+gauche à droite, une couche à la fois.
+
+20
+00:02:09.928 --> 00:02:14.781
+La sortie combine h₃ et h₄ : le réseau prédit
+1,547 au lieu de 6.
+
+21
+00:02:14.861 --> 00:02:19.048
+L’écart vaut −4,453 : le réseau vise beaucoup
+trop bas.
+
+22
+00:02:19.128 --> 00:02:24.015
+On élève l’écart au carré : la perte vaut
+19,829.
+
+23
+00:02:24.095 --> 00:02:29.739
+On garde toutes les valeurs intermédiaires :
+la passe arrière en aura besoin.
+
+24
+00:02:30.486 --> 00:02:36.306
+Pour mesurer l’erreur, plaçons la prédiction
+et la bonne réponse sur une droite.
+
+25
+00:02:36.386 --> 00:02:39.239
+L’écart entre les deux vaut −4,453.
+
+26
+00:02:39.319 --> 00:02:45.239
+On l’élève au carré : les grosses erreurs
+pèsent bien plus lourd que les petites.
+
+27
+00:02:45.319 --> 00:02:49.539
+Ce carré, 19,829, c’est la perte : l’erreur
+quadratique.
+
+28
+00:02:49.619 --> 00:02:54.639
+Chaque exemple a son propre carré. C’est 3 × 3
+qui est le plus raté.
+
+29
+00:02:54.719 --> 00:02:59.739
+La moyenne des neuf carrés donne l’erreur
+quadratique moyenne (EQM).
+
+30
+00:02:59.819 --> 00:03:05.927
+Pour réduire la perte, il faut savoir quel
+nombre changer, et de combien. Trois outils
+
+31
+00:03:06.007 --> 00:03:07.222
+vont nous le dire.
+
+32
+00:03:08.049 --> 00:03:14.188
+Outil 1, la descente de gradient : pour
+trouver le fond d’une courbe, on suit la pente
+
+33
+00:03:14.268 --> 00:03:15.056
+vers le bas.
+
+34
+00:03:15.216 --> 00:03:19.669
+On part de x = 3. La pente y vaut 8 : on
+recule de 0,1 × 8.
+
+35
+00:03:19.749 --> 00:03:23.669
+À chaque pas la pente diminue, et le pas
+aussi.
+
+36
+00:03:23.749 --> 00:03:28.302
+Après 30 pas, x ≈ −0,995 : on est presque au
+fond, en x = −1.
+
+37
+00:03:28.382 --> 00:03:34.754
+Outil 2, les dérivées partielles : quand une
+fonction a deux entrées, chacune a sa propre
+
+38
+00:03:34.834 --> 00:03:35.189
+pente.
+
+39
+00:03:35.349 --> 00:03:43.527
+On fait varier x seul, l’autre variable reste
+fixe : sa pente se lit sur une courbe
+
+40
+00:03:43.607 --> 00:03:44.522
+ordinaire.
+
+41
+00:03:44.682 --> 00:03:52.861
+On fait varier y seul, l’autre variable reste
+fixe : sa pente se lit sur une courbe
+
+42
+00:03:52.941 --> 00:03:53.856
+ordinaire.
+
+43
+00:03:54.016 --> 00:03:59.736
+La descente de gradient marche pareil : chaque
+entrée descend sa propre pente.
+
+44
+00:03:59.816 --> 00:04:03.736
+Après 30 pas, on arrive en (−1, 2), au fond du
+bol.
+
+45
+00:04:03.816 --> 00:04:10.336
+À retenir : une dérivée partielle mesure la
+pente quand on ne bouge qu’une seule variable.
+
+46
+00:04:10.416 --> 00:04:16.802
+Dans le réseau, la perte a 15 entrées. Faisons
+varier un seul poids, w₁₀, de 0,6 à 0,61.
+
+47
+00:04:16.882 --> 00:04:20.869
+La perte baisse de 19,829 à 19,648.
+
+48
+00:04:20.949 --> 00:04:26.336
+Pente ≈ −0,181 / 0,01 ≈ −18 : augmenter w₁₀
+fait baisser la perte.
+
+49
+00:04:26.416 --> 00:04:32.369
+Il faut une pente comme celle-ci pour chacun
+des 15 nombres : c’est le gradient.
+
+50
+00:04:32.449 --> 00:04:37.302
+Chaque nombre est ensuite déplacé dans le sens
+opposé à sa pente.
+
+51
+00:04:37.382 --> 00:04:43.164
+Bouger les nombres un par un serait lent. La
+règle de la chaîne va faire mieux.
+
+52
+00:04:43.911 --> 00:04:49.664
+Outil 3, la règle de la chaîne : la pente
+d’une fonction placée dans une autre.
+
+53
+00:04:49.744 --> 00:04:54.664
+On découpe y = (3x + 1)² en deux étapes :
+u = 3x + 1, puis y = u².
+
+54
+00:04:54.744 --> 00:05:00.331
+Chaque étape a sa pente locale : 3 pour la
+première, 2u = 8 pour la seconde.
+
+55
+00:05:00.411 --> 00:05:04.897
+Poussons x de 0,01 : u bouge de 0,03, puis y
+d’environ 0,24.
+
+56
+00:05:04.977 --> 00:05:09.464
+Le long d’un chemin, les pentes se
+multiplient : 8 × 3 = 24.
+
+57
+00:05:09.544 --> 00:05:15.564
+Avec cette pente, on peut faire une descente
+de gradient sur la fonction imbriquée.
+
+58
+00:05:15.644 --> 00:05:19.631
+En 26 pas, x arrive près de −1/3, là où
+3x + 1 = 0.
+
+59
+00:05:19.711 --> 00:05:23.831
+Et si x atteint y par deux chemins ? Ici,
+y = 3x + x².
+
+60
+00:05:23.911 --> 00:05:28.431
+La poussée se partage : +0,03 par le haut,
++0,02 par le bas.
+
+61
+00:05:28.511 --> 00:05:33.764
+Là où les chemins se rejoignent, les effets
+s’additionnent : 3 + 2 = 5.
+
+62
+00:05:33.844 --> 00:05:38.962
+Sur un chemin, on multiplie ; entre plusieurs
+chemins, on additionne.
+
+63
+00:05:39.709 --> 00:05:44.362
+Chaque valeur du réseau est calculée à partir
+des précédentes.
+
+64
+00:05:44.442 --> 00:05:50.829
+En remplaçant chaque valeur par sa formule,
+tout le réseau devient une seule expression.
+
+65
+00:05:50.909 --> 00:05:57.068
+L’exemple est fixé ; seuls les 15 nombres
+varient. La perte est une fonction de ces 15
+
+66
+00:05:57.148 --> 00:05:57.649
+nombres.
+
+67
+00:05:57.809 --> 00:06:03.470
+Un réseau de neurones n’est qu’une grande
+fonction imbriquée : les trois outils
+
+68
+00:06:03.550 --> 00:06:04.415
+s’appliquent.
+
+69
+00:06:04.575 --> 00:06:10.595
+La chaîne multiplie des pentes locales, et il
+n’existe que quatre sortes de pièces.
+
+70
+00:06:10.675 --> 00:06:26.056
+Pour un poids, la pente est son entrée. La
+porte ReLU laisse passer (× 1) ou bloque (×
+
+71
+00:06:26.136 --> 00:06:26.595
+0).
+
+72
+00:06:31.473 --> 00:06:36.026
+Calculons trois gradients à la main, en
+partant de la sortie.
+
+73
+00:06:36.106 --> 00:06:42.293
+w₁₀ est le plus simple : pente de la perte
+(−8,906) × son entrée h₄ (2,04) = −18,168.
+
+74
+00:06:42.373 --> 00:06:48.490
+Vérification : pousser w₁₀ de 0,01 change la
+perte d’environ −0,181. Pente ≈ −18 : ça
+
+75
+00:06:48.570 --> 00:06:49.146
+concorde.
+
+76
+00:06:49.306 --> 00:06:55.059
+w₅ est une couche plus loin : un maillon de
+plus. −8,906 × 1,9 × 1,7 ≈ −28,766.
+
+77
+00:06:55.139 --> 00:07:01.159
+w₁ est le plus difficile : h₁ atteint la
+sortie par deux chemins, via h₃ et via h₄.
+
+78
+00:07:01.239 --> 00:07:04.259
+On multiplie le long de chaque chemin…
+
+79
+00:07:04.339 --> 00:07:10.123
+… on additionne là où ils se rejoignent, puis
+on multiplie par l’entrée x₁ = 2.
+
+80
+00:07:10.870 --> 00:07:15.023
+Écrivons la chaîne complète pour chacun des 15
+nombres.
+
+81
+00:07:15.103 --> 00:07:19.823
+La pente de la perte en sortie apparaît dans
+toutes les lignes.
+
+82
+00:07:19.903 --> 00:07:23.090
+Le chemin jusqu’à h₃ revient sans cesse…
+
+83
+00:07:23.170 --> 00:07:26.190
+… et celui jusqu’à h₄ aussi.
+
+84
+00:07:26.270 --> 00:07:31.090
+Calculer chaque ligne séparément refait
+toujours le même travail.
+
+85
+00:07:31.170 --> 00:07:36.923
+L’idée de la rétropropagation : calculer
+chaque morceau partagé une seule fois.
+
+86
+00:07:37.003 --> 00:07:41.957
+On donne un nom au morceau partagé : le
+gradient du neurone, ∂L/∂h.
+
+87
+00:07:42.037 --> 00:07:48.223
+Chaque formule devient courte : gradient du
+neurone × une pente locale.
+
+88
+00:07:48.303 --> 00:07:52.090
+Regardons une seule arête, entre h₃ et la
+sortie.
+
+89
+00:07:52.170 --> 00:07:58.023
+Vers l’avant, la valeur traverse l’arête
+multipliée par w₉ : 0,17 × 1,9 = 0,323.
+
+90
+00:07:58.103 --> 00:08:04.159
+Vers l’arrière, le gradient de la sortie
+revient par la même arête, multiplié par le
+
+91
+00:08:04.239 --> 00:08:04.743
+même w₉.
+
+92
+00:08:04.903 --> 00:08:07.823
+Le gradient de h₃ vaut donc −16,921.
+
+93
+00:08:07.903 --> 00:08:13.221
+Autrement dit : si h₃ augmente de 0,01, la
+perte baisse d’environ 0,169.
+
+94
+00:08:14.734 --> 00:08:20.121
+La passe arrière : on part de la sortie et on
+remonte, couche par couche.
+
+95
+00:08:20.201 --> 00:08:24.187
+Le gradient de la sortie :
+2 × (1,547 − 6) = −8,906.
+
+96
+00:08:24.267 --> 00:08:30.421
+Chaque neurone reçoit les gradients de la
+couche suivante, pondérés par les poids, puis
+
+97
+00:08:30.501 --> 00:08:32.141
+passe par sa porte ReLU.
+
+98
+00:08:32.301 --> 00:08:37.054
+Pour h₁, les contributions venues de h₃ et de
+h₄ s’additionnent.
+
+99
+00:08:37.134 --> 00:08:42.048
+Gradient d’un poids = gradient du
+neurone × son entrée. Gradient d’un
+
+100
+00:08:42.128 --> 00:08:44.074
+biais = gradient du neurone.
+
+101
+00:08:44.234 --> 00:08:51.421
+Les 15 gradients, obtenus en une seule passe
+arrière. Cinq sont nuls, car h₂ est éteint.
+
+102
+00:08:51.501 --> 00:08:57.654
+Cette méthode a été popularisée en 1986 par
+Rumelhart, Hinton et Williams.
+
+103
+00:08:57.734 --> 00:09:03.318
+En résumé : chaque gradient de neurone est
+calculé une fois, puis réutilisé.
+
+104
+00:09:04.064 --> 00:09:09.951
+Avec les 15 gradients, on fait un pas : chaque
+nombre recule de 0,005 × sa pente.
+
+105
+00:09:10.031 --> 00:09:14.551
+La pente de w₁₀ est négative : w₁₀ augmente,
+de 0,6 à 0,691.
+
+106
+00:09:14.631 --> 00:09:20.751
+Les 15 nombres bougent en même temps. Ceux
+dont le gradient est nul ne changent pas.
+
+107
+00:09:20.831 --> 00:09:27.118
+Nouvelle passe avant : la prédiction passe de
+1,547 à 3,23, la perte de 19,829 à 7,674.
+
+108
+00:09:27.198 --> 00:09:32.684
+Après 10 pas sur le seul exemple 2 × 3, le
+réseau répond bien 6 pour 2 × 3…
+
+109
+00:09:32.764 --> 00:09:38.446
+… mais il se trompe ailleurs : 7,368 pour
+3 × 3. Il faut apprendre sur tous les
+
+110
+00:09:38.526 --> 00:09:39.102
+exemples.
+
+111
+00:09:39.929 --> 00:09:46.216
+Combien d’exemples utiliser à chaque pas ?
+Comparons le gradient de w₁₀ selon le choix.
+
+112
+00:09:46.296 --> 00:09:51.880
+Un exemple à la fois : rapide, mais le
+gradient varie beaucoup d’un exemple à
+
+113
+00:09:51.960 --> 00:09:52.469
+l’autre.
+
+114
+00:09:52.629 --> 00:09:58.709
+Tous les exemples à la fois : la moyenne,
+−10,307. Régulier, mais coûteux sur de gros
+
+115
+00:09:58.789 --> 00:09:59.869
+jeux de données.
+
+116
+00:10:00.029 --> 00:10:05.716
+Quelques exemples à la fois, les mini-lots :
+le compromis utilisé en pratique.
+
+117
+00:10:05.796 --> 00:10:11.749
+Avec seulement 9 exemples, on peut se
+permettre de tous les utiliser à chaque pas.
+
+118
+00:10:11.829 --> 00:10:18.153
+L’entraînement : passe avant, passe arrière,
+un pas. Au départ, toutes les réponses sont
+
+119
+00:10:18.233 --> 00:10:18.736
+fausses.
+
+120
+00:10:18.896 --> 00:10:22.816
+Un seul pas : l’erreur moyenne passe de 10,3 à
+6,5.
+
+121
+00:10:22.896 --> 00:10:26.682
+Après 10 pas : 2,17. Les réponses se
+rapprochent.
+
+122
+00:10:26.762 --> 00:10:31.549
+Après 100 pas : 0,84. Les grands produits
+restent approximatifs.
+
+123
+00:10:31.629 --> 00:10:36.282
+Après 1 000 pas : 0,015. Presque toutes les
+cases sont justes.
+
+124
+00:10:36.362 --> 00:10:39.249
+Après 2 000 pas : 0,0011.
+
+125
+00:10:39.329 --> 00:10:43.649
+Toutes les réponses sont à moins de 0,07 du
+vrai produit.
+
+126
+00:10:43.729 --> 00:10:48.969
+Attention : ce sont les exemples
+d’entraînement, pas des multiplications
+
+127
+00:10:49.049 --> 00:10:49.634
+inédites.
+
+128
+00:10:50.460 --> 00:10:56.047
+Récapitulons. Le réseau calcule vers l’avant,
+et la perte mesure son erreur.
+
+129
+00:10:56.127 --> 00:11:01.780
+Trois outils : descente de gradient, dérivées
+partielles, règle de la chaîne.
+
+130
+00:11:01.860 --> 00:11:07.971
+Le réseau est une grande fonction imbriquée ;
+la passe arrière partage le travail ; on
+
+131
+00:11:08.051 --> 00:11:09.267
+répète 2 000 fois.
+
+132
+00:11:09.427 --> 00:11:14.113
+Et maintenant, la rétropropagation fait tilt.

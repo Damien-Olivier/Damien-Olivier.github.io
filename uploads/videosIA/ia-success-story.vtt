@@ -1,0 +1,501 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.216
+Intelligence artificielle : la success story.
+Après l’histoire et ses hivers, voici les
+
+2
+00:00:06.296 --> 00:00:06.940
+réussites.
+
+3
+00:00:07.100 --> 00:00:14.410
+En 2015, Google montre ce que « voient » ses
+réseaux : en amplifiant leurs détections, ils
+
+4
+00:00:14.490 --> 00:00:16.873
+produisent des images de rêve.
+
+5
+00:00:17.033 --> 00:00:22.048
+Au programme : les façons d’apprendre,
+l’apprentissage profond, ChatGPT,
+
+6
+00:00:22.128 --> 00:00:26.507
+l’intelligence collective, les émotions et la
+vie artificielle.
+
+7
+00:00:26.667 --> 00:00:32.442
+Puis les avancées de 2024 à 2026, et une
+discussion sur ce que l’on peut, ou non,
+
+8
+00:00:32.522 --> 00:00:33.671
+attendre de l’IA.
+
+9
+00:00:34.498 --> 00:00:40.130
+Apprentissage supervisé : on montre au
+programme des exemples dont on connaît la
+
+10
+00:00:40.210 --> 00:00:42.771
+bonne réponse, validés par un humain.
+
+11
+00:00:42.931 --> 00:00:49.183
+Non supervisé : aucune réponse n’est fournie.
+Le programme cherche comment les données se
+
+12
+00:00:49.263 --> 00:00:52.171
+répartissent, quels groupes elles forment.
+
+13
+00:00:52.331 --> 00:00:57.959
+Par renforcement : l’agent agit sur son
+environnement, observe le résultat et la
+
+14
+00:00:58.039 --> 00:01:00.670
+récompense, et ajuste sa façon d’agir.
+
+15
+00:01:01.497 --> 00:01:07.517
+Treize moules : on connaît leur ration
+alimentaire et leur taille. Peut-on prédire la
+
+16
+00:01:07.597 --> 00:01:09.670
+taille à partir de la ration ?
+
+17
+00:01:09.830 --> 00:01:14.682
+Le modèle est une droite :
+taille = a × ration + b. Apprendre, c’est
+
+18
+00:01:14.762 --> 00:01:17.003
+tourner les deux boutons a et b.
+
+19
+00:01:17.163 --> 00:01:23.583
+On cherche les réglages qui rendent l’erreur
+quadratique moyenne la plus petite possible.
+
+20
+00:01:23.663 --> 00:01:30.551
+Les meilleurs réglages : a ≈ 1,11 et b ≈ 0,14.
+Pour 20 mg par jour, on prédit une moule de
+
+21
+00:01:30.631 --> 00:01:31.170
+22,4 mm.
+
+22
+00:01:31.330 --> 00:01:36.992
+En général, les relations sont plus
+compliquées. Un réseau de neurones généralise
+
+23
+00:01:37.072 --> 00:01:40.537
+l’idée : ici, 62 boutons à régler au lieu de
+deux.
+
+24
+00:01:40.697 --> 00:01:47.149
+Mais pour reconnaître un chat sur une photo,
+quelles variables faut-il donner au réseau ?
+
+25
+00:01:47.895 --> 00:01:54.113
+En non supervisé, toutes les variables sont
+traitées de la même façon : on s’intéresse à
+
+26
+00:01:54.193 --> 00:01:55.902
+leur répartition, p de X.
+
+27
+00:01:56.062 --> 00:02:01.819
+Les k-moyennes, par exemple, placent des
+centres puis les déplacent jusqu’à ce que
+
+28
+00:02:01.899 --> 00:02:05.235
+chaque groupe soit bien regroupé autour du
+sien.
+
+29
+00:02:05.395 --> 00:02:11.061
+On s’en sert pour repérer des fraudeurs,
+recommander des produits, ou mesurer la
+
+30
+00:02:11.141 --> 00:02:13.000
+distance entre les langues.
+
+31
+00:02:13.826 --> 00:02:20.097
+Une photo de chat de 500 par 500 pixels  c’est
+250 000 entrées. Impossible d’entraîner un
+
+32
+00:02:20.177 --> 00:02:22.166
+réseau directement là-dessus.
+
+33
+00:02:22.326 --> 00:02:27.927
+L’idée classique : extraire à la main des
+caractéristiques — couleurs, contours,
+
+34
+00:02:28.007 --> 00:02:31.833
+dimensions — et ne donner que celles-ci au
+classifieur.
+
+35
+00:02:31.993 --> 00:02:38.969
+Toute la qualité dépend de ces choix humains :
+l’intelligence est dans l’ingénieur, pas dans
+
+36
+00:02:39.049 --> 00:02:39.966
+le programme.
+
+37
+00:02:40.126 --> 00:02:46.645
+L’apprentissage profond supprime cette étape :
+des couches successives apprennent elles-mêmes
+
+38
+00:02:46.725 --> 00:02:49.200
+bords, formes, parties, puis objets.
+
+39
+00:02:49.360 --> 00:02:55.593
+C’est l’idée défendue par Yann LeCun dès les
+années 1990 : ne plus rien coder à la main,
+
+40
+00:02:55.673 --> 00:02:57.530
+tout apprendre des données.
+
+41
+00:02:58.357 --> 00:03:04.101
+Le défi ImageNet : reconnaître mille
+catégories d’objets dans des photos. En 2010,
+
+42
+00:03:04.181 --> 00:03:07.297
+le meilleur se trompe encore 28 fois sur 100.
+
+43
+00:03:07.457 --> 00:03:12.644
+2011 : 26 % d’erreurs. Les progrès des
+méthodes classiques sont lents.
+
+44
+00:03:12.724 --> 00:03:19.194
+2012 : l’équipe SuperVision de Toronto descend
+à 16 %. Dix points d’avance d’un coup : c’est
+
+45
+00:03:19.274 --> 00:03:21.330
+un réseau de neurones profond.
+
+46
+00:03:21.490 --> 00:03:27.945
+Ce réseau, AlexNet, vient de l’équipe de
+Geoffrey Hinton. Dès 2013, tout le monde fait
+
+47
+00:03:28.025 --> 00:03:29.997
+de l’apprentissage profond.
+
+48
+00:03:30.157 --> 00:03:36.596
+Pourquoi en 2012 ? Trois ingrédients réunis :
+des cartes graphiques puissantes, des millions
+
+49
+00:03:36.676 --> 00:03:39.997
+d’images étiquetées, et des algorithmes
+anciens.
+
+50
+00:03:40.157 --> 00:03:46.571
+Combiné à l’apprentissage par renforcement, il
+donnera AlphaGo, puis AlphaZero, qui apprend
+
+51
+00:03:46.651 --> 00:03:48.926
+seul à jouer au Go et aux échecs.
+
+52
+00:03:49.753 --> 00:03:56.117
+ChatGPT repose sur un modèle de langage : il
+calcule la probabilité de chaque mot suivant,
+
+53
+00:03:56.197 --> 00:03:58.193
+en choisit un, et recommence.
+
+54
+00:03:58.353 --> 00:04:04.513
+Trois étapes : un pré-entraînement sur
+d’immenses corpus, un ajustement supervisé sur
+
+55
+00:04:04.593 --> 00:04:10.093
+des dialogues, puis un apprentissage par
+renforcement guidé par des humains.
+
+56
+00:04:10.253 --> 00:04:16.052
+Attention à une idée reçue : pendant une
+conversation, le modèle n’apprend pas. Ses
+
+57
+00:04:16.132 --> 00:04:19.593
+poids sont figés ; il garde seulement le
+contexte.
+
+58
+00:04:19.753 --> 00:04:26.070
+Les échanges peuvent en revanche servir, plus
+tard, à entraîner les versions suivantes.
+
+59
+00:04:26.817 --> 00:04:32.839
+L’IA distribuée confie un problème à de
+nombreux agents simples, qui interagissent et
+
+60
+00:04:32.919 --> 00:04:34.490
+s’organisent sans chef.
+
+61
+00:04:34.650 --> 00:04:40.153
+L’intelligence collective repose sur
+l’interaction, l’auto-organisation,
+
+62
+00:04:40.233 --> 00:04:42.324
+l’émergence et l’adaptation.
+
+63
+00:04:42.484 --> 00:04:48.070
+L’expérience du double pont de Deneubourg :
+des fourmis relient leur nid à de la
+
+64
+00:04:48.150 --> 00:04:51.824
+nourriture par deux chemins de longueurs
+différentes.
+
+65
+00:04:51.984 --> 00:04:58.109
+Chaque fourmi choisit une branche selon la
+phéromone déposée. Sur la branche courte, les
+
+66
+00:04:58.189 --> 00:05:02.057
+allers-retours sont plus rapides : la piste se
+renforce.
+
+67
+00:05:02.217 --> 00:05:08.480
+Sans plan ni chef, la colonie converge vers le
+chemin le plus court : 99 % des dernières
+
+68
+00:05:08.560 --> 00:05:09.922
+fourmis le prennent.
+
+69
+00:05:10.748 --> 00:05:17.199
+L’informatique affective, lancée par Rosalind
+Picard au MIT, apprend aux machines à détecter
+
+70
+00:05:17.279 --> 00:05:19.755
+et à prendre en compte les émotions.
+
+71
+00:05:19.915 --> 00:05:26.047
+La vie artificielle, définie par Christopher
+Langton en 1987, cherche à recréer des
+
+72
+00:05:26.127 --> 00:05:29.788
+phénomènes du vivant sur des supports
+artificiels.
+
+73
+00:05:29.948 --> 00:05:36.254
+Dès les années 1940, John von Neumann imagine
+des machines capables de se reproduire, puis
+
+74
+00:05:36.334 --> 00:05:39.022
+les réduit à des automates cellulaires.
+
+75
+00:05:39.182 --> 00:05:44.668
+Le jeu de la vie de Conway : deux règles
+locales très simples, et pourtant des
+
+76
+00:05:44.748 --> 00:05:48.022
+structures qui se déplacent et se
+reproduisent.
+
+77
+00:05:48.182 --> 00:05:54.515
+Ce motif, le planeur, se reconstruit identique
+en se décalant d’une case toutes les quatre
+
+78
+00:05:54.595 --> 00:05:57.151
+générations : un comportement émerge.
+
+79
+00:05:57.978 --> 00:06:03.869
+Octobre 2024 : le prix Nobel de physique
+récompense John Hopfield et Geoffrey Hinton
+
+80
+00:06:03.949 --> 00:06:06.784
+pour les réseaux de neurones artificiels.
+
+81
+00:06:06.944 --> 00:06:13.122
+Le lendemain, le Nobel de chimie va à Demis
+Hassabis et John Jumper pour AlphaFold, et à
+
+82
+00:06:13.202 --> 00:06:16.251
+David Baker pour la conception de protéines.
+
+83
+00:06:16.411 --> 00:06:22.124
+2024, c’est aussi des modèles multimodaux,
+AlphaFold 3, et l’IA au niveau médaille
+
+84
+00:06:22.204 --> 00:06:26.151
+d’argent aux Olympiades internationales de
+mathématiques.
+
+85
+00:06:26.311 --> 00:06:31.407
+L’AI Act européen entre en vigueur ; les
+premiers modèles de raisonnement
+
+86
+00:06:31.487 --> 00:06:35.449
+apparaissent ; l’IA bat la météo européenne de
+référence.
+
+87
+00:06:36.276 --> 00:06:42.307
+Janvier 2025 : DeepSeek R1, un modèle de
+raisonnement aux poids ouverts, rivalise avec
+
+88
+00:06:42.387 --> 00:06:45.149
+les meilleurs pour une fraction du coût.
+
+89
+00:06:45.309 --> 00:06:51.962
+Puis le sommet de Paris, la médaille d’or aux
+Olympiades de mathématiques, et GPT-5 en août.
+
+90
+00:06:52.042 --> 00:06:58.654
+2025, c’est aussi l’année des agents : sur des
+tâches réelles à l’ordinateur, leur taux de
+
+91
+00:06:58.734 --> 00:07:02.149
+réussite passe de 5 % à 66 %, près des
+humains.
+
+92
+00:07:02.309 --> 00:07:07.840
+2026 : l’IA contribue à la recherche
+mathématique. En mai, un modèle réfute une
+
+93
+00:07:07.920 --> 00:07:11.249
+conjecture de géométrie posée par Erdős en
+1946.
+
+94
+00:07:11.409 --> 00:07:17.541
+Selon l’AI Index 2026, l’IA générative a
+atteint 53 % d’adoption en trois ans, mais les
+
+95
+00:07:17.621 --> 00:07:20.182
+incidents atteignent aussi un record.
+
+96
+00:07:20.342 --> 00:07:26.655
+Côté règles : le sommet de New Delhi, puis en
+août les obligations de transparence de l’AI
+
+97
+00:07:26.735 --> 00:07:29.780
+Act ; le haut risque est reporté à fin 2027.
+
+98
+00:07:30.606 --> 00:07:36.634
+En 2018, le rapport Villani fixe une stratégie
+française : les données d’abord, quatre
+
+99
+00:07:36.714 --> 00:07:39.546
+secteurs prioritaires, des instituts 3IA.
+
+100
+00:07:39.706 --> 00:07:45.760
+Il insiste sur une IA verte et sur l’éthique :
+deux points plus actuels que jamais.
+
+101
+00:07:45.840 --> 00:07:52.242
+Prédictions ou prophéties ? L’IA a déjà connu
+des euphories suivies d’hivers ; ses systèmes
+
+102
+00:07:52.322 --> 00:07:54.380
+restent faillibles et coûteux.
+
+103
+00:07:54.540 --> 00:08:01.375
+Les insectes sociaux ont plus de cent millions
+d’années d’avance. Et chaque avancée appelle
+
+104
+00:08:01.455 --> 00:08:03.046
+une réflexion éthique.
+
+105
+00:08:03.206 --> 00:08:08.393
+Les programmes d’IA ne rêvent pas : ils
+apprennent, de mieux en mieux.
+
+106
+00:08:08.473 --> 00:08:14.913
+À nous de décider ce qu’ils doivent apprendre,
+pour quoi faire, et à quel prix. Place à la
+
+107
+00:08:14.993 --> 00:08:15.710
+discussion.

@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://Damien-Olivier.github.io/courses/ia/syllabus/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/courses/ia/videos/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://Damien-Olivier.github.io/courses/ia/coursia/</loc>
     <lastmod>2021-12-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -24,10 +30,10 @@
     <lastmod>2022-02-02T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/tag/cours/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
@@ -40,7 +46,7 @@
                 />
   </url><url>
     <loc>https://Damien-Olivier.github.io/courses/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
@@ -52,14 +58,11 @@
                 href="https://Damien-Olivier.github.io/courses/"
                 />
   </url><url>
-    <loc>https://Damien-Olivier.github.io/tag/java/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/courses/java/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+    <loc>https://Damien-Olivier.github.io/tag/ia/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/tags/</loc>
-    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
@@ -70,6 +73,15 @@
                 hreflang="fr-FR"
                 href="https://Damien-Olivier.github.io/tags/"
                 />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/tag/video/</loc>
+    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/tag/java/</loc>
+    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/courses/java/</loc>
+    <lastmod>2023-01-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/tag/td/</loc>
     <lastmod>2022-02-02T00:00:00+00:00</lastmod>
@@ -122,9 +134,6 @@
     <lastmod>2021-12-02T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/tag/epistemologie/</loc>
-    <lastmod>2021-12-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/tag/ia/</loc>
     <lastmod>2021-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://Damien-Olivier.github.io/author/helene-marquie-et-al/</loc>

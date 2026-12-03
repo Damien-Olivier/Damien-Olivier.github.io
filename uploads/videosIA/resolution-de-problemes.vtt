@@ -1,0 +1,735 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.119
+Résolution de problèmes : comment une machine
+cherche-t-elle une solution, et comment des
+
+2
+00:00:07.199 --> 00:00:10.273
+heuristiques l’aident à chercher moins.
+
+3
+00:00:10.433 --> 00:00:16.865
+Le parcours : de la façon dont nous lisons un
+énoncé, jusqu’aux algorithmes de recherche et
+
+4
+00:00:16.945 --> 00:00:18.940
+aux problèmes de contraintes.
+
+5
+00:00:19.100 --> 00:00:25.014
+La démarche humaine compte huit étapes :
+saisir l’énoncé, inférer, vérifier, laisser
+
+6
+00:00:25.094 --> 00:00:27.440
+mûrir, choisir une représentation…
+
+7
+00:00:27.600 --> 00:00:33.318
+… résoudre, vérifier et généraliser. L’étape
+décisive est souvent le choix de la
+
+8
+00:00:33.398 --> 00:00:34.405
+représentation.
+
+9
+00:00:35.232 --> 00:00:41.185
+Premier piège : l’énoncé lui-même. Répondez
+vite à ces questions… avant de voir les
+
+10
+00:00:41.265 --> 00:00:41.839
+réponses.
+
+11
+00:00:41.999 --> 00:00:48.374
+Les réponses : tous les mois ont un 28e jour ;
+il y a 20 chiffres 9 ; diviser par un demi,
+
+12
+00:00:48.454 --> 00:00:50.239
+c’est multiplier par deux.
+
+13
+00:00:50.399 --> 00:00:57.141
+Nous ne lisons pas ce qui est écrit, mais ce
+que nous croyons lire : le cerveau complète
+
+14
+00:00:57.221 --> 00:00:57.839
+l’énoncé.
+
+15
+00:00:57.999 --> 00:01:03.987
+La typoglycémie : mélangez l’intérieur des
+mots en gardant la première et la dernière
+
+16
+00:01:04.067 --> 00:01:06.272
+lettre… la phrase reste lisible.
+
+17
+00:01:06.432 --> 00:01:12.285
+Autre test : combien de lettres s dans cette
+phrase ? Comptez sans vous presser.
+
+18
+00:01:12.365 --> 00:01:18.550
+Il y en a 17. On en oublie facilement : notre
+perception est rapide, mais peu fiable.
+
+19
+00:01:19.297 --> 00:01:25.143
+Notre perception visuelle interprète en
+permanence : ce cube de Necker bascule sans
+
+20
+00:01:25.223 --> 00:01:27.570
+cesse d’une orientation à l’autre.
+
+21
+00:01:27.730 --> 00:01:33.383
+Inférence : relier ces neuf points par quatre
+segments, sans lever le crayon.
+
+22
+00:01:33.463 --> 00:01:40.050
+L’astuce : sortir du carré imaginaire.
+Personne n’a interdit de dépasser les points.
+
+23
+00:01:40.130 --> 00:01:46.084
+Un échiquier dont on retire deux coins
+opposés : peut-on le recouvrir entièrement de
+
+24
+00:01:46.164 --> 00:01:47.737
+dominos de deux cases ?
+
+25
+00:01:47.897 --> 00:01:53.733
+Essayer toutes les combinaisons serait
+interminable. Colorions plutôt : il reste 32
+
+26
+00:01:53.813 --> 00:01:56.370
+cases d’une couleur et 30 de l’autre.
+
+27
+00:01:56.530 --> 00:02:02.858
+Or un domino couvre toujours une case de
+chaque couleur : c’est impossible. La bonne
+
+28
+00:02:02.938 --> 00:02:05.070
+représentation a tout résolu.
+
+29
+00:02:05.230 --> 00:02:10.667
+Dernier exemple : quatre triangles
+équilatéraux avec six allumettes. Dans le
+
+30
+00:02:10.747 --> 00:02:12.337
+plan, c’est impossible…
+
+31
+00:02:12.497 --> 00:02:18.341
+… sauf si l’on quitte le plan : en trois
+dimensions, le tétraèdre a exactement six
+
+32
+00:02:18.421 --> 00:02:20.002
+arêtes et quatre faces.
+
+33
+00:02:20.829 --> 00:02:27.103
+Pour la machine, un problème se décrit par des
+états, un état initial, des opérateurs qui
+
+34
+00:02:27.183 --> 00:02:29.102
+passent d’un état à l’autre…
+
+35
+00:02:29.262 --> 00:02:35.825
+… et un espace des états. Une solution est un
+chemin d’opérateurs menant de l’état initial à
+
+36
+00:02:35.905 --> 00:02:36.835
+un état final.
+
+37
+00:02:36.995 --> 00:02:43.605
+Formellement : un triplet I, O, B. La
+recherche peut partir des faits, en chaînage
+
+38
+00:02:43.685 --> 00:02:46.869
+avant, ou des buts, en chaînage arrière.
+
+39
+00:02:47.029 --> 00:02:53.489
+Ces espaces sont immenses : 181 440 positions
+pour le taquin, plus de 281 000 milliards pour
+
+40
+00:02:53.569 --> 00:02:55.835
+huit reines placées n’importe où.
+
+41
+00:02:55.995 --> 00:03:02.187
+En imposant une reine par colonne, on tombe à
+16,8 millions : bien formuler, c’est déjà
+
+42
+00:03:02.267 --> 00:03:03.701
+réduire la recherche.
+
+43
+00:03:04.527 --> 00:03:10.916
+Une heuristique, du grec heuriskein, trouver,
+est une règle empirique : elle donne vite une
+
+44
+00:03:10.996 --> 00:03:13.901
+bonne solution, pas toujours la meilleure.
+
+45
+00:03:14.061 --> 00:03:19.881
+L’algorithme glouton prend à chaque étape le
+meilleur choix local, sans revenir en
+
+46
+00:03:19.961 --> 00:03:21.967
+arrière : simple, mais myope.
+
+47
+00:03:22.127 --> 00:03:27.964
+Une métaheuristique est une méthode
+générique : recuit simulé, recherche tabou,
+
+48
+00:03:28.044 --> 00:03:31.634
+algorithmes évolutionnaires, colonies de
+fourmis…
+
+49
+00:03:31.794 --> 00:03:38.200
+La méthode du gradient, ou de l’escalade : on
+avance d’un pas Δx tant que f augmente, et on
+
+50
+00:03:38.280 --> 00:03:40.267
+s’arrête dès qu’elle diminue.
+
+51
+00:03:40.427 --> 00:03:46.544
+Parti de x = 0,6, l’escaladeur s’arrête en
+x = 2,2 : un maximum local. Le vrai sommet,
+
+52
+00:03:46.624 --> 00:03:48.201
+plus loin, lui échappe.
+
+53
+00:03:48.361 --> 00:03:54.936
+Sur le taquin, même piège : la distance passe
+de 18 à 14 en 4 coups, puis plus aucun coup ne
+
+54
+00:03:55.016 --> 00:03:55.732
+l’améliore.
+
+55
+00:03:56.558 --> 00:04:02.724
+Un classique : le fermier doit faire traverser
+un loup, une chèvre et un chou, avec une
+
+56
+00:04:02.804 --> 00:04:04.232
+barque à deux places.
+
+57
+00:04:04.392 --> 00:04:10.755
+On choisit un formalisme : la rive de chacun.
+Sur 16 combinaisons, 10 sont valides. Quatre
+
+58
+00:04:10.835 --> 00:04:12.832
+opérateurs relient les états.
+
+59
+00:04:12.992 --> 00:04:19.301
+Voici tout l’espace des états : chaque nœud
+indique qui est sur la rive gauche et qui est
+
+60
+00:04:19.381 --> 00:04:20.665
+sur la rive droite.
+
+61
+00:04:20.825 --> 00:04:27.546
+Un parcours en largeur trouve la solution la
+plus courte : 7 traversées. La clé : ramener
+
+62
+00:04:27.626 --> 00:04:28.998
+la chèvre une fois.
+
+63
+00:04:29.158 --> 00:04:35.399
+Même démarche pour les exercices du cours : 11
+traversées pour les missionnaires et les
+
+64
+00:04:35.479 --> 00:04:36.198
+cannibales.
+
+65
+00:04:36.358 --> 00:04:42.826
+Le pont se traverse en 17 minutes exactement :
+d’abord les deux plus rapides, puis les deux
+
+66
+00:04:42.906 --> 00:04:44.265
+plus lents ensemble.
+
+67
+00:04:44.425 --> 00:04:50.600
+Les tours de Hanoï demandent 2 puissance n,
+moins un coups ; le singe doit construire un
+
+68
+00:04:50.680 --> 00:04:53.728
+plan : déplacer la caisse, monter, attraper.
+
+69
+00:04:54.554 --> 00:05:00.874
+Un graphe d’états peut être explicite, tous
+les nœuds stockés, ou implicite : une fonction
+
+70
+00:05:00.954 --> 00:05:03.861
+calcule les successeurs, comme chez Peano.
+
+71
+00:05:04.021 --> 00:05:10.313
+Tous les algorithmes suivent le même schéma :
+une liste OUVERT de nœuds à développer, une
+
+72
+00:05:10.393 --> 00:05:12.461
+liste FERMÉ de nœuds déjà vus.
+
+73
+00:05:12.621 --> 00:05:18.895
+Seul l’ordre de OUVERT change d’une méthode à
+l’autre. On les compare sur leur complétude,
+
+74
+00:05:18.975 --> 00:05:22.425
+leur optimalité, leur coût en temps et en
+mémoire.
+
+75
+00:05:23.252 --> 00:05:30.895
+Le graphe d’exemple du cours : on cherche un
+chemin de S vers G. Les nombres sont les coûts
+
+76
+00:05:30.975 --> 00:05:31.658
+des arcs.
+
+77
+00:05:31.818 --> 00:05:39.167
+En largeur d’abord, OUVERT est une file : on
+développe les nœuds les moins profonds en
+
+78
+00:05:39.247 --> 00:05:39.858
+premier.
+
+79
+00:05:40.018 --> 00:05:47.268
+En profondeur d’abord, OUVERT est une pile :
+on plonge le long d’une branche avant de
+
+80
+00:05:47.348 --> 00:05:47.958
+revenir.
+
+81
+00:05:48.118 --> 00:05:54.706
+En coût uniforme, OUVERT est trié par coût
+cumulé : on développe toujours le chemin le
+
+82
+00:05:54.786 --> 00:05:55.558
+moins cher.
+
+83
+00:05:55.718 --> 00:06:02.195
+Bilan : la largeur minimise le nombre d’arcs,
+la profondeur prend le premier chemin venu, le
+
+84
+00:06:02.275 --> 00:06:04.690
+coût uniforme trouve le moins cher.
+
+85
+00:06:05.516 --> 00:06:11.301
+L’approfondissement itératif répète une
+recherche en profondeur limitée à 0, 1, 2…
+
+86
+00:06:11.381 --> 00:06:13.590
+niveaux, jusqu’à trouver le but.
+
+87
+00:06:13.750 --> 00:06:20.160
+Il est complet et optimal comme la largeur,
+mais n’occupe que peu de mémoire : c’est le
+
+88
+00:06:20.240 --> 00:06:23.890
+choix par défaut quand la profondeur est
+inconnue.
+
+89
+00:06:24.050 --> 00:06:30.313
+Le bilan des recherches aveugles : la largeur
+et l’itératif sont complets ; la profondeur
+
+90
+00:06:30.393 --> 00:06:32.523
+est économe mais peut s’égarer.
+
+91
+00:06:32.683 --> 00:06:38.514
+Mais toutes restent exponentielles : sans
+information sur l’emplacement du but, on
+
+92
+00:06:38.594 --> 00:06:39.955
+explore à l’aveugle.
+
+93
+00:06:40.782 --> 00:06:47.112
+Une fonction heuristique h estime le coût
+restant d’un état jusqu’au but. Elle vaut zéro
+
+94
+00:06:47.192 --> 00:06:47.622
+au but.
+
+95
+00:06:47.782 --> 00:06:54.186
+Le glouton suit seulement h : il file vers C
+puis G, et paie 13. Rapide, mais il ignore le
+
+96
+00:06:54.266 --> 00:06:55.555
+coût déjà parcouru.
+
+97
+00:06:55.715 --> 00:07:01.966
+A* ajoute le coût déjà parcouru g. Avec une
+heuristique admissible, qui ne surestime
+
+98
+00:07:02.046 --> 00:07:04.755
+jamais, il trouve l’optimum : coût 7.
+
+99
+00:07:04.915 --> 00:07:10.583
+Pour juger une heuristique : le facteur de
+branchement effectif b*. Avec 52 nœuds
+
+100
+00:07:10.663 --> 00:07:13.988
+produits pour une solution à 5 coups,
+b* ≈ 1,91.
+
+101
+00:07:14.148 --> 00:07:20.468
+Et si une heuristique est toujours au-dessus
+d’une autre, tout en restant admissible, elle
+
+102
+00:07:20.548 --> 00:07:23.455
+la domine : elle développe moins de nœuds.
+
+103
+00:07:23.615 --> 00:07:29.333
+A* garde tous les nœuds en mémoire ; IDA* et
+SMA* sont ses variantes économes.
+
+104
+00:07:30.079 --> 00:07:35.871
+Le taquin : faire glisser les huit pièces
+jusqu’à la configuration but. Les pièces
+
+105
+00:07:35.951 --> 00:07:38.019
+vertes sont déjà à leur place.
+
+106
+00:07:38.179 --> 00:07:44.453
+Deux heuristiques : le nombre de pièces mal
+placées, ici 8, et la somme des distances de
+
+107
+00:07:44.533 --> 00:07:45.753
+Manhattan, ici 18.
+
+108
+00:07:45.913 --> 00:07:51.804
+Toutes deux sont admissibles : elles ne
+surestiment jamais le nombre de coups. Et la
+
+109
+00:07:51.884 --> 00:07:54.719
+distance de Manhattan domine la première.
+
+110
+00:07:54.879 --> 00:08:01.218
+Pour la même solution optimale de 20 coups :
+45 768 nœuds en largeur  3 646 avec h₁
+
+111
+00:08:01.298 --> 00:08:02.919
+seulement 228 avec h₂.
+
+112
+00:08:03.079 --> 00:08:09.648
+Voici la solution trouvée par A* avec la
+distance de Manhattan : 20 coups, le minimum
+
+113
+00:08:09.728 --> 00:08:10.353
+possible.
+
+114
+00:08:10.513 --> 00:08:16.936
+A* n’a produit que 365 nœuds : un facteur de
+branchement effectif de 1,24, très proche de
+
+115
+00:08:17.016 --> 00:08:17.083
+1.
+
+116
+00:08:17.909 --> 00:08:24.371
+Les CSP changent de perspective : au lieu de
+programmer comment chercher, on déclare ce qui
+
+117
+00:08:24.451 --> 00:08:25.449
+doit être vrai.
+
+118
+00:08:25.609 --> 00:08:32.206
+Formellement, un triplet : des variables,
+leurs domaines de valeurs, et des contraintes,
+
+119
+00:08:32.286 --> 00:08:34.483
+unaires, binaires ou globales.
+
+120
+00:08:34.643 --> 00:08:41.003
+Exemple classique : colorier les sept régions
+d’Australie en trois couleurs, deux voisines
+
+121
+00:08:41.083 --> 00:08:42.649
+n’ayant jamais la même.
+
+122
+00:08:42.809 --> 00:08:49.025
+Le graphe de contraintes relie les variables
+liées. Le backtracking affecte les variables
+
+123
+00:08:49.105 --> 00:08:52.349
+une à une et revient en arrière en cas
+d’échec.
+
+124
+00:08:52.509 --> 00:08:59.310
+Avec l’heuristique MRV, la variable la plus
+contrainte d’abord, et le forward checking : 7
+
+125
+00:08:59.390 --> 00:09:00.916
+essais au lieu de 11.
+
+126
+00:09:01.076 --> 00:09:07.308
+L’arc-consistance va plus loin : pour chaque
+contrainte, on retire les valeurs qui n’ont
+
+127
+00:09:07.388 --> 00:09:09.316
+aucun partenaire compatible.
+
+128
+00:09:09.476 --> 00:09:15.520
+Sans rien essayer, AC-3 réduit chaque domaine
+de moitié : 6 valeurs impossibles sont
+
+129
+00:09:15.600 --> 00:09:16.249
+éliminées.
+
+130
+00:09:16.409 --> 00:09:22.720
+Plus généralement, la k-consistance : à pleine
+consistance, la solution se construit sans
+
+131
+00:09:22.800 --> 00:09:24.443
+aucun retour en arrière.
+
+132
+00:09:25.270 --> 00:09:31.262
+Pour les très grands problèmes, comme un
+million de reines, on abandonne la recherche
+
+133
+00:09:31.342 --> 00:09:33.977
+systématique pour la recherche locale.
+
+134
+00:09:34.137 --> 00:09:40.290
+Min-conflicts part d’un placement invalide,
+ici 11 conflits, et déplace à chaque pas une
+
+135
+00:09:40.370 --> 00:09:43.690
+reine en conflit vers la case la moins
+attaquée.
+
+136
+00:09:43.850 --> 00:09:48.570
+Après 27 déplacements, plus aucune reine n’est
+attaquée.
+
+137
+00:09:48.650 --> 00:09:54.863
+Pour échapper aux optima locaux : le recuit
+simulé accepte parfois un coup moins bon ; la
+
+138
+00:09:54.943 --> 00:09:58.257
+recherche tabou interdit de revenir sur ses
+pas.
+
+139
+00:09:58.417 --> 00:10:03.663
+Et quand le graphe de contraintes a une
+structure d’arbre, la décomposition
+
+140
+00:10:03.743 --> 00:10:07.923
+arborescente résout le problème par
+programmation dynamique.
+
+141
+00:10:08.083 --> 00:10:13.834
+En résumé : complétude contre passage à
+l’échelle. Le bon algorithme dépend de la
+
+142
+00:10:13.914 --> 00:10:16.569
+taille et de la structure du problème.
+
+143
+00:10:17.396 --> 00:10:23.631
+Un cryptarithme : chaque lettre est un chiffre
+différent, et l’addition doit être juste.
+
+144
+00:10:23.711 --> 00:10:25.569
+Modélisons-le comme un CSP.
+
+145
+00:10:25.729 --> 00:10:31.833
+Les contraintes : tous différents, et une
+équation par colonne, avec des retenues, des
+
+146
+00:10:31.913 --> 00:10:33.703
+unités jusqu’aux milliers.
+
+147
+00:10:33.863 --> 00:10:40.660
+Avant de chercher, raisonnons : la dernière
+retenue M ne peut valoir que 1 ; donc S vaut 8
+
+148
+00:10:40.740 --> 00:10:42.036
+ou 9, et O vaut 0.
+
+149
+00:10:42.196 --> 00:10:47.914
+Essayer toutes les affectations de huit
+lettres : 1 814 400 possibilités. Vérifier
+
+150
+00:10:47.994 --> 00:10:51.803
+chaque colonne dès qu’elle est complète :
+5 741 essais.
+
+151
+00:10:51.963 --> 00:10:58.193
+Et après l’inférence sur M  O et S  il ne
+reste que 1 036 essais : l’inférence avant le
+
+152
+00:10:58.273 --> 00:10:59.136
+backtracking.
+
+153
+00:10:59.296 --> 00:11:03.783
+La solution, unique : 9 567 plus 1 085 égale
+10 652.
+
+154
+00:11:03.863 --> 00:11:10.044
+En pratique, on déclare le problème à une
+bibliothèque, comme python-constraint, qui se
+
+155
+00:11:10.124 --> 00:11:11.699
+charge de la recherche.
+
+156
+00:11:12.526 --> 00:11:18.485
+Résoudre un problème, pour une machine : le
+représenter, explorer l’espace des états,
+
+157
+00:11:18.565 --> 00:11:21.966
+guider la recherche, inférer, passer à
+l’échelle.
+
+158
+00:11:22.126 --> 00:11:28.184
+À retenir : bien représenter, choisir une
+heuristique admissible et informée, et
+
+159
+00:11:28.264 --> 00:11:30.333
+raisonner avant de chercher.
+
+160
+00:11:30.493 --> 00:11:36.178
+Une bonne heuristique, c’est de la
+connaissance qui évite de chercher partout.

@@ -30,7 +30,7 @@
   
     
   
-  <meta name="description" content="Ce cours tente de décrire ce qu&#39;est l&#39;Intelligence Artificielle (IA) et présente certaines techniques de cette dernière. La partie apprentissage n&#39;est pas traitée et sera développée en master 2." />
+  <meta name="description" content="Ce cours présente l&#39;Intelligence Artificielle (IA) en 7 modules : histoire, résolution de problèmes, jeux (minimax, alpha-bêta), systèmes à base de connaissances, apprentissage automatique, réseaux de neurones et Transformers. Chaque module est accompagné d&#39;un film sous-titré." />
 
   
   <link rel="alternate" hreflang="fr-FR" href="https://Damien-Olivier.github.io/courses/ia/" />
@@ -302,7 +302,7 @@
   <meta property="og:site_name" content="Damien Olivier" />
   <meta property="og:url" content="https://Damien-Olivier.github.io/courses/ia/" />
   <meta property="og:title" content="Intelligence Artificielle | Damien Olivier" />
-  <meta property="og:description" content="Ce cours tente de décrire ce qu&#39;est l&#39;Intelligence Artificielle (IA) et présente certaines techniques de cette dernière. La partie apprentissage n&#39;est pas traitée et sera développée en master 2." /><meta property="og:image" content="https://Damien-Olivier.github.io/courses/ia/featured.jpg" />
+  <meta property="og:description" content="Ce cours présente l&#39;Intelligence Artificielle (IA) en 7 modules : histoire, résolution de problèmes, jeux (minimax, alpha-bêta), systèmes à base de connaissances, apprentissage automatique, réseaux de neurones et Transformers. Chaque module est accompagné d&#39;un film sous-titré." /><meta property="og:image" content="https://Damien-Olivier.github.io/courses/ia/featured.jpg" />
     <meta property="twitter:image" content="https://Damien-Olivier.github.io/courses/ia/featured.jpg" /><meta property="og:locale" content="fr-FR" />
   
     
@@ -807,6 +807,14 @@
       
 
 
+  <li class=""><a href="/courses/ia/syllabus/">Syllabus</a></li>
+
+
+
+  <li class=""><a href="/courses/ia/videos/">Films</a></li>
+
+
+
   <li class=""><a href="/courses/ia/coursia/">Les supports de cours</a></li>
 
       
@@ -896,6 +904,11 @@
     Vous trouverez également des informations sur <a href="https://eureka.univ-lehavre.fr/course/view.php?id=2674" target="_blank" rel="noopener">eureka</a>.
   </div>
 </div>
+<div class="alert alert-note">
+  <div>
+    <strong>Nouveau</strong> : le <a href="syllabus/">syllabus et les objectifs d’apprentissage</a> (<a href="/uploads/Syllabus-IA-M1.pdf" target="_blank">PDF</a>) et les <a href="videos/">huit films sous-titrés du cours</a>.
+  </div>
+</div>
 
 
 
@@ -936,38 +949,52 @@
 </details>
 
 <h2 id="objectifs">Objectifs</h2>
+<p>À la fin du cours, l&rsquo;étudiant est capable de :</p>
 <ul>
-<li>Connaître les principes qui sous-tendent l&rsquo;exploitation efficace d&rsquo;algorithmes type heuristique ou l&rsquo;utilisation de méta-heuristiques.</li>
-<li>Approfondir les principes permettant de concevoir des algorithmes performants capables de simuler une certaine forme d&rsquo;intelligence;</li>
-<li>Acquérir des méthodes de développement usuellement utilisées en intelligence artificielle;</li>
-<li>Avoir la capacité d&rsquo;analyser les tâches complexes qui requièrent des données, des connaissances, des heuristiques, des méthodes d&rsquo;apprentissage, etc.</li>
+<li>situer une technique d&rsquo;IA dans l&rsquo;histoire de la discipline et distinguer IA symbolique et IA connexionniste ;</li>
+<li>formaliser un problème réel : espace d&rsquo;états, jeu à deux joueurs, problème de contraintes, base de règles ou tâche d&rsquo;apprentissage ;</li>
+<li>mettre en œuvre en Python les algorithmes de recherche, de jeu, d&rsquo;inférence et d&rsquo;apprentissage, et les vérifier par des tests ;</li>
+<li>dérouler un algorithme à la main sur un petit exemple (A*, alpha-bêta, chaînage avant, rétropropagation, auto-attention) ;</li>
+<li>comparer des méthodes par leur complexité, leur coût mesuré et leurs garanties, puis choisir et justifier la plus adaptée ;</li>
+<li>expliquer le fonctionnement d&rsquo;un LLM, de la tokenisation aux agents, et porter un regard critique sur les usages de l&rsquo;IA.</li>
 </ul>
+<p>Le détail des objectifs par module est dans le <a href="syllabus/">syllabus</a>.</p>
 <h2 id="au-programme">Au programme</h2>
 <ol>
-<li>Qu&rsquo;est-ce que l&rsquo;IA ?
+<li><strong>Histoire de l&rsquo;IA</strong>
 <ul>
-<li>Au travers d&rsquo;une présentation historique nous essaierons de définir l&rsquo;IA, ses promesses et ses échecs, mais également ses différentes approches. Un accent sera mis sur l&rsquo;apprentissage qui est une part importante de sa &ldquo;success story&rdquo; actuelle.</li>
+<li>De 1948 aux LLM : précurseurs, IA symbolique, hivers, jeux, robots, apprentissage profond et ère générative, puis la « success story » actuelle de l&rsquo;IA.</li>
 </ul>
 </li>
-<li>Méthode de résolution de problème
+<li><strong>Résolution de problèmes</strong>
 <ul>
-<li>Nous n&rsquo;avons pas pour de nombreux problèmes réels d&rsquo;algorithmes déterministes. Ainsi étant donné un état initial, un état final et un ensemble d&rsquo;opérations valides sur les états les transformant en un autre, quelle séquence d&rsquo;opérations faut-il appliquer pour de l&rsquo;état initial atteindre l&rsquo;état final.</li>
+<li>Représenter un problème en espace d&rsquo;états ; recherches aveugles et heuristiques (A*) ; problèmes de satisfaction de contraintes et recherche locale.</li>
 </ul>
 </li>
-<li>Représentation des connaissances
-<ol>
-<li>Cela consiste, en particulier, à essayer de répondre comment représenter formellement les connaissances en particulier avec des objets logiques reliés par des propriétés, axiomes et règles. On peut également utiliser des graphes dans lesquels les nœuds sont étiquetés et les arcs également.</li>
-</ol>
+<li><strong>L&rsquo;IA et les jeux</strong>
+<ul>
+<li>Minimax, coupure alpha-bêta et ordre des coups, améliorations des moteurs (table de transposition, quiescence), Deep Blue, Monte-Carlo et AlphaZero.</li>
+</ul>
 </li>
-<li>Systèmes à base de connaissances
-<ol>
-<li>On exploite les connaissances représentées pour enrichir les connaissances déjà connues.</li>
-</ol>
+<li><strong>Systèmes à base de connaissances</strong>
+<ul>
+<li>Logique et résolution, règles et systèmes de production, graphes ET/OU et AO*, chaînages avant et arrière, réseaux sémantiques et frames.</li>
+</ul>
 </li>
-<li>Les jeux
-<ol>
-<li>Nous présenterons les algorithmes de base utilisés dans des jeux où l&rsquo;information est totale.</li>
-</ol>
+<li><strong>Apprentissage automatique</strong>
+<ul>
+<li>La recette modèle → coût → optimiseur : régressions linéaire et logistique, descente de gradient, K-Means et ACP.</li>
+</ul>
+</li>
+<li><strong>Réseaux de neurones et rétropropagation</strong>
+<ul>
+<li>Neurone, propagation avant, règle de la chaîne, rétropropagation et entraînement d&rsquo;un petit réseau.</li>
+</ul>
+</li>
+<li><strong>NLP, Transformers et LLM</strong>
+<ul>
+<li>Tokenisation et embeddings, attention et Transformer, pré-entraînement, RAG, outils et agents.</li>
+</ul>
 </li>
 </ol>
 <hr>
@@ -975,6 +1002,17 @@
 
 
   <ul class="list-unstyled">
+    
+      <li>
+        <h5><a href="/courses/ia/syllabus/">Syllabus</a></h5>
+        <p> Version PDF : télécharger le syllabus · Films du cours : voir les vidéos. </p>
+      </li>
+    
+      <li>
+        <h5><a href="/courses/ia/videos/">Films</a></h5>
+        <p>Chaque partie du cours est accompagnée d’un film d’animation de 8 à 15 minutes, réalisé avec Manim. Les films n’ont pas de voix off : des sous-titres en français expliquent chaque étape. Ils sont activés par défaut et se coupent avec le bouton CC du lecteur.
+</p>
+      </li>
     
       <li>
         <h5><a href="/courses/ia/coursia/">Les supports de cours</a></h5>
@@ -988,7 +1026,13 @@
 <hr>
 <h2 id="référence">Référence</h2>
 <ul>
-<li>Russell and Norvig (2010). <em>Artificial Intelligence: A Modern Approach</em>, 3th edition,  Prentice Hall.</li>
+<li>S. Russell, P. Norvig (2020). <em>Artificial Intelligence: A Modern Approach</em>, 4e édition, Pearson.</li>
+<li>I. Goodfellow, Y. Bengio, A. Courville (2016). <em>Deep Learning</em>, MIT Press.</li>
+<li>D. Knuth, R. Moore (1975). « An Analysis of Alpha-Beta Pruning », <em>Artificial Intelligence</em> 6.</li>
+<li>M. Campbell, A. J. Hoane, F.-h. Hsu (2002). « Deep Blue », <em>Artificial Intelligence</em> 134.</li>
+<li>D. Rumelhart, G. Hinton, R. Williams (1986). « Learning representations by back-propagating errors », <em>Nature</em> 323.</li>
+<li>A. Vaswani et al. (2017). « Attention Is All You Need », NeurIPS.</li>
+<li>D. Silver et al. (2018). « A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play », <em>Science</em> 362.</li>
 </ul>
 <hr>
 <h2 id="les-intervenants">Les intervenants</h2>
@@ -996,27 +1040,59 @@
 <p><a href="mailto:Antoine.Dutot@univ-lehavre.fr">Antoine Dutot</a></p>
 <hr>
 <h2 id="faq">FAQ</h2>
-<details class="spoiler "  id="spoiler-4">
+<details class="spoiler "  id="spoiler-5">
   <summary>Les prérequis</summary>
   <p><ul>
-<li>Maîtriser un langage de programmation ;</li>
-<li>Bases mathématiques en logique ;</li>
-<li>Bases mathématiques en calcul matriciel.</li>
+<li>Programmation Python : fonctions, classes, NumPy, notebooks Jupyter ;</li>
+<li>Algorithmique des graphes ;</li>
+<li>Bases de logique ;</li>
+<li>Algèbre linéaire : vecteurs, matrices, produit scalaire ;</li>
+<li>Probabilités élémentaires et dérivées.</li>
 </ul>
 </p>
 </details>
-<details class="spoiler "  id="spoiler-5">
+<details class="spoiler "  id="spoiler-6">
   <summary>Compétences évaluées</summary>
-  <p><div class="responsive-wrap">
+  <p><p>Les objectifs d&rsquo;apprentissage du cours (LO1 à LO8) et de chaque module sont détaillés dans le <a href="syllabus/">syllabus</a>.</p>
+<div class="responsive-wrap">
   <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRWqQd3mPuVU8jjWAnVVJGpfCCrfw-h8lkC3sNAVIpjNWW9_U_jUgCvLPXNTLMtFXRzez8kG0YjW0mp/pubhtml?gid=0&amp;single=true" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 </div>
 </p>
 </details>
-<details class="spoiler "  id="spoiler-6">
+<details class="spoiler "  id="spoiler-7">
   <summary>Évaluations</summary>
-  <p><p>Un examen partiel en milieu de semestre et un examen terminal en fin de semestre. Cet examen partiel peut prendre la forme d&rsquo;un projet à rendre.</p>
-<p>Note finale : 1/3 partiel + 2/3 terminal</p>
-</p>
+  <p><table>
+<thead>
+<tr>
+<th>Épreuve</th>
+<th>Forme</th>
+<th>Poids</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>QCM de fin de module</td>
+<td>15 min, en salle, sur les films et diaporamas</td>
+<td>15 %</td>
+</tr>
+<tr>
+<td>Projet en binôme</td>
+<td>Variante propre à chaque binôme, dépôt Git, mesures reproductibles, rapport de 5 pages, déclaration d&rsquo;usage de l&rsquo;IA</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Soutenance individuelle</td>
+<td>15 min : explication du code, modification en direct, interprétation des mesures</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>Examen écrit</td>
+<td>2 h sans ordinateur : dérouler des algorithmes, formaliser un problème, discuter un cas d&rsquo;usage</td>
+<td>40 %</td>
+</tr>
+</tbody>
+</table>
+<p>La note de projet est multipliée par un coefficient de maîtrise (0,5 à 1) fixé par la soutenance. L&rsquo;usage des outils d&rsquo;IA est autorisé s&rsquo;il est déclaré. Grille de critères détaillée dans le <a href="syllabus/#%c3%a9valuation-des-acquis">syllabus</a>.</p>
 </details>
 
           </div>

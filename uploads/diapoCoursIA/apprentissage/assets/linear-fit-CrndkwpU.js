@@ -1,0 +1,1 @@
+var e=`/uploads/diapoCoursIA/apprentissage/figures/linear-fit.svg`;export{e as t};
