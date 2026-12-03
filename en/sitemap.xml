@@ -576,21 +576,6 @@
                 href="https://Damien-Olivier.github.io/en/author/stefan-balev/"
                 />
   </url><url>
-    <loc>https://Damien-Olivier.github.io/en/post/2020-12-01-r-rmarkdown/</loc>
-    <lastmod>2020-12-01T21:13:14-05:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/tag/plot/</loc>
-    <lastmod>2020-12-01T21:13:14-05:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/category/r/</loc>
-    <lastmod>2020-12-01T21:13:14-05:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/tag/r-markdown/</loc>
-    <lastmod>2020-12-01T21:13:14-05:00</lastmod>
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/tag/regression/</loc>
-    <lastmod>2020-12-01T21:13:14-05:00</lastmod>
-  </url><url>
     <loc>https://Damien-Olivier.github.io/en/tag/biosurveillance/</loc>
     <lastmod>2020-04-27T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -745,6 +730,71 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://Damien-Olivier.github.io/en/slides/example/"
+                />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/en/tag/cellular-automata/</loc>
+    <lastmod>2018-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://Damien-Olivier.github.io/tag/cellular-automata/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://Damien-Olivier.github.io/en/tag/cellular-automata/"
+                />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/en/tag/dynamic-graph/</loc>
+    <lastmod>2018-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://Damien-Olivier.github.io/tag/dynamic-graph/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://Damien-Olivier.github.io/en/tag/dynamic-graph/"
+                />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/en/tag/morphogenesis/</loc>
+    <lastmod>2018-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://Damien-Olivier.github.io/tag/morphogenesis/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://Damien-Olivier.github.io/en/tag/morphogenesis/"
+                />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/en/publication/conference-paper/</loc>
+    <lastmod>2018-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://Damien-Olivier.github.io/publication/conference-paper/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://Damien-Olivier.github.io/en/publication/conference-paper/"
+                />
+  </url><url>
+    <loc>https://Damien-Olivier.github.io/en/tag/network/</loc>
+    <lastmod>2018-12-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-FR"
+                href="https://Damien-Olivier.github.io/tag/network/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://Damien-Olivier.github.io/en/tag/network/"
                 />
   </url><url>
     <loc>https://Damien-Olivier.github.io/en/tag/biodiversity-biologically-important-area-functional-traits-marine-protected-area-sea-of-cortez-tropical-eastern-pacific/</loc>
@@ -1293,45 +1343,6 @@
                 href="https://Damien-Olivier.github.io/en/project/external-project/"
                 />
   </url><url>
-    <loc>https://Damien-Olivier.github.io/en/publication/journal-article/</loc>
-    <lastmod>2015-09-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://Damien-Olivier.github.io/publication/journal-article/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://Damien-Olivier.github.io/en/publication/journal-article/"
-                />
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/author/robert-ford/</loc>
-    <lastmod>2015-09-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://Damien-Olivier.github.io/author/robert-ford/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://Damien-Olivier.github.io/en/author/robert-ford/"
-                />
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/tag/source-themes/</loc>
-    <lastmod>2015-09-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://Damien-Olivier.github.io/tag/source-themes/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://Damien-Olivier.github.io/en/tag/source-themes/"
-                />
-  </url><url>
     <loc>https://Damien-Olivier.github.io/en/publication/jimenezlaredo-hal-01960582/</loc>
     <lastmod>2021-10-18T17:51:33+02:00</lastmod>
     <xhtml:link
@@ -1564,19 +1575,6 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://Damien-Olivier.github.io/en/author/v.-cozzani/"
-                />
-  </url><url>
-    <loc>https://Damien-Olivier.github.io/en/publication/conference-paper/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-FR"
-                href="https://Damien-Olivier.github.io/publication/conference-paper/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://Damien-Olivier.github.io/en/publication/conference-paper/"
                 />
   </url><url>
     <loc>https://Damien-Olivier.github.io/en/author/francoise-lucchini/</loc>
